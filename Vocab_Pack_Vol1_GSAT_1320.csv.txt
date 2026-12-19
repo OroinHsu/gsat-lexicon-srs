@@ -1,0 +1,1320 @@
+abandon,v.,放棄；遺棄,4,學測高頻,abandon hope
+ability,n.,能力；才能,2,學測高頻,have the ability to + V
+abroad,adv.,在國外；到國外,2,學測高頻,study abroad
+absence,n.,缺席；缺乏,4,學測高頻,in the absence of...
+absorb,v.,吸收；使全神貫注,4,學測高頻,be absorbed in...
+academic,adj.,學術的；學業的,4,學測高頻,academic performance
+accept,v.,接受；認可,2,學測高頻,acceptable (adj.)
+access,n.,管道；進入；使用權,4,學測高頻,have access to...
+accident,n.,意外；事故,2,學測高頻,by accident
+accompany,v.,陪伴；伴隨,4,學測高頻,be accompanied by...
+accomplish,v.,完成；達成,3,學測高頻,accomplishment (n.)
+account,n.,帳戶；描述；解釋,3,學測高頻,account for 佔；解釋
+accurate,adj.,精確的；準確的,3,學測高頻,accuracy (n.)
+accuse,v.,控告；指責,4,學測高頻,accuse A of B
+achieve,v.,達成；實現,3,學測高頻,achievement (n.)
+acknowledge,v.,承認；致謝,4,學測高頻,acknowledge + V-ing
+acquire,v.,獲得；習得,4,學測高頻,acquire skills
+adapt,v.,適應；改編,4,學測高頻,adapt to...
+adequate,adj.,足夠的；適當的,4,學測高頻,inadequate (adj.)
+adjust,v.,調整；適應,4,學測高頻,adjust to...
+admire,v.,欽佩；欣賞,3,學測高頻,admiration (n.)
+admit,v.,承認；准許進入,3,學測高頻,admit + V-ing
+adopt,v.,採納；領養,4,學測高頻,adopt a policy
+advance,v.,前進；促進,3,學測高頻,in advance 提前
+advantage,n.,優勢；好處,2,學測高頻,take advantage of...
+advertise,v.,做廣告；宣傳,3,學測高頻,advertisement (n.)
+afford,v.,負擔得起,3,學測高頻,can afford to + V
+agriculture,n.,農業,4,學測高頻,agricultural (adj.)
+alarm,n.,警報；驚恐,3,學測高頻,alarming (adj.)
+alert,adj.,警覺的；機敏的,4,學測高頻,be alert to...
+ambitious,adj.,有野心的；有抱負的,4,學測高頻,ambition (n.)
+amount,n.,數量；總額,2,學測高頻,amount to 總計
+analyze,v.,分析,4,學測高頻,analysis (n.)
+ancient,adj.,古代的；古老的,2,學測高頻,ancient civilization
+announce,v.,宣布；公布,3,學測高頻,announcement (n.)
+annual,adj.,每年的；年度的,4,學測高頻,annually (adv.)
+anxiety,n.,焦慮；憂慮,4,學測高頻,anxious (adj.)
+apologize,v.,道歉,3,學測高頻,apologize to A for B
+apparent,adj.,明顯的；顯而易見的,4,學測高頻,apparently (adv.)
+appeal,v.,吸引；呼籲；上訴,4,學測高頻,appeal to...
+appetite,n.,食慾；胃口,4,學測高頻,lose one's appetite
+apply,v.,申請；應用；塗抹,3,學測高頻,apply for / apply to
+appoint,v.,任命；指定,4,學測高頻,appointment (n.)
+appreciate,v.,欣賞；感激；理解,3,學測高頻,appreciate + V-ing
+approach,v.,接近；處理,3,學測高頻,approach to + N/V-ing
+appropriate,adj.,適當的；合適的,4,學測高頻,inappropriate (adj.)
+approve,v.,贊成；批准,4,學測高頻,approve of...
+argue,v.,爭論；主張,3,學測高頻,argument (n.)
+arrange,v.,安排；整理,3,學測高頻,arrangement (n.)
+arrest,v.,逮捕；拘留,3,學測高頻,under arrest
+artificial,adj.,人工的；人造的,4,學測高頻,artificial intelligence
+ashamed,adj.,羞愧的；慚愧的,3,學測高頻,be ashamed of...
+aspect,n.,方面；層面,4,學測高頻,in every aspect
+assign,v.,指派；分配,4,學測高頻,assignment (n.)
+assist,v.,協助；幫助,4,學測高頻,assistance (n.)
+associate,v.,聯想；交往,4,學測高頻,associate A with B
+assume,v.,假設；以為；承擔,4,學測高頻,assumption (n.)
+assure,v.,向…保證；使確信,4,學測高頻,assure A of B
+attach,v.,附上；貼上；依戀,4,學測高頻,be attached to...
+attempt,v.,企圖；嘗試,3,學測高頻,attempt to + V
+attend,v.,參加；出席；照料,3,學測高頻,attend to 照料
+attitude,n.,態度；看法,3,學測高頻,attitude toward...
+attract,v.,吸引,3,學測高頻,attraction (n.)
+audience,n.,觀眾；聽眾,3,學測高頻,target audience
+authority,n.,權威；當局,4,學測高頻,local authorities
+available,adj.,可獲得的；有空的,3,學測高頻,availability (n.)
+average,adj.,平均的；普通的,2,學測高頻,on average
+avoid,v.,避免；避開,3,學測高頻,avoid + V-ing
+award,n.,獎項；獎品,3,學測高頻,win an award
+aware,adj.,察覺的；意識到的,3,學測高頻,be aware of...
+background,n.,背景；經歷,2,學測高頻,cultural background
+balance,n.,平衡；餘額,3,學測高頻,keep a balance
+ban,v.,禁止；取締,4,學測高頻,ban A from V-ing
+barrier,n.,障礙；隔閡,4,學測高頻,language barrier
+basis,n.,基礎；根據,4,學測高頻,on a regular basis
+behavior,n.,行為；舉止,3,學測高頻,behave (v.)
+benefit,n.,利益；好處,3,學測高頻,benefit from...
+blame,v.,責怪；歸咎於,3,學測高頻,blame A for B
+board,n.,木板；董事會；船上,2,學測高頻,on board
+bother,v.,打擾；煩惱,3,學測高頻,bother to + V
+brave,adj.,勇敢的,2,學測高頻,bravery (n.)
+brief,adj.,簡短的；短暫的,3,學測高頻,in brief 簡言之
+brilliant,adj.,傑出的；燦爛的,4,學測高頻,brilliant idea
+budget,n.,預算,4,學測高頻,on a tight budget
+burden,n.,負擔；重擔,4,學測高頻,financial burden
+calculate,v.,計算；估算,4,學測高頻,calculation (n.)
+campaign,n.,運動；競選活動,4,學測高頻,launch a campaign
+cancel,v.,取消,3,學測高頻,cancellation (n.)
+candidate,n.,候選人；應試者,4,學測高頻,job candidate
+capable,adj.,有能力的,4,學測高頻,be capable of + V-ing
+capacity,n.,容量；能力,4,學測高頻,at full capacity
+capture,v.,捕獲；捕捉；吸引,4,學測高頻,capture attention
+career,n.,職業生涯；事業,3,學測高頻,pursue a career
+casual,adj.,隨意的；非正式的,4,學測高頻,casual clothes
+category,n.,種類；範疇,4,學測高頻,fall into a category
+cautious,adj.,謹慎的；小心的,4,學測高頻,be cautious about...
+celebrate,v.,慶祝,2,學測高頻,celebration (n.)
+ceremony,n.,典禮；儀式,3,學測高頻,graduation ceremony
+challenge,n.,挑戰,3,學測高頻,challenging (adj.)
+character,n.,性格；角色；文字,3,學測高頻,characteristic (n.)
+charge,v.,收費；指控；充電,3,學測高頻,in charge of 負責
+charity,n.,慈善機構；仁愛,4,學測高頻,charity event
+chemical,adj.,化學的,3,學測高頻,兼作名詞表「化學物質」
+circumstance,n.,情況；環境,4,學測高頻,under no circumstances
+citizen,n.,公民；市民,3,學測高頻,citizenship (n.)
+claim,v.,聲稱；主張；索賠,3,學測高頻,claim to + V
+clarify,v.,澄清；闡明,4,學測高頻,clarification (n.)
+climate,n.,氣候；風氣,3,學測高頻,climate change
+collapse,v.,倒塌；崩潰,4,學測高頻,economic collapse
+combine,v.,結合；聯合,3,學測高頻,combine A with B
+comfort,n.,舒適；安慰,3,學測高頻,comfortable (adj.)
+command,v.,命令；指揮；掌握,3,學測高頻,have a good command of
+comment,n.,評論；意見,3,學測高頻,make a comment on...
+commercial,adj.,商業的；營利的,4,學測高頻,兼作名詞表「廣告」
+commit,v.,犯(罪)；承諾；投入,4,學測高頻,be committed to + V-ing
+communicate,v.,溝通；傳達,3,學測高頻,communication (n.)
+community,n.,社區；群體；界,3,學測高頻,local community
+compare,v.,比較；比喻,2,學測高頻,compare A with B
+compete,v.,競爭；比賽,3,學測高頻,competition (n.)
+complain,v.,抱怨；投訴,3,學測高頻,complain about...
+complex,adj.,複雜的；複合的,4,學測高頻,complexity (n.)
+component,n.,成分；零件,4,學測高頻,key component
+concentrate,v.,專心；集中,4,學測高頻,concentrate on...
+concept,n.,概念；觀念,4,學測高頻,basic concept
+concern,n.,關心；憂慮；事務,3,學測高頻,be concerned about...
+conclude,v.,總結；推斷出,4,學測高頻,in conclusion
+condition,n.,條件；狀況；疾病,2,學測高頻,on condition that...
+conduct,v.,執行；實施；指揮,4,學測高頻,conduct a survey
+confident,adj.,有信心的,3,學測高頻,confidence (n.)
+confirm,v.,確認；證實,4,學測高頻,confirmation (n.)
+conflict,n.,衝突；矛盾,4,學測高頻,in conflict with...
+confuse,v.,使困惑；混淆,3,學測高頻,confusing / confused
+connect,v.,連接；聯繫,2,學測高頻,connection (n.)
+conscious,adj.,有意識的；察覺的,4,學測高頻,be conscious of...
+consequence,n.,結果；後果,3,學測高頻,as a consequence
+consider,v.,考慮；認為,2,學測高頻,consider + V-ing
+consist,v.,由…組成；在於,4,學測高頻,consist of...
+consistent,adj.,一致的；始終如一的,4,學測高頻,be consistent with...
+constant,adj.,持續的；不斷的,4,學測高頻,constantly (adv.)
+construct,v.,建造；建構,4,學測高頻,construction (n.)
+consult,v.,諮詢；請教；查閱,4,學測高頻,consultant (n.)
+consume,v.,消耗；消費；吃喝,4,學測高頻,consumer (n.)
+contact,v.,聯繫；接觸,3,學測高頻,keep in contact with...
+contain,v.,包含；容納；控制,3,學測高頻,container (n.)
+content,n.,內容；目錄,3,學測高頻,兼作形容詞表「滿意的」
+context,n.,上下文；背景；情境,4,學測高頻,in this context
+contrast,n.,對比；差異,4,學測高頻,in contrast 對比之下
+contribute,v.,貢獻；捐獻；促成,4,學測高頻,contribute to + N/V-ing
+convenient,adj.,方便的；便利的,2,學測高頻,convenience (n.)
+convince,v.,說服；使確信,4,學測高頻,convince A of B
+cooperate,v.,合作；配合,4,學測高頻,cooperate with...
+cope,v.,應付；處理,4,學測高頻,cope with...
+core,n.,核心；果心,4,學測高頻,core value
+corporate,adj.,公司的；企業的,4,學測高頻,corporation (n.)
+correct,adj.,正確的；恰當的,2,學測高頻,兼作動詞表「改正」
+courage,n.,勇氣；膽量,2,學測高頻,encourage (v.)
+create,v.,創造；創作,2,學測高頻,creative (adj.)
+crime,n.,罪行；犯罪,3,學測高頻,commit a crime
+crisis,n.,危機；緊要關頭,4,學測高頻,economic crisis
+critical,adj.,關鍵的；批判性的,4,學測高頻,critical thinking
+criticize,v.,批評；評論,4,學測高頻,criticism (n.)
+crucial,adj.,至關重要的,4,學測高頻,play a crucial role
+culture,n.,文化；教養,2,學測高頻,cultural (adj.)
+cure,v.,治癒；解決,3,學測高頻,a cure for...
+curious,adj.,好奇的,3,學測高頻,be curious about...
+current,adj.,目前的；當前的,3,學測高頻,currently (adv.)
+custom,n.,習俗；慣例；海關,3,學測高頻,customs 海關
+damage,v.,損害；破壞,3,學測高頻,do damage to...
+debate,n.,辯論；爭論,4,學測高頻,heated debate
+decade,n.,十年,4,學測高頻,over the past decade
+declare,v.,宣布；聲明；申報,4,學測高頻,declare war
+decline,v.,下降；婉拒；衰退,4,學測高頻,on the decline
+decorate,v.,裝飾；佈置,3,學測高頻,decoration (n.)
+decrease,v.,減少；降低,3,學測高頻,反義詞為 increase
+dedicate,v.,奉獻；致力於,4,學測高頻,be dedicated to + V-ing
+defeat,v.,擊敗；戰勝,3,學測高頻,admit defeat
+defend,v.,防衛；辯護,3,學測高頻,defense (n.)
+define,v.,定義；界定,4,學測高頻,definition (n.)
+definite,adj.,明確的；肯定的,4,學測高頻,definitely (adv.)
+delay,v.,延遲；耽擱,3,學測高頻,without delay
+delicate,adj.,精緻的；脆弱的；微妙的,4,學測高頻,delicate balance
+deliver,v.,運送；發表(演說),3,學測高頻,deliver a speech
+demand,v.,要求；需要,3,學測高頻,in high demand
+demonstrate,v.,證明；示範；示威,4,學測高頻,demonstration (n.)
+deny,v.,否認；拒絕給予,3,學測高頻,deny + V-ing
+depart,v.,離開；出發,4,學測高頻,departure (n.)
+depend,v.,依賴；取決於,2,學測高頻,depend on...
+depress,v.,使沮喪；使蕭條,4,學測高頻,depressed / depressing
+describe,v.,描述；形容,2,學測高頻,description (n.)
+deserve,v.,值得；應得,3,學測高頻,deserve to + V
+design,v.,設計；計畫,2,學測高頻,by design 故意地
+desire,n.,渴望；慾望,3,學測高頻,desirable (adj.)
+desperate,adj.,絕望的；極度渴望的,4,學測高頻,be desperate for...
+destroy,v.,破壞；摧毀,3,學測高頻,destruction (n.)
+detail,n.,細節；詳情,2,學測高頻,in detail 詳細地
+detect,v.,偵測；察覺,4,學測高頻,detective (n.)
+determine,v.,決定；下定決心,3,學測高頻,be determined to + V
+develop,v.,發展；開發；養成,2,學測高頻,development (n.)
+device,n.,裝置；設備；策略,4,學測高頻,electronic device
+devote,v.,奉獻；專心於,4,學測高頻,devote oneself to + V-ing
+embrace,v.,擁抱；欣然接受；包含,5,學測進階,embrace new technology
+eminent,adj.,著名的；傑出的,6,學測進階,eminent scholar
+empirical,adj.,經驗主義的；實證的,6,學測進階,empirical evidence
+encompass,v.,包含；圍繞,6,學測進階,encompass a wide range
+endeavor,n.,努力；盡力,5,學測進階,兼作動詞表「竭力」
+endorse,v.,支持；背書；代言,5,學測進階,endorsement (n.)
+endow,v.,賦予；捐贈,6,學測進階,be endowed with...
+enlighten,v.,啟發；開導,5,學測進階,enlightening (adj.)
+ensue,v.,隨之發生；接著發生,6,學測進階,ensuing (adj.)
+entail,v.,需要；牽涉；使必要,6,學測進階,entail + V-ing
+entity,n.,實體；存在；獨立體,6,學測進階,legal entity
+epidemic,n.,流行病；盛行,5,學測進階,global epidemic
+equilibrium,n.,平衡；均衡,6,學測進階,maintain equilibrium
+equivalent,adj.,相等的；等值的,5,學測進階,be equivalent to...
+eradicate,v.,根除；消滅,6,學測進階,eradicate poverty
+erode,v.,侵蝕；削弱,5,學測進階,erosion (n.)
+erroneous,adj.,錯誤的；不正確的,6,學測進階,erroneous belief
+escalate,v.,逐步升級；加劇,6,學測進階,escalate tensions
+esteem,n.,尊重；敬重,5,學測進階,self-esteem 自尊
+eternal,adj.,永恆的；不朽的,5,學測進階,eternally (adv.)
+ethical,adj.,道德的；倫理的,5,學測進階,ethics (n.) 倫理學
+evacuate,v.,疏散；撤離,5,學測進階,evacuation (n.)
+evoke,v.,喚起；引起,6,學測進階,evoke memories
+exaggerate,v.,誇大；誇張,5,學測進階,exaggeration (n.)
+excerpt,n.,摘錄；節錄,6,學測進階,an excerpt from...
+execute,v.,執行；處決,5,學測進階,execution (n.)
+exempt,adj.,被免除的；豁免的,6,學測進階,be exempt from...
+exert,v.,運用；施加(壓力/影響),5,學測進階,exert influence on...
+exotic,adj.,異國情調的；外來的,5,學測進階,exotic plants
+expedition,n.,遠征；探險隊,5,學測進階,scientific expedition
+explicit,adj.,明確的；清楚的,6,學測進階,反義詞為 implicit
+exploit,v.,剝削；開發；利用,5,學測進階,exploitation (n.)
+exquisite,adj.,精緻的；優美的,6,學測進階,exquisite craftsmanship
+extinct,adj.,絕種的；熄滅的,5,學測進階,extinction (n.)
+extract,v.,萃取；提取；摘錄,5,學測進階,extract information
+fabricate,v.,捏造；偽造；製造,6,學測進階,fabricate evidence
+facilitate,v.,促進；使便利,5,學測進階,facilitator (n.)
+faculty,n.,全體教職員；才能；系,5,學測進階,faculty members
+fallacy,n.,謬誤；謬論,6,學測進階,logical fallacy
+famine,n.,饑荒；嚴重缺乏,5,學測進階,widespread famine
+fatigue,n.,疲勞；勞累,5,學測進階,mental fatigue
+feasible,adj.,可行的；行得通的,5,學測進階,feasibility (n.)
+feeble,adj.,虛弱的；無力的,6,學測進階,feeble excuse
+fertile,adj.,肥沃的；多產的,5,學測進階,fertility (n.)
+fierce,adj.,兇猛的；激烈的,5,學測進階,fierce competition
+flaw,n.,瑕疵；缺點；裂痕,5,學測進階,flawless (adj.) 完美的
+flee,v.,逃離；逃避,5,學測進階,三態 flee-fled-fled
+flourish,v.,繁榮；茂盛；興旺,5,學測進階,flourishing economy
+fluctuate,v.,波動；起伏不定,5,學測進階,fluctuation (n.)
+formidable,adj.,令人敬畏的；難對付的,6,學測進階,formidable opponent
+formulate,v.,制定；規劃；明確表達,6,學測進階,formulate a plan
+foster,v.,培養；促進；領養,5,學測進階,foster creativity
+fragile,adj.,易碎的；脆弱的,5,學測進階,fragility (n.)
+fraud,n.,詐欺；騙子,5,學測進階,financial fraud
+friction,n.,摩擦；衝突,5,學測進階,cause friction
+frugal,adj.,節儉的；樸素的,6,學測進階,live a frugal life
+futile,adj.,徒勞的；無用的,6,學測進階,futile attempt
+gauge,v.,測量；評估,6,學測進階,gauge public opinion
+genuine,adj.,真正的；真誠的,5,學測進階,genuinely (adv.)
+glimpse,n.,一瞥；短暫的感受,5,學測進階,catch a glimpse of...
+grief,n.,悲傷；悲痛,5,學測進階,grieve (v.)
+grim,adj.,嚴酷的；冷酷的；糟糕的,6,學測進階,grim reality
+gross,adj.,總共的；粗俗的；嚴重的,5,學測進階,gross domestic product
+hamper,v.,妨礙；阻礙,6,學測進階,hamper progress
+harass,v.,騷擾；侵擾,5,學測進階,harassment (n.)
+hardship,n.,艱難；困苦,5,學測進階,financial hardship
+harsh,adj.,嚴厲的；惡劣的；刺耳的,5,學測進階,harsh weather
+hasty,adj.,草率的；匆忙的,5,學測進階,make a hasty decision
+hazard,n.,危險；危害,5,學測進階,health hazard
+hectic,adj.,忙碌的；緊張繁忙的,6,學測進階,hectic schedule
+heritage,n.,遺產；傳統,5,學測進階,cultural heritage
+hierarchy,n.,階級制度；等級體系,6,學測進階,social hierarchy
+hinder,v.,阻礙；妨礙,5,學測進階,hinder A from V-ing
+homogeneous,adj.,同質的；同種類的,6,學測進階,反義詞為 heterogeneous
+hostile,adj.,敵意的；不友善的,5,學測進階,be hostile to...
+humanity,n.,人類；人性；仁慈,5,學測進階,crimes against humanity
+humiliate,v.,羞辱；使丟臉,5,學測進階,humiliation (n.)
+hypothesis,n.,假設；假說,6,學測進階,複數形為 hypotheses
+ideology,n.,意識形態；思想體系,6,學測進階,political ideology
+ignite,v.,點燃；激起,6,學測進階,ignite a debate
+illuminate,v.,照明；闡明,6,學測進階,illumination (n.)
+illusion,n.,幻覺；錯覺,5,學測進階,under the illusion that...
+immense,adj.,巨大的；廣大的,5,學測進階,immensely (adv.)
+immerse,v.,沉浸；使專注於,6,學測進階,immerse oneself in...
+imminent,adj.,即將來臨的；迫近的,6,學測進階,imminent danger
+immune,adj.,免疫的；不受影響的,5,學測進階,be immune to...
+impair,v.,損害；削弱,6,學測進階,impair vision/hearing
+impartial,adj.,公正的；不偏不倚的,6,學測進階,impartial judge
+imperative,adj.,極重要的；迫切的,6,學測進階,it is imperative that...
+implement,v.,實施；執行,5,學測進階,implementation (n.)
+implicit,adj.,含蓄的；隱含的,6,學測進階,implicitly (adv.)
+impose,v.,強加；徵收(稅款),5,學測進階,impose A on B
+impulse,n.,衝動；脈衝,5,學測進階,on impulse 一時衝動
+inaccessible,adj.,難以到達的；難懂的,6,學測進階,反義詞為 accessible
+incentive,n.,動機；誘因；獎勵,5,學測進階,financial incentive
+incidence,n.,發生率；影響範圍,6,學測進階,high incidence of...
+inclined,adj.,傾向於…的；有…意向的,5,學測進階,be inclined to + V
+incorporate,v.,包含；合併；納入,6,學測進階,incorporate A into B
+incredible,adj.,難以置信的；極好的,5,學測進階,incredibly (adv.)
+incur,v.,招致；惹起；蒙受,6,學測進階,incur debts/losses
+indispensable,adj.,不可或缺的,5,學測進階,be indispensable to...
+induce,v.,引誘；引起；導致,5,學測進階,induce A to + V
+indulge,v.,沉溺；縱容,6,學測進階,indulge in...
+inevitable,adj.,不可避免的；必然的,5,學測進階,inevitably (adv.)
+infer,v.,推論；推斷,5,學測進階,inference (n.)
+infinite,adj.,無限的；無窮的,5,學測進階,infinity (n.)
+inflict,v.,使遭受(打擊/痛苦),6,學測進階,inflict damage on...
+infrastructure,n.,基礎設施,5,學測進階,public infrastructure
+ingenious,adj.,有獨創性的；精巧的,6,學測進階,ingenuity (n.)
+inherent,adj.,固有的；內在的,6,學測進階,be inherent in...
+inhibit,v.,抑制；阻止,6,學測進階,inhibit growth
+initiate,v.,發起；開始；創始,5,學測進階,initiative (n.)
+insight,n.,洞察力；深刻見解,5,學測進階,gain insight into...
+intact,adj.,完整無缺的；未受損傷的,6,學測進階,remain intact
+integral,adj.,不可或缺的；完整的,6,學測進階,integral part
+integrate,v.,整合；融入,5,學測進階,integrate A into B
+integrity,n.,正直；誠實；完整性,6,學測進階,moral integrity
+intellectual,adj.,智力的；知識分子的,5,學測進階,intellectual property
+intensify,v.,加強；加劇,5,學測進階,intensification (n.)
+interim,adj.,暫時的；過渡期的,6,學測進階,in the interim
+intimate,adj.,親密的；私人的,5,學測進階,intimacy (n.)
+intricate,adj.,錯綜複雜的；精細的,6,學測進階,intricate details
+intrigue,v.,激起…的好奇心；密謀,6,學測進階,intriguing (adj.)
+intrinsic,adj.,固有的；本質的,6,學測進階,intrinsic value
+intuition,n.,直覺；直覺力,6,學測進階,intuitive (adj.)
+invaluable,adj.,無價的；極寶貴的,5,學測進階,注意：非「無價值的」
+irony,n.,諷刺；反語,5,學測進階,ironic (adj.)
+irrespective,adj.,不顧的；無關的,6,學測進階,irrespective of...
+irritate,v.,激怒；使煩躁,5,學測進階,irritated / irritating
+jeopardize,v.,危及；損害,6,學測進階,jeopardize one's career
+judicial,adj.,司法的；法官的,6,學測進階,judicial system
+junction,n.,連接點；交叉路口,5,學測進階,road junction
+justify,v.,證明…正當；為…辯護,5,學測進階,justification (n.)
+keenly,adv.,敏銳地；強烈地,5,學測進階,keenly aware of...
+kinship,n.,親屬關係；親切感,6,學測進階,sense of kinship
+lament,v.,悲嘆；哀悼,6,學測進階,lament the loss
+latent,adj.,潛在的；潛伏的,6,學測進階,latent talent
+launch,v.,發起；推出(產品)；發射,5,學測進階,launch a product
+legacy,n.,遺產；遺留物,5,學測進階,leave a legacy
+legitimate,adj.,合法的；正當的,5,學測進階,legitimacy (n.)
+lenient,adj.,寬大的；仁慈的,6,學測進階,lenient punishment
+lethal,adj.,致命的；致死的,6,學測進階,lethal weapon
+leverage,n.,槓桿作用；影響力,6,學測進階,兼作動詞表「善用」
+liable,adj.,有責任的；易於…的,5,學測進階,be liable to + V
+liberal,adj.,開明的；自由的；慷慨的,5,學測進階,liberal arts 博雅教育
+linger,v.,徘徊；留戀；持續,5,學測進階,linger on
+literacy,n.,讀寫能力；素養,5,學測進階,media literacy 媒體素養
+lucrative,adj.,有利可圖的；賺錢的,6,學測進階,lucrative business
+lure,v.,引誘；誘惑,5,學測進階,lure A into V-ing
+magnify,v.,放大；誇大,5,學測進階,magnifying glass
+eager,adj.,渴望的；熱切的,3,學測高頻,be eager to + V
+earn,v.,賺得；贏得,2,學測高頻,earn a living 謀生
+economic,adj.,經濟的；經濟學的,4,學測高頻,economical 節儉的
+educate,v.,教育；培養,3,學測高頻,education (n.)
+effect,n.,影響；效果,2,學測高頻,have an effect on...
+efficient,adj.,有效率的,4,學測高頻,efficiency (n.)
+effort,n.,努力；盡力,2,學測高頻,make an effort to + V
+elderly,adj.,年長的；上了年紀的,4,學測高頻,the elderly 老年人
+elect,v.,選舉；推選,3,學測高頻,election (n.)
+electronic,adj.,電子的,3,學測高頻,electronic devices
+element,n.,元素；要素；成分,4,學測高頻,essential element
+eliminate,v.,消除；淘汰,4,學測高頻,elimination (n.)
+embarrass,v.,使尷尬；使難堪,3,學測高頻,embarrassed / embarrassing
+emerge,v.,浮現；出現,4,學測高頻,emergency (n.)
+emotion,n.,情感；情緒,3,學測高頻,emotional (adj.)
+emphasize,v.,強調；著重,3,學測高頻,put emphasis on...
+employ,v.,僱用；使用,3,學測高頻,employer / employee
+enable,v.,使能夠,4,學測高頻,enable A to + V
+encounter,v.,遭遇；偶然碰到,4,學測高頻,encounter difficulties
+encourage,v.,鼓勵；促進,2,學測高頻,encourage A to + V
+endanger,v.,危及；使遭危險,4,學測高頻,endangered species
+endure,v.,忍受；持久,4,學測高頻,endurance (n.)
+energy,n.,精力；能源,2,學測高頻,energetic (adj.)
+enforce,v.,執行；強迫,4,學測高頻,enforce the law
+engage,v.,從事；吸引；訂婚,4,學測高頻,be engaged in...
+enhance,v.,提高；增強,4,學測高頻,enhance efficiency
+enormous,adj.,巨大的；龐大的,4,學測高頻,enormously (adv.)
+ensure,v.,確保；保證,4,學測高頻,ensure safety
+enterprise,n.,企業；事業；進取心,4,學測高頻,private enterprise
+entertain,v.,娛樂；款待,3,學測高頻,entertainment (n.)
+enthusiastic,adj.,熱情的；熱心的,4,學測高頻,be enthusiastic about...
+entire,adj.,全部的；整個的,3,學測高頻,entirely (adv.)
+environment,n.,環境,2,學測高頻,environmental (adj.)
+equal,adj.,平等的；相等的,2,學測高頻,be equal to...
+equip,v.,裝備；配備,4,學測高頻,be equipped with...
+escape,v.,逃跑；避開,2,學測高頻,escape from...
+especially,adv.,特別；尤其,2,學測高頻,especial (adj.)
+essential,adj.,不可或缺的；本質的,3,學測高頻,be essential to/for...
+establish,v.,建立；創立；證實,3,學測高頻,establishment (n.)
+estimate,v.,估計；評估,4,學測高頻,rough estimate
+evaluate,v.,評估；評價,4,學測高頻,evaluation (n.)
+eventually,adv.,最終；終於,3,學測高頻,eventual (adj.)
+evidence,n.,證據；跡象,3,學測高頻,evident (adj.)
+evolve,v.,演變；進化,4,學測高頻,evolution (n.)
+examine,v.,檢查；測驗,3,學測高頻,examination (n.)
+exceed,v.,超過；超越,4,學測高頻,exceed expectations
+excellent,adj.,極好的；優秀的,2,學測高頻,excellence (n.)
+exception,n.,例外,3,學測高頻,without exception
+exchange,v.,交換；兌換,2,學測高頻,in exchange for...
+exclude,v.,排除；不包括,4,學測高頻,反義詞為 include
+excuse,n.,藉口；理由,2,學測高頻,兼作動詞表「原諒」
+executive,n.,主管；行政人員,4,學測高頻,兼作形容詞表「執行的」
+exhaust,v.,使筋疲力盡；耗盡,4,學測高頻,exhausted / exhausting
+exhibit,v.,展示；展覽；顯露,4,學測高頻,exhibition (n.)
+exist,v.,存在；生存,3,學測高頻,existence (n.)
+expand,v.,擴大；擴張；膨脹,4,學測高頻,expansion (n.)
+expect,v.,預期；期望,2,學測高頻,expectation (n.)
+expense,n.,花費；費用,3,學測高頻,at the expense of...
+experience,n.,經驗；經歷,2,學測高頻,experienced (adj.)
+experiment,n.,實驗；試驗,3,學測高頻,conduct an experiment
+expert,n.,專家；能手,3,學測高頻,be expert at/in...
+explain,v.,解釋；說明,2,學測高頻,explanation (n.)
+explode,v.,爆炸；激增,3,學測高頻,explosion (n.)
+explore,v.,探索；探究,3,學測高頻,exploration (n.)
+export,v.,出口；輸出,3,學測高頻,反義詞為 import
+expose,v.,暴露；揭露；使接觸,4,學測高頻,be exposed to...
+express,v.,表達；表示,2,學測高頻,expression (n.)
+extend,v.,延伸；延長；擴大,4,學測高頻,extension (n.)
+extent,n.,程度；範圍,4,學測高頻,to some extent
+external,adj.,外部的；外在的,4,學測高頻,反義詞為 internal
+extraordinary,adj.,非凡的；特別的,4,學測高頻,ordinary 普通的
+extreme,adj.,極端的；極度的,3,學測高頻,extremely (adv.)
+facility,n.,設施；設備；才能,4,學測高頻,sports facilities
+factor,n.,因素；要素,3,學測高頻,key factor
+fade,v.,褪色；逐漸消失,4,學測高頻,fade away
+failure,n.,失敗；故障,3,學測高頻,fail to + V
+familiar,adj.,熟悉的,2,學測高頻,be familiar with...
+fascinate,v.,使著迷；吸引,4,學測高頻,fascinating / fascinated
+fashion,n.,時尚；流行；方式,2,學測高頻,fashionable (adj.)
+fault,n.,過錯；缺點；故障,3,學測高頻,find fault with 挑剔
+favor,n.,恩惠；贊同；偏愛,3,學測高頻,in favor of 支持
+feature,n.,特徵；特色；特寫,3,學測高頻,兼作動詞表「以…為特色」
+federal,adj.,聯邦的,4,學測高頻,federal government
+financial,adj.,財政的；金融的,4,學測高頻,finance (n.)
+flexible,adj.,有彈性的；靈活的,4,學測高頻,flexibility (n.)
+focus,v.,集中；聚焦,3,學測高頻,focus on...
+forbid,v.,禁止；不許,4,學測高頻,forbid A to + V
+force,v.,強迫；迫使,2,學測高頻,force A to + V
+forecast,v.,預測；預報,4,學測高頻,weather forecast
+formal,adj.,正式的；正規的,3,學測高頻,informal (adj.)
+former,adj.,前者的；以前的,3,學測高頻,the former... the latter...
+fortunate,adj.,幸運的,3,學測高頻,fortunately (adv.)
+foundation,n.,基礎；地基；基金會,4,學測高頻,lay a foundation
+frequent,adj.,頻繁的；經常的,3,學測高頻,frequently (adv.)
+frighten,v.,使驚嚇；使害怕,3,學測高頻,frightened / frightening
+frustrate,v.,使挫折；使沮喪,4,學測高頻,frustrated / frustrating
+fuel,n.,燃料,3,學測高頻,fossil fuel 化石燃料
+fulfill,v.,履行；實現；滿足,4,學測高頻,fulfillment (n.)
+function,n.,功能；作用；職責,3,學測高頻,兼作動詞表「運作」
+fundamental,adj.,基本的；根本的,4,學測高頻,fundamentally (adv.)
+furthermore,adv.,此外；而且,4,學測高頻,轉承詞表遞進
+gain,v.,獲得；增加,2,學測高頻,gain weight / experience
+gather,v.,聚集；收集,2,學測高頻,gathering (n.)
+general,adj.,一般的；普遍的,2,學測高頻,in general 一般來說
+generate,v.,產生；引起；發電,4,學測高頻,generation (n.)
+generous,adj.,慷慨的；大方的,3,學測高頻,generosity (n.)
+genius,n.,天才；天賦,4,學測高頻,a stroke of genius
+global,adj.,全球的；全世界的,3,學測高頻,globalization (n.)
+govern,v.,統治；管理；支配,4,學測高頻,government (n.)
+gradual,adj.,逐漸的；逐步的,3,學測高頻,gradually (adv.)
+graduate,v.,畢業,3,學測高頻,graduate from...
+grant,v.,授予；准予；承認,4,學測高頻,take... for granted
+grateful,adj.,感激的；感謝的,3,學測高頻,be grateful to A for B
+guarantee,v.,保證；擔保,4,學測高頻,兼作名詞表「保證書」
+guidance,n.,指導；引導,4,學測高頻,under the guidance of...
+guilty,adj.,有罪的；內疚的,3,學測高頻,be guilty of...
+habit,n.,習慣,2,學測高頻,get into the habit of...
+handle,v.,處理；應付；觸摸,3,學測高頻,兼作名詞表「把手」
+harm,n.,傷害；損害,2,學測高頻,do harm to...
+harmony,n.,和諧；融洽,4,學測高頻,in harmony with...
+harvest,n.,收穫；收成,3,學測高頻,harvest season
+hesitate,v.,猶豫；躊躇,3,學測高頻,hesitate to + V
+highlight,v.,強調；突顯,4,學測高頻,兼作名詞表「最精彩部分」
+hire,v.,僱用；租用,3,學測高頻,hire employees
+honest,adj.,誠實的；正直的,2,學測高頻,honesty (n.)
+honor,n.,榮譽；敬意,2,學測高頻,in honor of 為了紀念
+horrible,adj.,可怕的；糟糕的,3,學測高頻,horror (n.)
+household,n.,家庭；一家人,4,學測高頻,household chores
+humble,adj.,謙遜的；卑微的,4,學測高頻,humility (n.)
+humor,n.,幽默；幽默感,2,學測高頻,humorous (adj.)
+hunger,n.,飢餓；渴望,2,學測高頻,hungry (adj.)
+ideal,adj.,理想的；完美的,3,學測高頻,兼作名詞表「理想」
+identical,adj.,完全相同的；一模一樣的,4,學測高頻,be identical to...
+identify,v.,辨認；識別；認同,4,學測高頻,identity (n.)
+ignore,v.,忽視；不理睬,3,學測高頻,ignorant (adj.) 無知的
+illustrate,v.,說明；闡明；加插圖,4,學測高頻,illustration (n.)
+image,n.,形象；影像；圖像,3,學測高頻,public image
+imagine,v.,想像；設想,2,學測高頻,imagination (n.)
+imitate,v.,模仿；仿效,4,學測高頻,imitation (n.)
+immediate,adj.,立即的；直接的,3,學測高頻,immediately (adv.)
+impact,n.,衝擊；影響,4,學測高頻,have an impact on...
+imply,v.,暗示；意味著,4,學測高頻,implication (n.)
+import,v.,進口；輸入,3,學測高頻,import goods
+impress,v.,使印象深刻,3,學測高頻,be impressed by/with...
+improve,v.,改善；進步,2,學測高頻,improvement (n.)
+incident,n.,事件；事變,4,學測高頻,minor incident
+include,v.,包括；包含,2,學測高頻,including (prep.)
+income,n.,收入；所得,3,學測高頻,low-income family
+increase,v.,增加；增長,2,學測高頻,on the increase
+independent,adj.,獨立的；自主的,3,學測高頻,be independent of...
+indicate,v.,指出；表明；顯示,4,學測高頻,indication (n.)
+individual,n.,個人；個體,3,學測高頻,兼作形容詞表「個別的」
+industry,n.,工業；產業；勤奮,3,學測高頻,industrial (adj.)
+infect,v.,傳染；感染,4,學測高頻,infection (n.)
+influence,n.,影響；勢力,2,學測高頻,influential (adj.)
+inform,v.,通知；告知,3,學測高頻,inform A of B
+ingredient,n.,成分；原料；要素,4,學測高頻,active ingredient
+inhabit,v.,居住於；棲息於,4,學測高頻,inhabitant (n.) 居民
+initial,adj.,最初的；開始的,4,學測高頻,initially (adv.)
+injure,v.,使受傷；損害,3,學測高頻,injury (n.)
+innocent,adj.,無辜的；清白的；天真的,4,學測高頻,innocence (n.)
+innovative,adj.,創新的；革新的,4,學測高頻,innovation (n.)
+insist,v.,堅持；堅稱,3,學測高頻,insist on + V-ing
+inspect,v.,檢查；視察,4,學測高頻,inspection (n.)
+inspire,v.,鼓舞；啟發；激發靈感,3,學測高頻,inspiration (n.)
+install,v.,安裝；設置,4,學測高頻,installation (n.)
+instance,n.,例子；事例,3,學測高頻,for instance 例如
+instant,adj.,立即的；速食的,3,學測高頻,instant noodles
+instead,adv.,反而；代替,2,學測高頻,instead of...
+instinct,n.,本能；直覺,4,學測高頻,by instinct
+institute,n.,機構；學院,4,學測高頻,research institute
+instruct,v.,指示；教導,3,學測高頻,instruction (n.)
+instrument,n.,儀器；樂器；工具,3,學測高頻,musical instrument
+insurance,n.,保險；保險費,4,學測高頻,health insurance
+intelligence,n.,智力；智慧；情報,3,學測高頻,intelligent (adj.)
+intend,v.,打算；意圖,3,學測高頻,intend to + V
+intense,adj.,強烈的；劇烈的；緊張的,4,學測高頻,intensity (n.)
+interact,v.,互動；相互作用,4,學測高頻,interaction (n.)
+interfere,v.,干涉；妨礙,4,學測高頻,interfere with...
+internal,adj.,內部的；體內的,4,學測高頻,internal organs
+international,adj.,國際的,2,學測高頻,internationally (adv.)
+interpret,v.,解釋；口譯；詮釋,4,學測高頻,interpretation (n.)
+interrupt,v.,打斷；中斷,3,學測高頻,interruption (n.)
+interval,n.,間隔；幕間休息,4,學測高頻,at regular intervals
+introduce,v.,介紹；引進,2,學測高頻,introduction (n.)
+invade,v.,侵略；侵入,4,學測高頻,invasion (n.)
+invent,v.,發明；捏造,2,學測高頻,invention (n.)
+invest,v.,投資；投入,4,學測高頻,invest in...
+investigate,v.,調查；研究,4,學測高頻,investigation (n.)
+involve,v.,包含；牽涉；使參與,3,學測高頻,be involved in...
+isolate,v.,隔離；使孤立,4,學測高頻,isolated (adj.)
+issue,n.,議題；問題；發行,3,學測高頻,controversial issue
+jealous,adj.,嫉妒的；羨慕的,3,學測高頻,be jealous of...
+journal,n.,期刊；雜誌；日記,4,學測高頻,academic journal
+journey,n.,旅行；旅程,2,學測高頻,go on a journey
+judge,v.,判斷；審判,3,學測高頻,judgment (n.)
+junior,adj.,年少的；資淺的,3,學測高頻,be junior to...
+justice,n.,正義；公平；司法,4,學測高頻,bring... to justice
+keen,adj.,熱衷的；敏銳的,4,學測高頻,be keen on...
+knowledge,n.,知識；學問,2,學測高頻,knowledgeable (adj.)
+abolish,v.,廢除；取消,5,學測進階,abolish a law
+abrupt,adj.,突然的；唐突的,5,學測進階,abruptly (adv.)
+abundant,adj.,豐富的；充裕的,5,學測進階,be abundant in...
+accelerate,v.,加速；促進,5,學測進階,acceleration (n.)
+accessible,adj.,易接近的；可取得的,5,學測進階,be accessible to...
+acclaim,v.,稱讚；歡呼,6,學測進階,critically acclaimed
+accountable,adj.,負有責任的,6,學測進階,be accountable for...
+accumulate,v.,累積；積聚,5,學測進階,accumulation (n.)
+acute,adj.,敏銳的；急性的；嚴重的,5,學測進階,acute pain
+adhere,v.,黏附；堅持；遵守,5,學測進階,adhere to rules
+adjacent,adj.,鄰近的；毗連的,6,學測進階,be adjacent to...
+administer,v.,管理；執行；施用,5,學測進階,administration (n.)
+adolescent,n.,青少年,5,學測進階,adolescence (n.)
+adversity,n.,逆境；困境,6,學測進階,overcome adversity
+advocate,v.,提倡；擁護,5,學測進階,兼作名詞表「提倡者」
+aesthetic,adj.,美學的；審美的,6,學測進階,aesthetic sense
+affluent,adj.,富裕的；豐富的,6,學測進階,affluent society
+aggravate,v.,使惡化；激怒,6,學測進階,aggravate the situation
+aggregate,adj.,總計的；集合的,6,學測進階,in the aggregate
+alienate,v.,使疏遠；離間,6,學測進階,alienation (n.)
+alleviate,v.,減輕；緩和,6,學測進階,alleviate pain/poverty
+allocate,v.,分配；撥出,5,學測進階,allocate funds to...
+ambiguous,adj.,模稜兩可的；含糊的,5,學測進階,ambiguity (n.)
+amend,v.,修改；修訂,6,學測進階,amendment (n.)
+analogy,n.,類比；比喻,6,學測進階,draw an analogy
+anonymous,adj.,匿名的；無名的,5,學測進階,remain anonymous
+anticipate,v.,預期；預料,5,學測進階,anticipate + V-ing
+applaud,v.,鼓掌；讚許,5,學測進階,applause (n.)
+arbitrary,adj.,任意的；武斷的,6,學測進階,arbitrary decision
+aspire,v.,渴望；追求,6,學測進階,aspire to + N/V
+assemble,v.,集合；組裝,5,學測進階,assembly (n.)
+assert,v.,斷言；主張；維護,5,學測進階,assert oneself
+assess,v.,評估；評定,5,學測進階,assessment (n.)
+asset,n.,資產；優點,5,學測進階,valuable asset
+attribute,v.,把…歸因於,5,學測進階,attribute A to B
+authentic,adj.,真實的；道地的,5,學測進階,authenticity (n.)
+authorize,v.,授權；批准,5,學測進階,authorization (n.)
+autonomous,adj.,自治的；自主的,6,學測進階,autonomous vehicle
+backlash,n.,強烈反彈；激烈反應,6,學測進階,face a backlash
+baffle,v.,使困惑；難倒,6,學測進階,baffling (adj.)
+barren,adj.,貧瘠的；不孕的,6,學測進階,barren land
+benchmark,n.,基準；標準,6,學測進階,set a benchmark
+benevolent,adj.,仁慈的；慈善的,6,學測進階,benevolence (n.)
+bewilder,v.,使迷惑；使不知所措,6,學測進階,bewildered (adj.)
+bias,n.,偏見；成見,5,學測進階,biased against...
+blatant,adj.,公然的；明目張膽的,6,學測進階,blatant lie
+bleak,adj.,荒涼的；黯淡的,6,學測進階,bleak future
+boast,v.,自誇；擁有(引以為傲之物),5,學測進階,boast about...
+boom,n.,繁榮；激增,5,學測進階,economic boom
+breach,n.,違反；缺口,6,學測進階,breach of contract
+brisk,adj.,輕快的；興隆的,6,學測進階,brisk walk
+bureaucracy,n.,官僚體制；官僚作風,6,學測進階,bureaucratic (adj.)
+catastrophe,n.,大災難；浩劫,6,學測進階,catastrophic (adj.)
+cater,v.,迎合；提供飲食,5,學測進階,cater to...
+cease,v.,停止；終止,5,學測進階,cease to + V
+chronic,adj.,慢性的；長期的,5,學測進階,chronic illness
+circulate,v.,循環；流通；散布,5,學測進階,circulation (n.)
+cite,v.,引用；舉例；表揚,5,學測進階,citation (n.)
+coherent,adj.,連貫的；條理分明的,6,學測進階,coherence (n.)
+coincide,v.,同時發生；一致,5,學測進階,coincide with...
+collaborate,v.,合作；協作,5,學測進階,collaborate with...
+collide,v.,碰撞；衝突,5,學測進階,collision (n.)
+commence,v.,開始；著手,6,學測進階,commencement 畢業典禮
+commodity,n.,商品；日用品,5,學測進階,precious commodity
+compatible,adj.,相容的；合得來的,6,學測進階,be compatible with...
+compel,v.,強迫；迫使,5,學測進階,be compelled to + V
+compensate,v.,補償；彌補,5,學測進階,compensate for...
+competent,adj.,有能力的；勝任的,5,學測進階,competence (n.)
+compile,v.,彙編；編輯,6,學測進階,compile data
+complement,v.,補充；使完善,6,學測進階,易與 compliment 混淆
+comply,v.,遵守；服從,6,學測進階,comply with...
+comprehensive,adj.,全面的；綜合的,5,學測進階,comprehensive guide
+compromise,n.,妥協；折衷,5,學測進階,reach a compromise
+compulsory,adj.,強迫的；義務的,5,學測進階,compulsory education
+conceive,v.,構想；懷孕；認為,6,學測進階,conceive of...
+condemn,v.,譴責；判刑,5,學測進階,condemnation (n.)
+confer,v.,授予；商議,6,學測進階,confer with...
+confine,v.,限制；禁閉,5,學測進階,be confined to...
+conform,v.,順從；符合,6,學測進階,conform to...
+confront,v.,面對；對抗,5,學測進階,confrontation (n.)
+consecutive,adj.,連續的；連貫的,5,學測進階,consecutive days
+consensus,n.,共識；一致意見,6,學測進階,reach a consensus
+conserve,v.,保育；節約,5,學測進階,conservation (n.)
+consolidate,v.,鞏固；合併,6,學測進階,consolidate power
+conspicuous,adj.,顯眼的；引人注目的,6,學測進階,conspicuous consumption
+constitute,v.,構成；組成；制定,5,學測進階,constitution (n.)
+constrain,v.,限制；約束,6,學測進階,constraint (n.)
+contemplate,v.,沉思；凝視；打算,6,學測進階,contemplation (n.)
+contemporary,adj.,當代的；同時代的,5,學測進階,contemporary art
+contend,v.,競爭；主張；奮鬥,6,學測進階,contender (n.)
+contradict,v.,反駁；與…矛盾,5,學測進階,contradiction (n.)
+controversial,adj.,有爭議的,5,學測進階,controversy (n.)
+conventional,adj.,傳統的；慣例的,5,學測進階,convention (n.)
+converge,v.,匯聚；趨同,6,學測進階,convergence (n.)
+convey,v.,傳達；運送,5,學測進階,convey a message
+convict,v.,定罪；宣判有罪,5,學測進階,conviction (n.)
+cordial,adj.,熱忱的；誠懇的,6,學測進階,cordial welcome
+correlate,v.,使相互關聯,6,學測進階,correlation (n.)
+corrupt,adj.,腐敗的；貪污的,5,學測進階,corruption (n.)
+counterpart,n.,對應的人或物,6,學測進階,foreign counterpart
+credible,adj.,可信的；可靠的,6,學測進階,credibility (n.)
+criterion,n.,標準；準則,6,學測進階,複數形為 criteria
+cultivate,v.,耕作；培養,5,學測進階,cultivate a habit
+cumulative,adj.,累積的；漸增的,6,學測進階,cumulative effect
+curb,v.,抑制；控制,6,學測進階,curb inflation
+cynical,adj.,憤世嫉俗的；冷嘲熱諷的,6,學測進階,cynicism (n.)
+dazzle,v.,使目眩；使讚嘆,5,學測進階,dazzling (adj.)
+deceive,v.,欺騙；蒙蔽,5,學測進階,deception (n.)
+decisive,adj.,決定性的；果斷的,5,學測進階,decisive factor
+deduce,v.,推論；演繹,6,學測進階,deduction (n.)
+deficient,adj.,缺乏的；不足的,6,學測進階,deficiency (n.)
+defy,v.,違抗；藐視；使落空,6,學測進階,defy gravity
+degenerate,v.,退化；惡化,6,學測進階,degeneration (n.)
+deliberate,adj.,故意的；深思熟慮的,5,學測進階,deliberately (adv.)
+denote,v.,表示；意味著,6,學測進階,denotation (n.)
+denounce,v.,公開譴責；告發,6,學測進階,denunciation (n.)
+deplete,v.,耗盡；使枯竭,6,學測進階,deplete resources
+depreciate,v.,貶值；輕視,6,學測進階,depreciation (n.)
+deprive,v.,剝奪；使喪失,5,學測進階,deprive A of B
+derive,v.,源自；獲得,5,學測進階,derive from...
+designate,v.,指定；指派,6,學測進階,designated area
+detach,v.,分開；拆卸,5,學測進階,detached (adj.)
+deter,v.,威懾；阻止,6,學測進階,deter A from V-ing
+deteriorate,v.,惡化；變壞,5,學測進階,deterioration (n.)
+deviate,v.,偏離；背離,6,學測進階,deviate from...
+diagnose,v.,診斷；判斷,5,學測進階,diagnosis (n.)
+dilemma,n.,進退兩難；困境,5,學測進階,face a dilemma
+diligent,adj.,勤勉的；用功的,5,學測進階,diligence (n.)
+dimension,n.,維度；尺寸；層面,5,學測進階,three-dimensional
+diminish,v.,減少；縮小,5,學測進階,diminishing returns
+discard,v.,丟棄；拋棄,5,學測進階,discarded items
+discern,v.,辨別；看出,6,學測進階,discerning (adj.)
+disclose,v.,揭露；公開,5,學測進階,disclosure (n.)
+discriminate,v.,歧視；辨別,5,學測進階,discriminate against...
+disrupt,v.,中斷；擾亂,6,學測進階,disruption (n.)
+dissipate,v.,消散；揮霍,6,學測進階,dissipate energy
+distort,v.,扭曲；歪曲,5,學測進階,distortion (n.)
+divert,v.,轉移；使繞道；娛樂,6,學測進階,divert attention
+doctrine,n.,教條；學說；主義,6,學測進階,religious doctrine
+dominant,adj.,佔優勢的；支配的,5,學測進階,dominate (v.)
+drastic,adj.,激烈的；劇烈的,5,學測進階,drastic change
+dubious,adj.,懷疑的；可疑的,6,學測進階,dubious claim
+durable,adj.,耐用的；持久的,5,學測進階,durability (n.)
+dwell,v.,居住；細想,5,學測進階,dwell on 糾結於
+dynamic,adj.,有活力的；動態的,5,學測進階,group dynamics
+eccentric,adj.,古怪的；離心的,6,學測進階,eccentric behavior
+elaborate,adj.,精緻的；詳盡的,5,學測進階,elaborate on 詳述
+eligible,adj.,有資格的；符合條件的,5,學測進階,be eligible for...
+eloquent,adj.,雄辯的；有說服力的,6,學測進階,eloquence (n.)
+embody,v.,體現；包含,6,學測進階,embodiment (n.)
+malicious,adj.,惡意的；懷恨的,6,學測進階,malicious software 惡意軟體
+mandatory,adj.,強制的；義務的,6,學測進階,同義於 compulsory
+manifest,v.,顯示；表明；顯現,6,學測進階,manifestation (n.)
+manipulate,v.,操縱；操作,5,學測進階,manipulation (n.)
+marginal,adj.,邊緣的；微小的,6,學測進階,marginalize (v.) 邊緣化
+masculine,adj.,男性的；有男子氣概的,5,學測進階,反義詞為 feminine
+massacre,n.,大屠殺；慘敗,6,學測進階,innocent massacre
+masterpiece,n.,傑作；名著,5,學測進階,literary masterpiece
+mechanism,n.,機制；機械裝置,5,學測進階,defense mechanism
+mediate,v.,調解；斡旋,6,學測進階,mediation (n.)
+medieval,adj.,中世紀的,6,學測進階,medieval history
+meditate,v.,冥想；沉思,6,學測進階,meditation (n.)
+melancholy,n.,憂鬱；悲哀,6,學測進階,兼作形容詞表「憂鬱的」
+merge,v.,合併；融入,5,學測進階,merger (n.) 企業併購
+merit,n.,優點；功績；價值,5,學測進階,meritocracy (n.)
+metaphor,n.,隱喻；暗喻,6,學測進階,metaphorical (adj.)
+meticulous,adj.,一絲不苟的；極細心的,6,學測進階,meticulously (adv.)
+migrate,v.,遷移；遷徙；移居,5,學測進階,migration (n.)
+militant,adj.,好戰的；激進的,6,學測進階,militant group
+mimic,v.,模仿；擬態,6,學測進階,三態 mimic-mimicked-mimicked
+minimize,v.,使減到最少；低估,5,學測進階,反義詞為 maximize
+misery,n.,痛苦；悲慘；窮困,5,學測進階,miserable (adj.)
+mitigate,v.,減輕；緩和,6,學測進階,mitigate the impact
+mobilize,v.,動員；調動,6,學測進階,mobilization (n.)
+modify,v.,修改；調整,5,學測進階,modification (n.)
+momentum,n.,動力；衝力；勢頭,6,學測進階,gain momentum
+monopoly,n.,壟斷；專賣,6,學測進階,monopolize (v.)
+monotonous,adj.,單調的；無聊的,6,學測進階,monotony (n.)
+mortal,adj.,凡人的；致命的；終有一死的,5,學測進階,immortal (adj.) 不朽的
+multitude,n.,眾多；群眾,6,學測進階,a multitude of 許多的
+municipal,adj.,市政的；地方自治的,6,學測進階,municipal government
+naive,adj.,天真的；幼稚的,5,學測進階,naivety (n.)
+narrative,n.,敘述；故事；敘事,6,學測進階,narrative style
+negligible,adj.,微不足道的；可忽略的,6,學測進階,negligible amount
+neutral,adj.,中立的；中性的,5,學測進階,remain neutral
+nomadic,adj.,遊牧的；流浪的,6,學測進階,nomadic tribe
+nominate,v.,提名；任命,5,學測進階,nomination (n.)
+norm,n.,規範；標準；常態,5,學測進階,social norms
+notorious,adj.,惡名昭彰的；聲名狼藉的,5,學測進階,be notorious for...
+nourish,v.,滋養；撫育；懷有,5,學測進階,nourishment (n.)
+novelty,n.,新奇；新穎；新奇事物,6,學測進階,novel (adj.) 新穎的
+nurture,v.,養育；培養；滋養,5,學測進階,nature vs. nurture
+oblige,v.,迫使；施恩於,5,學測進階,be obliged to + V
+obscure,adj.,模糊的；晦澀的；無名的,6,學測進階,兼作動詞表「遮掩」
+obsess,v.,使著迷；使困擾,5,學測進階,be obsessed with...
+obsolete,adj.,過時的；淘汰的,6,學測進階,obsolete technology
+obstinate,adj.,頑固的；固執的,6,學測進階,同義於 stubborn
+offspring,n.,後代；子孫；產物,5,學測進階,單複數同形
+ominous,adj.,不祥的；惡兆的,6,學測進階,ominous clouds
+opaque,adj.,不透明的；難懂的,6,學測進階,反義詞為 transparent
+optimal,adj.,最佳的；最理想的,6,學測進階,optimum (adj./n.)
+orient,v.,使適應；朝向；定位,5,學測進階,orientation (n.)
+ornament,n.,裝飾品；點綴,5,學測進階,ornamental (adj.)
+orthodox,adj.,正統的；傳統的,6,學測進階,orthodox beliefs
+outbreak,n.,爆發；突然發生,5,學測進階,outbreak of a disease
+outweigh,v.,比…更重要；勝過,6,學測進階,benefits outweigh risks
+overwhelm,v.,壓倒；使不知所措,5,學測進階,be overwhelmed by...
+pact,n.,條約；協定；公約,6,學測進階,peace pact
+paradox,n.,悖論；自相矛盾的話,6,學測進階,paradoxical (adj.)
+parallel,adj.,平行的；類似的,5,學測進階,be parallel to...
+paramount,adj.,至關重要的；最高的,6,學測進階,of paramount importance
+parasite,n.,寄生蟲；食客,5,學測進階,parasitic (adj.)
+partial,adj.,部分的；偏袒的,5,學測進階,partially (adv.)
+pastime,n.,消遣；娛樂,5,學測進階,favorite pastime
+patent,n.,專利；專利權,6,學測進階,apply for a patent
+pathetic,adj.,可悲的；可憐的；無用的,5,學測進階,pathetically (adv.)
+patron,n.,贊助人；老顧客,6,學測進階,patronage (n.)
+peculiar,adj.,奇怪的；特有的,5,學測進階,be peculiar to...
+pedestrian,n.,行人；步行者,5,學測進階,pedestrian zone
+peer,n.,同儕；同等地位的人,5,學測進階,peer pressure 同儕壓力
+penetrate,v.,穿透；滲透；洞察,5,學測進階,penetration (n.)
+perceive,v.,察覺；認為；理解,5,學測進階,perception (n.)
+peril,n.,嚴重危險；危機,6,學測進階,in peril 處於危險中
+peripheral,adj.,外圍的；次要的,6,學測進階,peripheral vision
+perish,v.,死亡；毀滅；腐爛,5,學測進階,perishable (adj.) 易腐敗的
+perpetual,adj.,永久的；不斷的,6,學測進階,perpetually (adv.)
+perplex,v.,使困惑；使複雜化,6,學測進階,perplexed (adj.)
+persecute,v.,迫害；虐待,6,學測進階,persecution (n.)
+persevere,v.,堅持不懈；不屈不撓,6,學測進階,perseverance (n.)
+persist,v.,堅持；持續存在,5,學測進階,persist in + V-ing
+perspective,n.,觀點；視角；透視法,5,學測進階,from my perspective
+pertinent,adj.,相關的；切題的,6,學測進階,be pertinent to...
+pessimistic,adj.,悲觀的,5,學測進階,pessimism (n.)
+petition,n.,請願書；訴狀,6,學測進階,sign a petition
+plausible,adj.,看似合理的；貌似有理的,6,學測進階,plausible explanation
+pledge,v.,發誓；保證；抵押,5,學測進階,pledge to + V
+plight,n.,困境；苦境,6,學測進階,the plight of refugees
+plunge,v.,暴跌；跳入；陷入,5,學測進階,plunge into...
+polarize,v.,使兩極分化,6,學測進階,polarization (n.)
+ponder,v.,沉思；仔細考慮,6,學測進階,ponder over/on...
+postpone,v.,延期；推遲,5,學測進階,postpone + V-ing
+potent,adj.,強有力的；有效的,6,學測進階,potent drug
+pragmatic,adj.,務實的；實用主義的,6,學測進階,pragmatism (n.)
+precaution,n.,預防措施；防備,5,學測進階,take precautions
+precede,v.,在…之前；領先,5,學測進階,preceding (adj.) 先前的
+predator,n.,掠食者；捕食性動物,5,學測進階,反義詞為 prey 獵物
+predominant,adj.,佔主導地位的；顯著的,6,學測進階,predominantly (adv.)
+preliminary,adj.,初步的；預備的,6,學測進階,preliminary results
+premise,n.,前提；假定；營業場所,6,學測進階,on the premise that...
+prestigious,adj.,有聲望的；受尊敬的,6,學測進階,prestigious university
+presumably,adv.,大概；推測起來,5,學測進階,presume (v.) 假定
+prevail,v.,盛行；佔優勢；戰勝,5,學測進階,prevailing (adj.)
+prevalent,adj.,普遍的；流行的,6,學測進階,prevalence (n.)
+primitive,adj.,原始的；早期的；簡陋的,5,學測進階,primitive society
+prior,adj.,先前的；優先的,5,學測進階,prior to 在…之前
+privilege,n.,特權；榮幸,5,學測進階,privileged (adj.)
+probe,v.,探查；調查；刺探,6,學測進階,probe into...
+proclaim,v.,宣告；聲明；顯示,6,學測進階,proclamation (n.)
+productive,adj.,多產的；有成效的,5,學測進階,productivity (n.)
+profound,adj.,深遠的；深刻的；淵博的,6,學測進階,profound impact
+prohibit,v.,禁止；阻止,5,學測進階,prohibit A from V-ing
+prominent,adj.,傑出的；著名的；顯著的,5,學測進階,prominence (n.)
+prone,adj.,易於…的；有…傾向的,6,學測進階,be prone to...
+propaganda,n.,政治宣傳；鼓吹,6,學測進階,spread propaganda
+prosperity,n.,繁榮；興旺,5,學測進階,prosperous (adj.)
+provoke,v.,激怒；挑釁；引起,5,學測進階,provocative (adj.)
+prudent,adj.,謹慎的；精明的,6,學測進階,prudence (n.)
+publicity,n.,宣傳；公眾關注,5,學測進階,bad publicity
+punctual,adj.,準時的；守時的,5,學測進階,punctuality (n.)
+radical,adj.,激進的；根本的；徹底的,5,學測進階,radical change
+rational,adj.,理性的；合理的,5,學測進階,irrational (adj.) 不理性的
+rebel,v.,反叛；反抗,5,學測進階,rebellion (n.)
+recession,n.,經濟衰退；不景氣,6,學測進階,economic recession
+recipient,n.,接受者；領受人,6,學測進階,Nobel Prize recipient
+reciprocal,adj.,互惠的；相互的,6,學測進階,reciprocal relationship
+reckless,adj.,魯莽的；不顧後果的,5,學測進階,reckless driving
+reconcile,v.,和解；調和；使一致,6,學測進階,reconciliation (n.)
+redundant,adj.,多餘的；被裁員的,6,學測進階,redundancy (n.)
+refine,v.,提煉；精煉；改進,5,學測進階,refined (adj.) 優雅的
+refrain,v.,克制；戒除；避免,6,學測進階,refrain from + V-ing
+refuge,n.,避難；庇護所,5,學測進階,refugee (n.) 難民
+regime,n.,政權；制度；養生法,6,學測進階,authoritarian regime
+reinforce,v.,加強；增援；強化,5,學測進階,reinforcement (n.)
+reluctant,adj.,勉強的；不情願的,5,學測進階,be reluctant to + V
+remedy,n.,治療法；補救辦法,5,學測進階,a remedy for...
+render,v.,使得；給予；提供,6,學測進階,render A + adj.
+renowned,adj.,著名的；享有盛譽的,6,學測進階,be renowned for...
+reproach,v.,責備；批評,6,學測進階,beyond reproach
+resemble,v.,像；與…相似,5,學測進階,resemblance (n.)
+resent,v.,怨恨；憤恨,5,學測進階,resentment (n.)
+reside,v.,居住；定居,5,學測進階,resident (n.) 居民
+resilient,adj.,有韌性的；能迅速恢復的,6,學測進階,resilience (n.)
+resolve,v.,解決；決心,5,學測進階,resolution (n.)
+respective,adj.,各自的；分別的,5,學測進階,respectively (adv.)
+restore,v.,恢復；修復；歸還,5,學測進階,restoration (n.)
+restrain,v.,抑制；克制；束縛,5,學測進階,restraint (n.)
+retain,v.,保留；保持；記住,5,學測進階,retention (n.)
+retreat,v.,撤退；退卻,5,學測進階,retreat from...
+retrieve,v.,取回；檢索；挽回,6,學測進階,information retrieval
+reveal,v.,揭露；顯示；洩漏,5,學測進階,revelation (n.)
+labor,n.,勞動；勞工,3,學測高頻,manual labor 體力勞動
+lack,v.,缺乏；不足,3,學測高頻,for lack of 由於缺乏
+landscape,n.,風景；地貌；局勢,4,學測高頻,cultural landscape
+latter,adj.,後者的；後半的,4,學測高頻,the former... the latter...
+laughter,n.,笑；笑聲,3,學測高頻,burst into laughter
+layer,n.,層；階層,3,學測高頻,ozone layer 臭氧層
+lecture,n.,演講；授課,3,學測高頻,give a lecture
+legal,adj.,合法的；法律的,3,學測高頻,illegal (adj.) 非法的
+leisure,n.,閒暇；休閒,4,學測高頻,at one's leisure
+liberal,adj.,開明的；自由的；慷慨的,4,學測高頻,liberal education
+liberty,n.,自由；自主權,4,學測高頻,at liberty to + V
+license,n.,執照；許可證,3,學測高頻,driver's license
+likely,adj.,可能的,2,學測高頻,be likely to + V
+limit,n.,限制；極限,2,學測高頻,limited (adj.) 有限的
+link,v.,連接；聯繫,3,學測高頻,link A to/with B
+liquid,n.,液體,3,學測高頻,兼作形容詞表「液態的」
+literature,n.,文學；文獻,4,學測高頻,literary (adj.) 文學的
+lively,adj.,活潑的；生動的,3,學測高頻,lively discussion
+load,n.,負擔；裝載量,3,學測高頻,a load of 大量的
+local,adj.,當地的；地方的,2,學測高頻,locally (adv.)
+locate,v.,位於；找出…的位置,3,學測高頻,be located in...
+logical,adj.,合乎邏輯的；合理的,4,學測高頻,logic (n.) 邏輯
+loyal,adj.,忠誠的；忠心的,4,學測高頻,be loyal to...
+luxury,n.,奢侈；奢侈品,4,學測高頻,luxurious (adj.)
+maintain,v.,維持；保養；主張,3,學測高頻,maintenance (n.)
+major,adj.,主要的；重大的,2,學測高頻,major in 主修
+majority,n.,大多數；多數,3,學測高頻,the majority of...
+manage,v.,管理；設法做到,2,學測高頻,manage to + V
+manner,n.,方式；態度；禮貌,3,學測高頻,good manners 禮貌
+manufacture,v.,製造；生產,4,學測高頻,manufacturer (n.)
+material,n.,材料；物質；資料,2,學測高頻,raw materials 原料
+matter,n.,事情；物質；問題,2,學測高頻,as a matter of fact
+mature,adj.,成熟的,4,學測高頻,maturity (n.)
+meanwhile,adv.,同時；在此期間,3,學測高頻,轉承詞表同時
+measure,v.,測量；衡量,3,學測高頻,take measures 採取措施
+medical,adj.,醫學的；醫療的,3,學測高頻,medical treatment
+mental,adj.,心理的；精神的；智力的,3,學測高頻,mental health
+mention,v.,提到；提及,2,學測高頻,not to mention 更不用說
+merely,adv.,僅僅；只不過,4,學測高頻,mere (adj.)
+method,n.,方法；辦法,2,學測高頻,scientific method
+military,adj.,軍事的；軍隊的,4,學測高頻,military service 兵役
+minor,adj.,較小的；次要的,3,學測高頻,minority (n.) 少數
+mission,n.,任務；使命；代表團,4,學測高頻,accomplish a mission
+mistake,n.,錯誤；誤會,2,學測高頻,by mistake 錯誤地
+mobile,adj.,可移動的；行動的,4,學測高頻,mobile phone
+moderate,adj.,適度的；溫和的,4,學測高頻,moderately (adv.)
+modern,adj.,現代的；近代的,2,學測高頻,modernize (v.)
+modest,adj.,謙虛的；適度的,4,學測高頻,modesty (n.)
+monitor,v.,監控；追蹤,4,學測高頻,兼作名詞表「螢幕；班長」
+moral,adj.,道德的；精神上的,4,學測高頻,morality (n.)
+motivate,v.,激勵；激發,4,學測高頻,motivation (n.)
+movement,n.,運動；移動；活動,3,學測高頻,social movement
+multiple,adj.,多重的；多樣的,4,學測高頻,multiple choices
+murder,n.,謀殺；兇殺,3,學測高頻,commit murder
+mutual,adj.,相互的；共同的,4,學測高頻,mutual understanding
+mysterious,adj.,神秘的；不可思議的,3,學測高頻,mystery (n.)
+narrow,adj.,狹窄的；狹隘的,2,學測高頻,narrow down 縮小範圍
+native,adj.,本地的；天生的,3,學測高頻,native speaker 母語人士
+natural,adj.,自然的；天生的,2,學測高頻,naturally (adv.)
+necessary,adj.,必要的；必然的,2,學測高頻,necessity (n.)
+negative,adj.,負面的；消極的；否定的,3,學測高頻,反義詞為 positive
+neglect,v.,疏忽；忽略,4,學測高頻,negligent (adj.)
+negotiate,v.,談判；協商,4,學測高頻,negotiation (n.)
+nervous,adj.,緊張的；神經質的,2,學測高頻,be nervous about...
+network,n.,網絡；人際網；電視網,3,學測高頻,social network
+normal,adj.,正常的；平常的,2,學測高頻,normally (adv.)
+notice,v.,注意到；察覺,2,學測高頻,noticeable (adj.)
+nuclear,adj.,核子的；原子能的,4,學測高頻,nuclear energy
+numerous,adj.,許多的；為數眾多的,4,學測高頻,同義於 many / countless
+nutrition,n.,營養；滋養,4,學測高頻,nutritious (adj.) 有營養的
+obey,v.,服從；遵守,3,學測高頻,obedient (adj.)
+object,n.,物體；目標；受詞,2,學測高頻,object to + V-ing 反對
+objective,adj.,客觀的；無偏見的,4,學測高頻,兼作名詞表「目標」
+observe,v.,觀察；遵守；慶祝,3,學測高頻,observation (n.)
+obstacle,n.,障礙；阻礙,4,學測高頻,overcome an obstacle
+obtain,v.,獲得；取得,3,學測高頻,obtain permission
+obvious,adj.,明顯的；顯而易見的,3,學測高頻,obviously (adv.)
+occasion,n.,場合；時機；盛會,3,學測高頻,on occasion 偶爾
+occupy,v.,佔據；使忙碌；居住,4,學測高頻,occupation (n.) 職業
+occur,v.,發生；出現；想到,3,學測高頻,it occurs to sb that...
+offend,v.,冒犯；得罪；違法,4,學測高頻,offensive (adj.)
+offer,v.,提供；主動提出,2,學測高頻,offer to + V
+official,adj.,官方的；正式的,3,學測高頻,兼作名詞表「官員」
+operate,v.,操作；運作；動手術,3,學測高頻,operation (n.)
+opinion,n.,意見；看法；主張,2,學測高頻,in my opinion
+opportunity,n.,機會；時機,3,學測高頻,seize an opportunity
+oppose,v.,反對；反抗,3,學測高頻,be opposed to + V-ing
+opposite,adj.,相反的；對面的,2,學測高頻,in the opposite direction
+optimistic,adj.,樂觀的,4,學測高頻,反義詞為 pessimistic
+option,n.,選擇；選項,4,學測高頻,optional (adj.) 非強迫的
+ordinary,adj.,普通的；平凡的,2,學測高頻,out of the ordinary 非凡
+organize,v.,組織；籌備；整理,2,學測高頻,organization (n.)
+origin,n.,起源；由來；出身,3,學測高頻,original (adj.) 原始的
+outcome,n.,結果；結局；成果,4,學測高頻,final outcome
+outline,n.,大綱；輪廓；概要,4,學測高頻,in outline 簡略地
+overcome,v.,克服；戰勝,3,學測高頻,三態 overcome-overcame-overcome
+overlook,v.,忽略；俯瞰；寬容,4,學測高頻,easily overlooked
+overseas,adv.,在海外；向海外,3,學測高頻,overseas students
+owe,v.,欠(債/情)；歸功於,3,學測高頻,owe A to B 把A歸功於B
+panel,n.,儀表板；座談小組；面板,4,學測高頻,panel discussion
+panic,n.,恐慌；驚慌,4,學測高頻,in a panic
+participate,v.,參加；參與,3,學測高頻,participate in...
+particular,adj.,特別的；特定的；挑剔的,3,學測高頻,in particular 尤其
+passion,n.,熱情；酷愛,4,學測高頻,passionate (adj.)
+patient,adj.,有耐心的,2,學測高頻,兼作名詞表「病人」
+pattern,n.,模式；圖案；典範,3,學測高頻,behavior pattern
+pause,v.,暫停；停頓,3,學測高頻,without pause
+perform,v.,表演；執行；表現,2,學測高頻,performance (n.)
+permanent,adj.,永久的；常設的,4,學測高頻,反義詞為 temporary
+permission,n.,允許；許可,3,學測高頻,permit (v.) 允許
+persuade,v.,說服；勸說,3,學測高頻,persuade A to + V
+phenomenon,n.,現象；奇蹟,4,學測高頻,複數形為 phenomena
+physical,adj.,身體的；物理的；物質的,3,學測高頻,physical education (PE)
+pioneer,n.,先驅；拓荒者,4,學測高頻,pioneer in...
+pleasant,adj.,令人愉快的；舒適的,2,學測高頻,pleasure (n.)
+plenty,n.,充足；大量,2,學測高頻,plenty of 許多的
+policy,n.,政策；方針；保單,3,學測高頻,foreign policy
+polite,adj.,有禮貌的；客氣的,2,學測高頻,impolite (adj.)
+pollute,v.,污染；玷污,3,學測高頻,pollution (n.)
+popular,adj.,受歡迎的；流行的；大眾的,2,學測高頻,popularity (n.)
+population,n.,人口；全體居民,2,學測高頻,aging population
+portable,adj.,可攜帶的；手提式的,4,學測高頻,portable charger
+positive,adj.,正面的；積極的；肯定的,3,學測高頻,positive attitude
+possess,v.,擁有；具備；支配,4,學測高頻,possession (n.)
+possible,adj.,可能的,2,學測高頻,possibility (n.)
+potential,adj.,潛在的；可能的,4,學測高頻,兼作名詞表「潛力」
+poverty,n.,貧窮；貧困,4,學測高頻,live in poverty
+practical,adj.,實際的；實用的,3,學測高頻,practically (adv.)
+praise,v.,讚美；表揚,3,學測高頻,praise A for B
+precious,adj.,珍貴的；寶貴的,3,學測高頻,precious time
+precise,adj.,精確的；準確的,4,學測高頻,precisely (adv.)
+predict,v.,預測；預言,4,學測高頻,prediction (n.)
+prefer,v.,較喜歡；寧願,2,學測高頻,prefer A to B
+prejudice,n.,偏見；成見,4,學測高頻,prejudice against...
+prepare,v.,準備；預備,2,學測高頻,preparation (n.)
+preserve,v.,保存；保護；醃製,4,學測高頻,preservation (n.)
+pressure,n.,壓力；壓迫,3,學測高頻,under pressure
+pretend,v.,假裝；裝作,3,學測高頻,pretend to + V
+prevent,v.,預防；阻止,3,學測高頻,prevent A from V-ing
+previous,adj.,先前的；以前的,3,學測高頻,previously (adv.)
+primary,adj.,主要的；初級的；原始的,4,學測高頻,primary school 小學
+principle,n.,原則；原理；信條,4,學測高頻,in principle 原則上
+priority,n.,優先權；優先事項,4,學測高頻,top priority
+privacy,n.,隱私；私密,4,學測高頻,invade one's privacy
+private,adj.,私人的；私立的；秘密的,3,學測高頻,in private 私下地
+process,n.,過程；步驟；加工,3,學測高頻,in the process of...
+produce,v.,生產；製造；產生,2,學測高頻,production (n.)
+profession,n.,職業；專業,4,學測高頻,professional (adj.)
+profit,n.,利潤；利益,3,學測高頻,make a profit
+progress,n.,進步；進展,2,學測高頻,make progress
+promote,v.,促進；推銷；晉升,4,學測高頻,promotion (n.)
+proper,adj.,適當的；恰當的,3,學測高頻,properly (adv.)
+property,n.,財產；房地產；特性,4,學測高頻,intellectual property
+proportion,n.,比例；部分；均衡,4,學測高頻,in proportion to...
+propose,v.,提議；求婚；打算,4,學測高頻,proposal (n.)
+protect,v.,保護；防護,2,學測高頻,protect A from B
+protest,v.,抗議；反對,4,學測高頻,protest against...
+prove,v.,證明；證實；結果是,2,學測高頻,proof (n.) 證據
+provide,v.,提供；供給,2,學測高頻,provide A with B
+psychology,n.,心理學；心理,4,學測高頻,psychological (adj.)
+public,adj.,公眾的；公開的；公立的,2,學測高頻,in public 公開地
+publish,v.,出版；發表；公布,3,學測高頻,publication (n.)
+punish,v.,懲罰；處罰,3,學測高頻,punishment (n.)
+purchase,v.,購買；採購,4,學測高頻,make a purchase
+purpose,n.,目的；意圖,2,學測高頻,on purpose 故意地
+pursue,v.,追求；從事；追趕,4,學測高頻,pursuit (n.)
+qualify,v.,使具有資格；合格,4,學測高頻,qualification (n.)
+quality,n.,品質；特質,2,學測高頻,high quality
+quantity,n.,數量；大量,3,學測高頻,in large quantities
+quit,v.,停止；辭職；戒掉,3,學測高頻,quit + V-ing
+rare,adj.,稀有的；罕見的,3,學測高頻,rarely (adv.) 很少
+react,v.,反應；起化學反應,3,學測高頻,react to...
+realize,v.,了解；實現,2,學測高頻,realization (n.)
+reasonable,adj.,合理的；公道的,3,學測高頻,reasonably (adv.)
+recall,v.,回想；召回,4,學測高頻,recall + V-ing
+recent,adj.,最近的；近來的,2,學測高頻,recently (adv.)
+recognize,v.,認出；承認；賞識,3,學測高頻,recognition (n.)
+recommend,v.,推薦；建議,3,學測高頻,recommendation (n.)
+recover,v.,恢復；康復；尋回,3,學測高頻,recover from...
+reduce,v.,減少；縮小；降低,3,學測高頻,reduction (n.)
+refer,v.,提到；參考；指的是,3,學測高頻,refer to...
+reflect,v.,反映；反射；深思,3,學測高頻,reflect on 深思
+reform,v.,改革；革新,4,學測高頻,economic reform
+refuse,v.,拒絕；回絕,2,學測高頻,refuse to + V
+regard,v.,把…視為；尊敬,3,學測高頻,regard A as B
+region,n.,地區；區域；領域,3,學測高頻,regional (adj.)
+register,v.,登記；註冊；掛號,4,學測高頻,registration (n.)
+regret,v.,後悔；遺憾,3,學測高頻,regret + V-ing
+regular,adj.,規律的；定期的；普通的,2,學測高頻,regularly (adv.)
+reject,v.,拒絕；排斥；駁回,4,學測高頻,rejection (n.)
+relate,v.,有關聯；敘述,3,學測高頻,be related to...
+relax,v.,放鬆；休息,2,學測高頻,relaxed / relaxing
+release,v.,釋放；發布；發行,4,學測高頻,release stress
+reliable,adj.,可靠的；可信賴的,4,學測高頻,rely on 依賴
+relief,n.,減輕；寬慰；救濟,4,學測高頻,relieve (v.) 減輕
+remain,v.,保持；依然；剩餘,2,學測高頻,remain + adj.
+remark,n.,評論；言論,4,學測高頻,remarkable (adj.) 非凡的
+remind,v.,提醒；使想起,2,學測高頻,remind A of B
+remote,adj.,偏遠的；遙遠的；微小的,4,學測高頻,remote control 遙控器
+remove,v.,移除；搬開；免職,3,學測高頻,removal (n.)
+sacrifice,v.,犧牲；獻出,4,學測高頻,make a sacrifice
+satisfy,v.,使滿意；滿足,2,學測高頻,satisfaction (n.)
+scare,v.,使驚嚇；使恐懼,2,學測高頻,scared / scary
+scatter,v.,散開；撒播,4,學測高頻,scattered (adj.)
+schedule,n.,時間表；進度表,3,學測高頻,ahead of / behind schedule
+scheme,n.,計畫；方案；陰謀,4,學測高頻,color scheme 配色方案
+scholar,n.,學者；獎學金得主,4,學測高頻,scholarship (n.) 獎學金
+scientific,adj.,科學的,3,學測高頻,scientist (n.)
+scold,v.,責罵；訓斥,3,學測高頻,scold A for B
+scream,v.,尖叫；大喊,2,學測高頻,scream for help
+search,v.,搜尋；尋找,2,學測高頻,in search of...
+secure,adj.,安全的；穩固的,4,學測高頻,security (n.) 安全
+seek,v.,尋找；尋求；企圖,3,學測高頻,三態 seek-sought-sought
+seize,v.,抓住；奪取；把握,4,學測高頻,seize the opportunity
+select,v.,選擇；挑選,3,學測高頻,selection (n.)
+senior,adj.,年長的；資深的；高年級的,3,學測高頻,senior high school
+sensitive,adj.,敏感的；體貼的,4,學測高頻,be sensitive to...
+separate,v.,分開；分離,2,學測高頻,separate A from B
+series,n.,一系列；連續劇,3,學測高頻,a series of...
+serious,adj.,嚴重的；嚴肅的；認真的,2,學測高頻,take... seriously
+serve,v.,服務；供應；擔任,2,學測高頻,service (n.)
+settle,v.,解決；定居；安頓,3,學測高頻,settle down 定居
+severe,adj.,嚴重的；嚴厲的；劇烈的,4,學測高頻,severely (adv.)
+shallow,adj.,淺的；膚淺的,3,學測高頻,反義詞為 deep
+shelter,n.,避難所；遮蔽處,4,學測高頻,take shelter from...
+shift,v.,轉移；改變；輪班,4,學測高頻,night shift 夜班
+shock,n.,震驚；衝擊；休克,3,學測高頻,shocked / shocking
+shortage,n.,短缺；不足,4,學測高頻,water shortage
+shrink,v.,縮小；收縮；退縮,4,學測高頻,三態 shrink-shrank-shrunk
+signal,n.,信號；暗號,3,學測高頻,traffic signal
+significant,adj.,重大的；顯著的；有意義的,4,學測高頻,significance (n.)
+similar,adj.,相似的；類似的,2,學測高頻,be similar to...
+sincere,adj.,真誠的；誠摯的,3,學測高頻,sincerely (adv.)
+situation,n.,情況；處境；局勢,2,學測高頻,in a difficult situation
+skillful,adj.,熟練的；技巧好的,3,學測高頻,be skillful at/in...
+slight,adj.,輕微的；些微的,3,學測高頻,slightly (adv.)
+smooth,adj.,光滑的；順利的,2,學測高頻,smoothly (adv.)
+social,adj.,社會的；社交的,2,學測高頻,social media 社群媒體
+society,n.,社會；社團；協會,2,學測高頻,modern society
+software,n.,軟體,4,學測高頻,反義詞為 hardware
+solid,adj.,固體的；堅固的；可靠的,3,學測高頻,solid evidence
+solution,n.,解決辦法；溶液,3,學測高頻,a solution to...
+solve,v.,解決；解答,2,學測高頻,solve a problem
+sorrow,n.,悲傷；悲痛,3,學測高頻,sorrowful (adj.)
+source,n.,來源；出處；根源,3,學測高頻,energy source
+specific,adj.,特定的；具體的；明確的,4,學測高頻,specifically (adv.)
+spirit,n.,精神；心靈；情緒,2,學測高頻,in high spirits 情緒高昂
+spread,v.,傳播；蔓延；展開,2,學測高頻,三態 spread-spread-spread
+squeeze,v.,擠壓；榨取,4,學測高頻,squeeze juice
+stable,adj.,穩定的；穩固的,4,學測高頻,stability (n.)
+standard,n.,標準；水準,3,學測高頻,living standard 生活水準
+stare,v.,凝視；盯著看,3,學測高頻,stare at...
+statement,n.,聲明；陳述；報表,4,學測高頻,make a statement
+status,n.,地位；身分；狀況,4,學測高頻,social status
+steady,adj.,穩步的；穩定的,4,學測高頻,steadily (adv.)
+stimulate,v.,刺激；激勵；促進,4,學測高頻,stimulation (n.)
+strategy,n.,策略；戰略,4,學測高頻,marketing strategy
+strength,n.,力量；優點；強度,3,學測高頻,strengthen (v.) 加強
+stress,n.,壓力；強調,3,學測高頻,stressful (adj.)
+stretch,v.,伸展；延伸；拉長,3,學測高頻,stretch out
+strict,adj.,嚴格的；嚴厲的,2,學測高頻,be strict with sb
+structure,n.,結構；構造；建築物,4,學測高頻,sentence structure
+struggle,v.,掙扎；奮鬥；努力,3,學測高頻,struggle to + V
+style,n.,風格；款式；文體,2,學測高頻,lifestyle 生活方式
+subject,n.,科目；主題；實驗對象,2,學測高頻,be subject to 易受…影響
+submit,v.,提交；呈遞；屈服,4,學測高頻,submit an application
+substance,n.,物質；實質；主旨,4,學測高頻,harmful substance
+substantial,adj.,大量的；實質的；可觀的,4,學測高頻,substantially (adv.)
+substitute,n.,代替品；替補者,4,學測高頻,substitute A for B
+succeed,v.,成功；繼承,2,學測高頻,succeed in + V-ing
+suffer,v.,遭受；受苦；患病,3,學測高頻,suffer from...
+sufficient,adj.,足夠的；充足的,4,學測高頻,同義於 enough / adequate
+suggest,v.,建議；暗示；表明,2,學測高頻,suggest + V-ing
+suitable,adj.,適合的；合適的,3,學測高頻,be suitable for...
+summary,n.,摘要；總結,3,學測高頻,in summary 總之
+supply,v.,供應；提供,3,學測高頻,supply and demand 供需
+support,v.,支持；支撐；撫養,2,學測高頻,in support of...
+suppose,v.,假設；認為；料想,2,學測高頻,be supposed to + V
+surface,n.,表面；外表,3,學測高頻,on the surface 表面上
+surround,v.,圍繞；包圍,3,學測高頻,surroundings (n.) 環境
+survey,n.,調查；測量,4,學測高頻,conduct a survey
+survive,v.,倖存；活下來；挺過,3,學測高頻,survival (n.)
+suspect,v.,懷疑；猜想,4,學測高頻,兼作名詞表「嫌疑犯」
+suspend,v.,暫停；懸掛；停學,4,學測高頻,suspension (n.)
+sustain,v.,維持；支撐；承受,4,學測高頻,sustainable (adj.) 永續的
+swallow,v.,吞嚥；忍受,3,學測高頻,兼作名詞表「燕子」
+symbol,n.,象徵；符號；標誌,3,學測高頻,symbolize (v.) 象徵
+sympathy,n.,同情；憐憫；贊同,4,學測高頻,sympathetic (adj.)
+symptom,n.,症狀；徵兆,4,學測高頻,flu symptoms
+system,n.,系統；制度；體系,2,學測高頻,systematic (adj.)
+talent,n.,天資；才能；人才,2,學測高頻,talented (adj.)
+target,n.,目標；靶子；對象,3,學測高頻,target audience
+technique,n.,技巧；技術；手法,4,學測高頻,technical (adj.)
+technology,n.,科技；工藝,3,學測高頻,technological (adj.)
+temperature,n.,溫度；體溫,2,學測高頻,take one's temperature
+temporary,adj.,暫時的；臨時的,4,學測高頻,temporarily (adv.)
+tend,v.,傾向於；照料,3,學測高頻,tend to + V
+tendency,n.,趨勢；傾向,4,學測高頻,have a tendency to + V
+tense,adj.,緊張的；拉緊的,4,學測高頻,tension (n.) 緊張局勢
+territory,n.,領土；領域；地盤,4,學測高頻,territorial (adj.)
+theme,n.,主題；題目,4,學測高頻,theme park 主題樂園
+theory,n.,理論；學說；原理,4,學測高頻,in theory 理論上
+therefore,adv.,因此；所以,3,學測高頻,轉承詞表因果
+thorough,adj.,徹底的；詳盡的；細心的,4,學測高頻,thoroughly (adv.)
+threat,n.,威脅；恐嚇；凶兆,4,學測高頻,threaten (v.) 威脅
+throughout,prep.,遍及；貫穿；自始至終,3,學測高頻,throughout the year
+tolerate,v.,容忍；寬容；耐受,4,學測高頻,tolerance (n.)
+tradition,n.,傳統；慣例,2,學測高頻,traditional (adj.)
+traffic,n.,交通；運輸；非法交易,2,學測高頻,traffic jam 塞車
+tragic,adj.,悲劇的；悲慘的,4,學測高頻,tragedy (n.)
+transfer,v.,轉移；轉學；轉帳,4,學測高頻,transfer A to B
+transform,v.,轉變；改造；使變形,4,學測高頻,transform A into B
+translate,v.,翻譯；轉化,3,學測高頻,translation (n.)
+transport,v.,運輸；運送,3,學測高頻,transportation (n.)
+trap,n.,陷阱；圈套,3,學測高頻,fall into a trap
+treasure,n.,財寶；珍品,3,學測高頻,兼作動詞表「珍惜」
+treat,v.,對待；治療；款待,2,學測高頻,treatment (n.)
+trend,n.,趨勢；潮流；動向,4,學測高頻,set a trend 引領潮流
+tropical,adj.,熱帶的；炎熱的,4,學測高頻,tropical rainforest
+typical,adj.,典型的；有代表性的,4,學測高頻,typically (adv.)
+unconscious,adj.,無意識的；昏迷的,4,學測高頻,反義詞為 conscious
+undergo,v.,經歷；經受；接受,4,學測高頻,三態 undergo-underwent-undergone
+unique,adj.,獨特的；獨一無二的,4,學測高頻,be unique to...
+unite,v.,聯合；團結；統一,3,學測高頻,united (adj.)
+universal,adj.,普遍的；全體的；宇宙的,4,學測高頻,universally (adv.)
+universe,n.,宇宙；萬物,3,學測高頻,in the universe
+update,v.,更新；使現代化,4,學測高頻,keep... updated
+urban,adj.,都市的；城市的,4,學測高頻,反義詞為 rural 鄉村的
+urge,v.,敦促；力勸；激勵,4,學測高頻,urge A to + V
+urgent,adj.,緊急的；迫切的,4,學測高頻,urgency (n.)
+valid,adj.,有效的；有根據的；正當的,4,學測高頻,invalid (adj.) 無效的
+valuable,adj.,有價值的；貴重的,2,學測高頻,invaluable 無價的
+value,n.,價值；價值觀,2,學測高頻,兼作動詞表「重視」
+variety,n.,多樣化；種類,3,學測高頻,a variety of 種種的
+various,adj.,各種各樣的；不同的,3,學測高頻,vary (v.) 變化
+vehicle,n.,車輛；交通工具；媒介,4,學測高頻,electric vehicle (EV)
+victim,n.,受害者；犧牲品,4,學測高頻,fall victim to...
+victory,n.,勝利；成功,3,學測高頻,win a victory
+violent,adj.,暴力的；猛烈的,3,學測高頻,violence (n.)
+virtual,adj.,虛擬的；實質上的,4,學測高頻,virtual reality (VR)
+visible,adj.,看得見的；明顯的,4,學測高頻,invisible (adj.) 看不見的
+vision,n.,視力；遠見；願景,4,學測高頻,have good vision
+vital,adj.,至關重要的；充滿活力的,4,學測高頻,play a vital role
+vivid,adj.,生動的；鮮明的；逼真的,4,學測高頻,vivid memory
+volunteer,n.,志工；自願者,3,學測高頻,volunteer to + V
+vote,v.,投票；表決,3,學測高頻,vote for / against
+wage,n.,工資；薪水,4,學測高頻,minimum wage 最低工資
+wander,v.,徘徊；漫步；走神,4,學測高頻,易與 wonder 混淆
+warn,v.,警告；告誡,2,學測高頻,warn A of/about B
+waste,v.,浪費；消耗,2,學測高頻,waste time + V-ing
+wealth,n.,財富；豐富,3,學測高頻,wealthy (adj.) 富有的
+weapon,n.,武器；兵器,3,學測高頻,nuclear weapons
+welfare,n.,福利；幸福；社會救濟,4,學測高頻,social welfare
+whisper,v.,低語；耳語；私下說,3,學測高頻,in a whisper 低聲地
+widespread,adj.,廣泛的；普遍的,4,學測高頻,widespread support
+willing,adj.,願意的；樂意的,3,學測高頻,be willing to + V
+wisdom,n.,智慧；明智,3,學測高頻,wise (adj.) 聰明的
+witness,n.,目擊者；證人,4,學測高頻,兼作動詞表「目擊」
+worth,adj.,值得的；值…錢的,2,學測高頻,be worth + V-ing
+youth,n.,青春；年輕時期；青年,3,學測高頻,youthful (adj.)
+revenue,n.,營收；稅收；歲入,5,學測進階,tax revenue
+reverse,v.,顛倒；逆轉；倒車,5,學測進階,in reverse 相反地
+revive,v.,使復甦；使復活；恢復,5,學測進階,revival (n.)
+rigid,adj.,嚴格的；死板的；僵硬的,5,學測進階,rigid rules
+rigorous,adj.,嚴謹的；嚴密的；嚴酷的,6,學測進階,rigorous training
+roam,v.,漫遊；閒逛；流浪,5,學測進階,roam the streets
+robust,adj.,強健的；健全的；堅定的,6,學測進階,robust economy
+ruthless,adj.,無情的；冷酷的；殘忍的,6,學測進階,ruthless dictator
+sabotage,v.,蓄意破壞；阻撓,6,學測進階,economic sabotage
+sacred,adj.,神聖的；宗教的,5,學測進階,sacred duty
+sanction,n.,制裁；批准；認可,6,學測進階,economic sanctions
+saturate,v.,使飽和；浸透,6,學測進階,saturated fat 飽和脂肪
+scarce,adj.,缺乏的；稀有的；不足的,5,學測進階,scarcity (n.)
+scent,n.,氣味；香味；蹤跡,5,學測進階,fragrant scent
+skeptical,adj.,懷疑的；抱持懷疑態度的,6,學測進階,be skeptical about...
+scrutiny,n.,詳細審查；仔細檢查,6,學測進階,under close scrutiny
+secular,adj.,世俗的；非宗教的,6,學測進階,secular society
+sedentary,adj.,久坐的；缺乏運動的,6,學測進階,sedentary lifestyle
+segregate,v.,隔離；分開,6,學測進階,segregation (n.)
+sentiment,n.,情緒；感傷；觀點,5,學測進階,public sentiment
+sequence,n.,順序；連續；一系列,5,學測進階,in sequence 依序
+serene,adj.,平靜的；安詳的；晴朗的,6,學測進階,serenity (n.)
+shatter,v.,粉碎；使破滅；極度震驚,5,學測進階,shatter dreams
+sheer,adj.,純粹的；十足的；陡峭的,5,學測進階,sheer luck 純屬運氣
+simultaneous,adj.,同時發生的；同步的,6,學測進階,simultaneously (adv.)
+slaughter,v.,屠宰；屠殺,6,學測進階,slaughterhouse 屠宰場
+slump,v.,暴跌；重重倒下；衰退,6,學測進階,economic slump
+soar,v.,高飛；猛增；暴漲,5,學測進階,soaring prices
+sober,adj.,清醒的；冷靜的；未醉的,5,學測進階,sober up 醒酒
+solidarity,n.,團結；一致,6,學測進階,show solidarity with...
+solitary,adj.,獨居的；孤獨的；單一的,6,學測進階,solitary confinement
+sophisticated,adj.,精密的；老練的；高雅的,5,學測進階,sophisticated technology
+sovereignty,n.,主權；統治權,6,學測進階,national sovereignty
+span,n.,跨度；一段時間；範圍,5,學測進階,life span 壽命
+spark,v.,引發；激起；閃耀,5,學測進階,spark controversy
+spectacular,adj.,壯觀的；驚人的,5,學測進階,spectacular view
+speculate,v.,推測；投機,6,學測進階,speculation (n.)
+sphere,n.,球體；領域；範圍,5,學測進階,sphere of influence
+spontaneous,adj.,自發的；自然的；無意識的,6,學測進階,spontaneously (adv.)
+stagnant,adj.,停滯的；不流動的；蕭條的,6,學測進階,stagnant economy
+stance,n.,立場；姿態；態度,6,學測進階,take a firm stance
+stark,adj.,鮮明的；荒涼的；完全的,6,學測進階,stark contrast 鮮明對比
+starve,v.,挨餓；餓死；極度渴望,5,學測進階,starvation (n.)
+stationary,adj.,靜止的；固定的,5,學測進階,易與 stationery 文具混淆
+stereotype,n.,刻板印象；陳腔濫調,5,學測進階,break stereotypes
+stern,adj.,嚴厲的；堅定的；嚴肅的,5,學測進階,stern warning
+stigma,n.,污名；恥辱,6,學測進階,social stigma
+strive,v.,努力；奮鬥；力求,5,學測進階,strive for excellence
+subordinate,adj.,下級的；次要的；從屬的,6,學測進階,兼作名詞表「部屬」
+subsequent,adj.,隨後的；後來的,5,學測進階,subsequently (adv.)
+subsidy,n.,補貼；津貼；補助金,6,學測進階,government subsidy
+subtle,adj.,微妙的；細微的；巧妙的,5,學測進階,subtle difference
+successive,adj.,連續的；接連的,5,學測進階,同義於 consecutive
+suffice,v.,足夠；滿足需要,6,學測進階,suffice it to say
+superficial,adj.,表面的；膚淺的,6,學測進階,superficial knowledge
+supervise,v.,監督；管理；指導,5,學測進階,supervision (n.)
+supplement,n.,補充物；增刊；營養品,5,學測進階,dietary supplement
+suppress,v.,鎮壓；抑制；隱瞞,5,學測進階,suppress emotions
+surpass,v.,超過；勝過；超越,5,學測進階,surpass expectations
+surveillance,n.,監視；監督,6,學測進階,surveillance camera
+susceptible,adj.,易受影響的；易感染的,6,學測進階,be susceptible to...
+swift,adj.,迅速的；敏捷的；快的,5,學測進階,swift action
+synthesize,v.,合成；綜合,6,學測進階,synthesis (n.)
+tackle,v.,處理；應付；阻截,5,學測進階,tackle a problem
+tangible,adj.,有形的；切實的；可觸摸的,6,學測進階,tangible benefits
+tedious,adj.,單調乏味的；沉悶的,5,學測進階,tedious work
+temperament,n.,氣質；性情；性格,6,學測進階,artistic temperament
+tempt,v.,引誘；吸引；誘惑,5,學測進階,temptation (n.)
+tentative,adj.,暫定的；試探性的；猶豫的,6,學測進階,tentative plan
+terminate,v.,終止；結束；解僱,5,學測進階,termination (n.)
+terrain,n.,地形；地勢；領域,6,學測進階,mountainous terrain
+testify,v.,作證；證明；表明,6,學測進階,testimony (n.) 證詞
+thrive,v.,興旺；繁榮；茁壯成長,5,學測進階,thriving business
+threshold,n.,門檻；開端；臨界點,6,學測進階,on the threshold of...
+timid,adj.,膽小的；羞怯的,5,學測進階,timidity (n.)
+toxic,adj.,有毒的；中毒的,5,學測進階,toxic waste
+trait,n.,特徵；特點；品質,5,學測進階,personality trait
+tranquil,adj.,寧靜的；安靜的；平靜的,6,學測進階,tranquility (n.)
+transcend,v.,超越；勝過,6,學測進階,transcend boundaries
+transient,adj.,短暫的；轉瞬即逝的,6,學測進階,transient pleasure
+transparent,adj.,透明的；顯然的；坦率的,5,學測進階,transparency (n.)
+trauma,n.,創傷；外傷；痛苦經歷,6,學測進階,traumatic (adj.)
+treacherous,adj.,背叛的；危險的；不可靠的,6,學測進階,treacherous roads
+trigger,v.,觸發；引起；發動,5,學測進階,trigger a reaction
+trivial,adj.,瑣碎的；微不足道的,5,學測進階,trivial matters
+turbulent,adj.,動盪的；混亂的；狂暴的,6,學測進階,turbulence (n.) 亂流
+turmoil,n.,混亂；騷動；動盪,6,學測進階,political turmoil
+ultimate,adj.,最終的；根本的；極限的,5,學測進階,ultimately (adv.)
+unanimous,adj.,全體一致的；無異議的,6,學測進階,unanimous decision
+undermine,v.,暗中破壞；削弱,6,學測進階,undermine confidence
+undertake,v.,承擔；從事；保證,5,學測進階,undertake a task
+unfold,v.,展開；揭露；發展,5,學測進階,as the story unfolds
+unprecedented,adj.,史無前例的；空前的,6,學測進階,unprecedented scale
+uphold,v.,維護；支持；贊成,6,學測進階,uphold justice
+utilize,v.,利用；使用,5,學測進階,utilization (n.)
+utter,v.,說出；發出(聲音),5,學測進階,兼作形容詞表「完全的」
+vacant,adj.,空的；空缺的；茫然的,5,學測進階,vacancy (n.) 空缺
+vague,adj.,模糊的；不明確的；含糊的,5,學測進階,vaguely (adv.)
+vanish,v.,消失；突然不見；絕跡,5,學測進階,vanish into thin air
+versatile,adj.,多才多藝的；多用途的,6,學測進階,versatility (n.)
+viable,adj.,可行的；能存活的,6,學測進階,viable alternative
+vigorous,adj.,精力充沛的；有力的,5,學測進階,vigorously (adv.)
+violate,v.,違反；違背；侵犯,5,學測進階,violation (n.)
+virtue,n.,美德；德行；優點,5,學測進階,by virtue of 憑藉
+vulnerable,adj.,易受傷的；脆弱的,5,學測進階,be vulnerable to...
+warrant,n.,授權令；正當理由；保證,6,學測進階,search warrant 搜索票
+weary,adj.,疲倦的；厭煩的,5,學測進階,be weary of...
+wholesome,adj.,有益健康的；健全的,6,學測進階,wholesome food
+withstand,v.,經受；抵抗；耐得住,5,學測進階,withstand pressure
+zeal,n.,熱情；熱忱；狂熱,6,學測進階,zealous (adj.) 熱心的
