@@ -1,0 +1,2484 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>學測英文 1–10 題｜詞彙專攻與遺忘曲線複習工具</title>
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --surface-2: #f0f2f6;
+    --border: #e2e6ee;
+    --border-strong: #cbd2df;
+    --text: #161b26;
+    --text-muted: #5c667a;
+    --text-subtle: #8892a6;
+    --accent: #2563eb;
+    --accent-hover: #1d4ed8;
+    --accent-soft: #eff6ff;
+    --accent-border: #bfdbfe;
+    --success: #15803d;
+    --success-bg: #f0fdf4;
+    --success-border: #bbf7d0;
+    --danger: #b91c1c;
+    --danger-bg: #fef2f2;
+    --danger-border: #fecaca;
+    --warn: #b45309;
+    --warn-bg: #fffbeb;
+    --warn-border: #fde68a;
+    --purple: #6d28d9;
+    --purple-bg: #f5f3ff;
+    --purple-border: #ddd6fe;
+    --star: #eab308;
+    --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.05);
+    --shadow-md: 0 6px 20px rgba(16, 24, 40, 0.06);
+    --radius: 14px;
+    --radius-sm: 9px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  [data-theme="dark"] {
+    --bg: #0f1218;
+    --surface: #171b24;
+    --surface-2: #1f2532;
+    --border: #2a3142;
+    --border-strong: #3a445b;
+    --text: #eef2f8;
+    --text-muted: #9aa5b8;
+    --text-subtle: #6b768c;
+    --accent: #3b82f6;
+    --accent-hover: #60a5fa;
+    --accent-soft: rgba(59, 130, 246, 0.14);
+    --accent-border: rgba(59, 130, 246, 0.35);
+    --success: #4ade80;
+    --success-bg: rgba(34, 197, 94, 0.13);
+    --success-border: rgba(34, 197, 94, 0.35);
+    --danger: #f87171;
+    --danger-bg: rgba(239, 68, 68, 0.14);
+    --danger-border: rgba(239, 68, 68, 0.35);
+    --warn: #fbbf24;
+    --warn-bg: rgba(245, 158, 11, 0.14);
+    --warn-border: rgba(245, 158, 11, 0.35);
+    --purple: #c084fc;
+    --purple-bg: rgba(168, 85, 247, 0.15);
+    --purple-border: rgba(168, 85, 247, 0.35);
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+
+  /* Layout */
+  .app-shell {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 16px 16px 88px;
+  }
+
+  /* Top Header */
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-badge {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    background: var(--accent);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-weight: 800;
+    font-size: 14px;
+    letter-spacing: -0.02em;
+    flex-shrink: 0;
+  }
+  .brand h1 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: -0.01em;
+  }
+  .brand small {
+    display: block;
+    font-size: 12px;
+    color: var(--text-muted);
+    font-weight: 400;
+  }
+
+  .topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* Mode Switcher (Mode A / Mode B) */
+  .mode-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 6px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .mode-btn {
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text-muted);
+    border-radius: 10px;
+    padding: 10px 14px;
+    text-align: left;
+    cursor: pointer;
+    transition: all 0.16s ease;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .mode-btn:hover { background: var(--surface-2); color: var(--text); }
+  .mode-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+  .mode-btn .mode-title {
+    font-weight: 700;
+    font-size: 14px;
+    display: block;
+  }
+  .mode-btn .mode-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    display: block;
+    margin-top: 1px;
+  }
+  .mode-btn.active .mode-sub { color: var(--text-muted); }
+  .mode-count {
+    font-family: var(--mono);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--surface-2);
+    color: var(--text-muted);
+    white-space: nowrap;
+  }
+  .mode-btn.active .mode-count {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  /* Navigation Tabs */
+  .nav-tabs {
+    display: flex;
+    gap: 6px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 4px;
+    border-radius: 11px;
+  }
+  .nav-tab {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.15s;
+  }
+  .nav-tab:hover { color: var(--text); }
+  .nav-tab.active {
+    background: var(--surface-2);
+    color: var(--text);
+  }
+
+  /* Generic Buttons */
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 7px 13px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: all 0.14s ease;
+    white-space: nowrap;
+  }
+  .btn:hover:not(:disabled) {
+    border-color: var(--border-strong);
+    background: var(--surface-2);
+  }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+  }
+  .btn-danger-soft {
+    background: var(--danger-bg);
+    border-color: var(--danger-border);
+    color: var(--danger);
+  }
+  .btn-danger-soft:hover:not(:disabled) {
+    filter: brightness(0.96);
+  }
+  .btn-icon {
+    padding: 7px 10px;
+  }
+  .btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  /* Control Strip */
+  .control-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .control-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .stat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    padding: 4px 10px;
+    border-radius: 999px;
+  }
+  .stat-pill strong {
+    color: var(--text);
+    font-family: var(--mono);
+    font-weight: 700;
+  }
+  .select-sm {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-family: var(--font);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .slider-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+  .slider-wrap input[type="range"] {
+    width: 96px;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+  .pace-val {
+    font-family: var(--mono);
+    font-weight: 700;
+    color: var(--accent);
+    min-width: 36px;
+  }
+  .toggle-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+    background: var(--surface-2);
+    border: 1px solid transparent;
+    padding: 4px 10px;
+    border-radius: 999px;
+    cursor: pointer;
+    user-select: none;
+  }
+  .toggle-chip.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+
+  /* Main Quiz Card */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 22px;
+    box-shadow: var(--shadow-md);
+  }
+  .quiz-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 14px;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .badge {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    border: 1px solid transparent;
+  }
+  .badge-level { background: var(--surface-2); color: var(--text-muted); font-family: var(--mono); }
+  .badge-hot { background: var(--danger-bg); color: var(--danger); border-color: var(--danger-border); }
+  .badge-poly { background: var(--purple-bg); color: var(--purple); border-color: var(--purple-border); }
+  .badge-trap { background: var(--warn-bg); color: var(--warn); border-color: var(--warn-border); }
+  .badge-core { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+  .badge-status { background: var(--surface-2); color: var(--text-muted); }
+  .badge-due { background: var(--warn-bg); color: var(--warn); }
+  .badge-new { background: var(--success-bg); color: var(--success); }
+  .badge-src-a { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+  .badge-src-b { background: var(--purple-bg); color: var(--purple); border-color: var(--purple-border); }
+
+  .quiz-actions-top {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .star-btn {
+    font-size: 16px;
+    line-height: 1;
+    color: var(--text-subtle);
+  }
+  .star-btn.starred {
+    color: var(--star);
+    border-color: var(--warn-border);
+    background: var(--warn-bg);
+  }
+
+  .prompt-area {
+    text-align: center;
+    padding: 18px 10px 22px;
+  }
+  .prompt-dir {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-subtle);
+    letter-spacing: 0.04em;
+    margin-bottom: 8px;
+  }
+  .prompt-main {
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    margin: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .prompt-pos {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: var(--mono);
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 2px 10px;
+    border-radius: 7px;
+    margin-top: 8px;
+  }
+  .speak-inline {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    cursor: pointer;
+    display: inline-grid;
+    place-items: center;
+    font-size: 17px;
+    transition: 0.15s;
+  }
+  .speak-inline:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  /* Options Grid */
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+  }
+  .opt-btn {
+    position: relative;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: all 0.14s ease;
+    font-family: var(--font);
+    min-height: 62px;
+  }
+  .opt-btn:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    transform: translateY(-1px);
+  }
+  .opt-btn:disabled { cursor: default; }
+  .opt-key {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    color: var(--text-muted);
+    font-family: var(--mono);
+    font-size: 13px;
+    font-weight: 700;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+  }
+  .opt-text {
+    font-size: 16px;
+    font-weight: 600;
+    word-break: break-word;
+  }
+  .opt-btn.correct {
+    border-color: var(--success);
+    background: var(--success-bg);
+    color: var(--success);
+  }
+  .opt-btn.correct .opt-key {
+    background: var(--success);
+    color: #fff;
+  }
+  .opt-btn.wrong {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+    color: var(--danger);
+  }
+  .opt-btn.wrong .opt-key {
+    background: var(--danger);
+    color: #fff;
+  }
+  .opt-btn.dimmed {
+    opacity: 0.55;
+  }
+
+  /* Pre-answer action bar */
+  .pre-answer-bar {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+  }
+  .idk-btn {
+    padding: 10px 22px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  /* Post-answer Reveal Panel */
+  .reveal-panel {
+    margin-top: 18px;
+    border-top: 1px solid var(--border);
+    padding-top: 18px;
+    animation: fadeIn 0.18s ease;
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .answer-banner {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 12px 15px;
+    border-radius: 11px;
+    margin-bottom: 14px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+  }
+  .answer-banner.ok { background: var(--success-bg); border-color: var(--success-border); }
+  .answer-banner.bad { background: var(--danger-bg); border-color: var(--danger-border); }
+  .answer-title {
+    font-weight: 800;
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+  .answer-banner.ok .answer-title { color: var(--success); }
+  .answer-banner.bad .answer-title { color: var(--danger); }
+  .answer-example {
+    font-size: 13.5px;
+    color: var(--text);
+    margin: 4px 0 2px;
+  }
+  .answer-note {
+    font-size: 12.5px;
+    color: var(--text-muted);
+  }
+
+  /* 4-option breakdown */
+  .breakdown-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 0.04em;
+    margin: 0 0 8px;
+  }
+  .breakdown-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .bd-item {
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    border-radius: 10px;
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+  .bd-item.is-target {
+    border-color: var(--success-border);
+    background: var(--success-bg);
+  }
+  .bd-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 2px;
+  }
+  .bd-word { font-weight: 700; font-size: 14px; }
+  .bd-pos { font-family: var(--mono); font-size: 11.5px; color: var(--text-muted); }
+  .bd-zh { color: var(--text); font-size: 13px; }
+  .bd-tip { color: var(--text-muted); font-size: 11.5px; margin-top: 2px; }
+
+  /* SM-2 Rating Bar */
+  .srs-section {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  .srs-buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    flex: 1;
+    min-width: 280px;
+  }
+  .srs-btn {
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    border-radius: 10px;
+    padding: 8px 10px;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.14s ease;
+    font-family: var(--font);
+  }
+  .srs-btn:hover { border-color: var(--border-strong); background: var(--surface-2); }
+  .srs-btn .srs-k {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-subtle);
+    display: inline-block;
+    margin-right: 4px;
+  }
+  .srs-btn .srs-label { font-size: 13px; font-weight: 700; }
+  .srs-btn .srs-next {
+    display: block;
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 2px;
+    font-family: var(--mono);
+  }
+  .srs-btn.selected[data-q="0"] { border-color: var(--danger); background: var(--danger-bg); color: var(--danger); }
+  .srs-btn.selected[data-q="1"] { border-color: var(--warn); background: var(--warn-bg); color: var(--warn); }
+  .srs-btn.selected[data-q="2"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  .srs-btn.selected[data-q="3"] { border-color: var(--success); background: var(--success-bg); color: var(--success); }
+
+  .next-btn {
+    padding: 12px 22px;
+    font-size: 14px;
+    border-radius: 10px;
+    min-width: 136px;
+  }
+
+  /* Bank Management View */
+  .bank-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .search-input {
+    flex: 1;
+    min-width: 200px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    padding: 8px 12px;
+    border-radius: 9px;
+    font-size: 13.5px;
+    font-family: var(--font);
+  }
+  .search-input:focus { outline: 2px solid var(--accent-border); border-color: var(--accent); }
+
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  th, td {
+    padding: 10px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  th {
+    background: var(--surface-2);
+    color: var(--text-muted);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  tr:last-child td { border-bottom: none; }
+  tr.mastered-row { opacity: 0.55; }
+  .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Import & Backup View */
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .section-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: var(--shadow-sm);
+  }
+  .section-box h2 {
+    font-size: 15.5px;
+    margin: 0 0 6px;
+  }
+  .section-box p {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0 0 12px;
+  }
+  .dropzone {
+    border: 1.5px dashed var(--border-strong);
+    border-radius: 11px;
+    padding: 18px;
+    text-align: center;
+    background: var(--surface-2);
+    cursor: pointer;
+    margin-bottom: 10px;
+    transition: 0.15s;
+  }
+  .dropzone:hover, .dropzone.dragover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  textarea.code-area {
+    width: 100%;
+    min-height: 120px;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    border-radius: 9px;
+    padding: 10px;
+    font-family: var(--mono);
+    font-size: 12.5px;
+    resize: vertical;
+  }
+
+  /* Keyboard Shortcut Bar (Fixed Bottom) */
+  .shortcut-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 8px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    font-size: 12px;
+    color: var(--text-muted);
+    z-index: 40;
+    backdrop-filter: blur(8px);
+  }
+  .sc-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  kbd {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 5px;
+    border: 1px solid var(--border-strong);
+    background: var(--surface-2);
+    color: var(--text);
+  }
+
+  /* Toast */
+  .toast-wrap {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    z-index: 90;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    pointer-events: none;
+  }
+  .toast {
+    background: var(--text);
+    color: var(--bg);
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: var(--shadow-md);
+    animation: fadeIn 0.16s ease;
+    max-width: 320px;
+  }
+
+  .hidden { display: none !important; }
+  .empty-state {
+    text-align: center;
+    padding: 40px 16px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 720px) {
+    .mode-bar, .options-grid, .breakdown-grid, .grid-2 {
+      grid-template-columns: 1fr;
+    }
+    .srs-buttons {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    .shortcut-bar {
+      display: none;
+    }
+    .app-shell {
+      padding-bottom: 28px;
+    }
+  }
+</style>
+</head>
+<body>
+<div class="toast-wrap" id="toastWrap"></div>
+
+<div class="app-shell">
+  <!-- Top Header -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">GSAT</div>
+      <div>
+        <h1>學測英文 1–10 題詞彙專攻</h1>
+        <small>考前 30 天動態遺忘曲線・支援萬字離線擴充</small>
+      </div>
+    </div>
+    <div class="topbar-right">
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-view="quiz">測驗專攻</button>
+        <button class="nav-tab" data-view="bank">題庫總覽</button>
+        <button class="nav-tab" data-view="import">匯入與備份</button>
+      </nav>
+      <button class="btn btn-icon" id="themeToggle" title="切換亮色 / 暗色模式">☀️ 亮色</button>
+    </div>
+  </header>
+
+  <!-- Triple Mode Switcher -->
+  <section class="mode-bar" aria-label="題庫模式切換">
+    <button class="mode-btn active" id="modeABtn" data-mode="A">
+      <div>
+        <span class="mode-title">模式 A｜精華必考庫</span>
+        <span class="mode-sub">Lv.3–5 必考・嚴格遺忘曲線排程</span>
+      </div>
+      <span class="mode-count" id="modeACount">0 詞</span>
+    </button>
+    <button class="mode-btn" id="modeBBtn" data-mode="B">
+      <div>
+        <span class="mode-title">模式 B｜大範圍盲測庫</span>
+        <span class="mode-sub">Lv.3–6 全隨機・錯題自動連動 A</span>
+      </div>
+      <span class="mode-count" id="modeBCount">0 詞</span>
+    </button>
+    <button class="mode-btn" id="modeABBtn" data-mode="AB">
+      <div>
+        <span class="mode-title">模式 A+B｜黃金比例混抽</span>
+        <span class="mode-sub" id="modeABSub">70% 精華遺忘曲線 + 30% 大範圍盲測</span>
+      </div>
+      <span class="mode-count" id="modeABCount">70/30</span>
+    </button>
+  </section>
+
+  <!-- VIEW 1: QUIZ -->
+  <main id="view-quiz">
+    <div class="control-strip">
+      <div class="control-group">
+        <span class="stat-pill">待複習 <strong id="statDue">0</strong></span>
+        <span class="stat-pill">未測新字 <strong id="statNew">0</strong></span>
+        <span class="stat-pill">今日完成 <strong id="statDone">0</strong></span>
+        <span class="stat-pill">正確率 <strong id="statAcc">--</strong></span>
+      </div>
+      <div class="control-group">
+        <select class="select-sm hidden" id="abRatioSelect" title="模式 A+B 黃金比例設定">
+          <option value="0.8">混抽 80% A / 20% B</option>
+          <option value="0.7" selected>混抽 70% A / 30% B</option>
+          <option value="0.6">混抽 60% A / 40% B</option>
+          <option value="0.5">混抽 50% A / 50% B</option>
+        </select>
+        <select class="select-sm" id="directionSelect" title="出題方向">
+          <option value="mixed">混合出題 (英↔中)</option>
+          <option value="en2zh">看英文選中文</option>
+          <option value="zh2en">看中文選英文</option>
+        </select>
+        <button class="toggle-chip" id="onlyMistakeToggle" title="只出錯題本與星號單字">★ 只考錯題/星號</button>
+        <button class="toggle-chip active" id="autoSpeakToggle" title="出題或揭曉時自動朗讀英文">🔊 自動發音</button>
+        <div class="slider-wrap" title="調整遺忘曲線複習間隔倍率（0.7x 密集 ～ 1.3x 寬鬆）">
+          <span>節奏</span>
+          <input type="range" id="paceSlider" min="0.7" max="1.3" step="0.05" value="1.0" />
+          <span class="pace-val" id="paceVal">1.00x</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" id="quizCard">
+      <div class="quiz-header">
+        <div class="badges" id="questionBadges"></div>
+        <div class="quiz-actions-top">
+          <button class="btn btn-sm star-btn" id="starBtn" title="切換星號標記 (快捷鍵 S)">☆ 星號</button>
+          <button class="btn btn-sm" id="masterBtn" title="標記為已精熟，不再出題">✓ 剔除已會</button>
+        </div>
+      </div>
+
+      <div class="prompt-area" id="promptArea">
+        <div class="prompt-dir" id="promptDir">看英文選中文</div>
+        <div class="prompt-main">
+          <span id="promptText">Loading...</span>
+          <button class="speak-inline" id="speakBtn" title="朗讀英文發音 (空白鍵 Space)">🔊</button>
+        </div>
+        <div><span class="prompt-pos" id="promptPos">v.</span></div>
+      </div>
+
+      <div class="options-grid" id="optionsGrid"></div>
+
+      <div class="pre-answer-bar" id="preAnswerBar">
+        <button class="btn btn-danger-soft idk-btn" id="idkBtn">
+          直接不會（秒看答案） <kbd>0</kbd> / <kbd>X</kbd>
+        </button>
+      </div>
+
+      <!-- Post-answer Reveal -->
+      <div class="reveal-panel hidden" id="revealPanel">
+        <div class="answer-banner" id="answerBanner">
+          <div>
+            <div class="answer-title" id="answerTitle"></div>
+            <div class="answer-example" id="answerExample"></div>
+            <div class="answer-note" id="answerNote"></div>
+          </div>
+          <button class="btn btn-sm" id="speakRevealBtn">🔊 重聽發音</button>
+        </div>
+
+        <div class="breakdown-title">四選項精準解析</div>
+        <div class="breakdown-grid" id="breakdownGrid"></div>
+
+        <div class="srs-section">
+          <div class="srs-buttons" id="srsButtons">
+            <button class="srs-btn" data-q="0">
+              <span class="srs-k">Q</span><span class="srs-label">答錯重置</span>
+              <span class="srs-next" id="nextInt0">當日重測</span>
+            </button>
+            <button class="srs-btn" data-q="1">
+              <span class="srs-k">W</span><span class="srs-label">吃力</span>
+              <span class="srs-next" id="nextInt1">1 天後</span>
+            </button>
+            <button class="srs-btn" data-q="2">
+              <span class="srs-k">E</span><span class="srs-label">順利</span>
+              <span class="srs-next" id="nextInt2">2 天後</span>
+            </button>
+            <button class="srs-btn" data-q="3">
+              <span class="srs-k">R</span><span class="srs-label">秒殺</span>
+              <span class="srs-next" id="nextInt3">4 天後</span>
+            </button>
+          </div>
+          <button class="btn btn-primary next-btn" id="nextBtn">
+            下一題 <kbd style="background:rgba(255,255,255,0.2);color:#fff;border-color:rgba(255,255,255,0.35)">Enter</kbd>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card empty-state hidden" id="emptyQuizState">
+      <h3>目前篩選條件下沒有可測驗的單字</h3>
+      <p id="emptyQuizMsg">所有單字都已標記精熟，或尚未收錄錯題／星號單字。</p>
+      <div style="margin-top:12px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-primary" id="clearMistakeFilterBtn">顯示全部單字</button>
+        <button class="btn" id="goToBankBtn">前往題庫總覽</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- VIEW 2: BANK MANAGEMENT -->
+  <section id="view-bank" class="hidden">
+    <div class="card">
+      <div class="bank-toolbar">
+        <input type="text" class="search-input" id="bankSearch" placeholder="搜尋英文單字、中文解釋或考點筆記..." />
+        <select class="select-sm" id="bankScopeFilter">
+          <option value="all">全部狀態</option>
+          <option value="essence">模式 A｜精華必考庫</option>
+          <option value="mistake">錯題本</option>
+          <option value="starred">★ 星號收藏</option>
+          <option value="due">今日待複習</option>
+          <option value="mastered">✓ 已精熟（已剔除）</option>
+        </select>
+        <select class="select-sm" id="bankPosFilter">
+          <option value="all">全部詞性</option>
+          <option value="v.">v. 動詞</option>
+          <option value="n.">n. 名詞</option>
+          <option value="adj.">adj. 形容詞</option>
+          <option value="adv.">adv. 副詞</option>
+        </select>
+        <select class="select-sm" id="bankTagFilter">
+          <option value="all">全部標籤</option>
+          <option value="歷屆高頻必考">歷屆高頻必考</option>
+          <option value="熟詞僻義">熟詞僻義</option>
+          <option value="形似誘答字">形似誘答字</option>
+          <option value="中高階核心">中高階核心</option>
+          <option value="自訂匯入">自訂匯入</option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>單字</th>
+              <th>詞性</th>
+              <th>中文解釋與考點</th>
+              <th>標籤 / 級數</th>
+              <th>複習狀態</th>
+              <th>操作</th>
+            </tr>
+          </thead>
+          <tbody id="bankTableBody"></tbody>
+        </table>
+      </div>
+
+      <div class="pagination">
+        <span id="bankCountInfo">共 0 筆</span>
+        <div style="display:flex;gap:6px;align-items:center;">
+          <button class="btn btn-sm" id="prevPageBtn">上一頁</button>
+          <span id="pageInfo" style="font-family:var(--mono);">1 / 1</span>
+          <button class="btn btn-sm" id="nextPageBtn">下一頁</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIEW 3: IMPORT & BACKUP -->
+  <section id="view-import" class="hidden">
+    <div class="grid-2">
+      <!-- Mass Import -->
+      <div class="section-box">
+        <h2>萬字級單字庫匯入（支援 18,000 單）</h2>
+        <p>支援上傳 <code>.csv</code> / <code>.txt</code> 檔或直接批次貼上。採用瀏覽器 IndexedDB 離線儲存，輕鬆容納萬字以上。</p>
+        <div class="dropzone" id="dropzone">
+          <div style="font-weight:700;margin-bottom:4px;">點擊選擇檔案，或將 .csv / .txt 拖曳至此</div>
+          <div style="font-size:12px;color:var(--text-muted);">格式範例：<code>word, pos, 中文解釋, 級數(選填), 標籤(選填), 筆記(選填)</code>（支援逗號 / Tab / 空白）</div>
+          <input type="file" id="fileInput" accept=".csv,.txt" class="hidden" />
+        </div>
+        <textarea class="code-area" id="pasteImportArea" placeholder="也可直接貼上多行單字，例如：&#10;abandon, v., 放棄；遺棄, 4&#10;ambiguous	adj.	模稜兩可的	5&#10;resilient adj. 有韌性的"></textarea>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-top:10px;">
+          <select class="select-sm" id="importTargetPool">
+            <option value="B">匯入至：模式 B（大範圍盲測庫）</option>
+            <option value="A">匯入至：模式 A（精華必考庫）</option>
+          </select>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sm" id="downloadSampleCsv">下載範例 CSV</button>
+            <button class="btn btn-primary btn-sm" id="runPasteImportBtn">執行匯入</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Backup & Sync -->
+      <div class="section-box">
+        <h2>進度代碼匯出／匯入與離線備份</h2>
+        <p>所有匯入單字、錯題本、星號與遺忘曲線進度皆自動儲存於本機。可匯出備份檔或複製進度代碼跨裝置同步。</p>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
+          <button class="btn btn-primary btn-sm" id="exportJsonBtn">下載完整備份 (.json)</button>
+          <button class="btn btn-sm" id="generateCodeBtn">產生進度代碼</button>
+          <button class="btn btn-sm" id="copyCodeBtn">複製代碼</button>
+        </div>
+        <textarea class="code-area" id="backupCodeArea" placeholder="點「產生進度代碼」會顯示於此；或在此貼上進度代碼／JSON 並點擊下方還原。"></textarea>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-top:10px;">
+          <label class="btn btn-sm" style="cursor:pointer;">
+            從 .json 檔還原
+            <input type="file" id="restoreFileInput" accept=".json" class="hidden" />
+          </label>
+          <div style="display:flex;gap:6px;">
+            <button class="btn btn-sm" id="restoreCodeBtn">套用進度代碼</button>
+            <button class="btn btn-danger-soft btn-sm" id="resetAllBtn">重置全部進度</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Bottom Keyboard Shortcut Bar -->
+<footer class="shortcut-bar" aria-label="鍵盤快捷鍵提示">
+  <span class="sc-item"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd> 選 A/B/C/D</span>
+  <span class="sc-item"><kbd>0</kbd> / <kbd>X</kbd> 直接不會</span>
+  <span class="sc-item"><kbd>Space</kbd> 朗讀發音</span>
+  <span class="sc-item"><kbd>Q</kbd><kbd>W</kbd><kbd>E</kbd><kbd>R</kbd> 遺忘曲線回饋</span>
+  <span class="sc-item"><kbd>S</kbd> 星號</span>
+  <span class="sc-item"><kbd>Enter</kbd> 下一題</span>
+</footer>
+
+<script>
+(() => {
+  'use strict';
+
+  /* =========================================================
+     1. Built-in Curated GSAT Level 3-6 Vocabulary Data
+     ========================================================= */
+  const BUILTIN_VOCAB = [{"id": "builtin_1", "word": "accommodate", "pos": "v.", "zh": "容納；提供住宿；適應", "level": 5, "tag": "歷屆高頻必考", "note": "注意雙 c 雙 m；常考容納人數或配合需求", "example": "The new auditorium can accommodate up to 800 students.", "inEssence": true}, {"id": "builtin_2", "word": "accumulate", "pos": "v.", "zh": "累積；積聚", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 wealth, experience, dust", "example": "Over the years, she accumulated a vast collection of rare stamps.", "inEssence": true}, {"id": "builtin_3", "word": "adequate", "pos": "adj.", "zh": "足夠的；適當的", "level": 4, "tag": "歷屆高頻必考", "note": "同義字 sufficient；反義 inadequate", "example": "Make sure you get adequate sleep before the GSAT exam.", "inEssence": true}, {"id": "builtin_4", "word": "advocate", "pos": "v.", "zh": "提倡；擁護", "level": 5, "tag": "歷屆高頻必考", "note": "也可當名詞「提倡者」", "example": "Many doctors advocate a balanced diet and regular exercise.", "inEssence": true}, {"id": "builtin_5", "word": "allocate", "pos": "v.", "zh": "分配；撥出（資金/時間）", "level": 5, "tag": "歷屆高頻必考", "note": "常考 allocate resources / funds to...", "example": "The city council decided to allocate more funds to public parks.", "inEssence": true}, {"id": "builtin_6", "word": "alternative", "pos": "n.", "zh": "替代方案；選擇", "level": 4, "tag": "歷屆高頻必考", "note": "也可當形容詞「替代的」，常考 alternative energy", "example": "Solar power is a clean alternative to fossil fuels.", "inEssence": true}, {"id": "builtin_7", "word": "ambiguous", "pos": "adj.", "zh": "模稜兩可的；含糊不清的", "level": 5, "tag": "歷屆高頻必考", "note": "同義 vague；反義 explicit", "example": "His ambiguous reply left everyone wondering what he really meant.", "inEssence": true}, {"id": "builtin_8", "word": "anticipate", "pos": "v.", "zh": "預期；預料", "level": 5, "tag": "歷屆高頻必考", "note": "後面接 V-ing 或 that 子句", "example": "We anticipate that traffic will be heavy during the holiday.", "inEssence": true}, {"id": "builtin_9", "word": "apparent", "pos": "adj.", "zh": "明顯的；顯而易見的", "level": 4, "tag": "歷屆高頻必考", "note": "副詞 apparently（顯然地）學測超高頻", "example": "It soon became apparent that the plan would not work.", "inEssence": true}, {"id": "builtin_10", "word": "appropriate", "pos": "adj.", "zh": "適當的；合適的", "level": 4, "tag": "歷屆高頻必考", "note": "反義 inappropriate；常考 be appropriate for", "example": "Jeans are not appropriate attire for a formal job interview.", "inEssence": true}, {"id": "builtin_11", "word": "arbitrary", "pos": "adj.", "zh": "任意的；武斷的", "level": 5, "tag": "歷屆高頻必考", "note": "指缺乏客觀標準的決定", "example": "The judge was criticized for making an arbitrary decision.", "inEssence": true}, {"id": "builtin_12", "word": "attribute", "pos": "v.", "zh": "歸因於；把…歸功於", "level": 5, "tag": "歷屆高頻必考", "note": "必背片語 attribute A to B（把A歸因於B）", "example": "She attributes her success to hard work and persistence.", "inEssence": true}, {"id": "builtin_13", "word": "authentic", "pos": "adj.", "zh": "真正的；道地的；可信的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 authentic cuisine（道地料理）或真跡", "example": "Experts confirmed that the painting is an authentic Van Gogh.", "inEssence": true}, {"id": "builtin_14", "word": "catastrophe", "pos": "n.", "zh": "大災難；浩劫", "level": 5, "tag": "歷屆高頻必考", "note": "同義 disaster；形容詞 catastrophic", "example": "The oil spill caused an environmental catastrophe along the coast.", "inEssence": true}, {"id": "builtin_15", "word": "collaborate", "pos": "v.", "zh": "合作；協作", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 with（與某人合作）", "example": "Scientists from ten countries collaborated on the vaccine project.", "inEssence": true}, {"id": "builtin_16", "word": "compensate", "pos": "v.", "zh": "補償；彌補", "level": 5, "tag": "歷屆高頻必考", "note": "必背搭配 compensate for", "example": "Nothing can compensate for the loss of a loved one.", "inEssence": true}, {"id": "builtin_17", "word": "comprehensive", "pos": "adj.", "zh": "全面的；詳盡的", "level": 5, "tag": "歷屆高頻必考", "note": "區分 comprehensible（可理解的）", "example": "The guide provides a comprehensive overview of Taiwan's history.", "inEssence": true}, {"id": "builtin_18", "word": "compromise", "pos": "n.", "zh": "妥協；折衷方案", "level": 4, "tag": "歷屆高頻必考", "note": "也可當動詞「妥協；危及」", "example": "After hours of debate, both sides finally reached a compromise.", "inEssence": true}, {"id": "builtin_19", "word": "consequence", "pos": "n.", "zh": "後果；結果", "level": 4, "tag": "歷屆高頻必考", "note": "常考 in consequence / as a consequence", "example": "You must be prepared to face the consequences of your actions.", "inEssence": true}, {"id": "builtin_20", "word": "consistent", "pos": "adj.", "zh": "一致的；始終如一的", "level": 4, "tag": "歷屆高頻必考", "note": "搭配 with（與…一致）", "example": "Her test scores have been remarkably consistent all semester.", "inEssence": true}, {"id": "builtin_21", "word": "contemporary", "pos": "adj.", "zh": "當代的；同時代的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 contemporary art / society", "example": "The museum features works by contemporary Taiwanese artists.", "inEssence": true}, {"id": "builtin_22", "word": "contradict", "pos": "v.", "zh": "反駁；與…矛盾", "level": 5, "tag": "歷屆高頻必考", "note": "名詞 contradiction（矛盾）", "example": "His latest statement directly contradicts what he said yesterday.", "inEssence": true}, {"id": "builtin_23", "word": "controversial", "pos": "adj.", "zh": "有爭議的", "level": 5, "tag": "歷屆高頻必考", "note": "名詞 controversy；學測閱讀與詞彙雙重常客", "example": "The government's new tax policy sparked a controversial debate.", "inEssence": true}, {"id": "builtin_24", "word": "conventional", "pos": "adj.", "zh": "傳統的；慣例的", "level": 5, "tag": "歷屆高頻必考", "note": "同義 traditional；常考 conventional wisdom", "example": "She prefers conventional teaching methods over online apps.", "inEssence": true}, {"id": "builtin_25", "word": "crucial", "pos": "adj.", "zh": "至關重要的；關鍵的", "level": 4, "tag": "歷屆高頻必考", "note": "同義 vital / critical", "example": "Early detection is crucial to surviving this type of disease.", "inEssence": true}, {"id": "builtin_26", "word": "deprive", "pos": "v.", "zh": "剝奪；使喪失", "level": 5, "tag": "歷屆高頻必考", "note": "必背句型 deprive sb. of sth.", "example": "Heavy noise at night deprived the residents of peaceful sleep.", "inEssence": true}, {"id": "builtin_27", "word": "deteriorate", "pos": "v.", "zh": "惡化；退步", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 health, weather, relations", "example": "Air quality began to deteriorate rapidly during the drought.", "inEssence": true}, {"id": "builtin_28", "word": "diminish", "pos": "v.", "zh": "減少；減弱", "level": 5, "tag": "歷屆高頻必考", "note": "同義 decrease / decline", "example": "The pain gradually diminished after he took the medicine.", "inEssence": true}, {"id": "builtin_29", "word": "distinguish", "pos": "v.", "zh": "區分；辨別", "level": 4, "tag": "歷屆高頻必考", "note": "搭配 distinguish A from B；distinguished 傑出的", "example": "It is difficult to distinguish the twins from one another.", "inEssence": true}, {"id": "builtin_30", "word": "diverse", "pos": "adj.", "zh": "多元的；各式各樣的", "level": 4, "tag": "歷屆高頻必考", "note": "名詞 diversity（多樣性）", "example": "Taipei is known for its diverse culinary scene.", "inEssence": true}, {"id": "builtin_31", "word": "domestic", "pos": "adj.", "zh": "國內的；家庭的；馴養的", "level": 4, "tag": "歷屆高頻必考", "note": "常考 domestic flight（國內航班）、domestic violence", "example": "Domestic tourism surged after the long weekend began.", "inEssence": true}, {"id": "builtin_32", "word": "dominant", "pos": "adj.", "zh": "占優勢的；主導的", "level": 5, "tag": "歷屆高頻必考", "note": "動詞 dominate；常考 dominant role", "example": "English has become the dominant language in global business.", "inEssence": true}, {"id": "builtin_33", "word": "eliminate", "pos": "v.", "zh": "消除；淘汰", "level": 4, "tag": "歷屆高頻必考", "note": "同義 get rid of / remove", "example": "The new filter can eliminate 99% of airborne bacteria.", "inEssence": true}, {"id": "builtin_34", "word": "emerge", "pos": "v.", "zh": "出現；浮現；擺脫困境", "level": 4, "tag": "歷屆高頻必考", "note": "名詞 emergence（出現），區分 emergency（緊急情況）", "example": "New evidence emerged that cleared the suspect of all charges.", "inEssence": true}, {"id": "builtin_35", "word": "enhance", "pos": "v.", "zh": "提升；增強", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 skills, reputation, quality", "example": "Reading daily can greatly enhance your vocabulary.", "inEssence": true}, {"id": "builtin_36", "word": "equivalent", "pos": "adj.", "zh": "相等的；等值的", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 to（be equivalent to）", "example": "One mile is roughly equivalent to 1.6 kilometers.", "inEssence": true}, {"id": "builtin_37", "word": "exaggerate", "pos": "v.", "zh": "誇大；言過其實", "level": 4, "tag": "歷屆高頻必考", "note": "同義 overstate；反義 understate", "example": "He tends to exaggerate the size of the fish he catches.", "inEssence": true}, {"id": "builtin_38", "word": "exceed", "pos": "v.", "zh": "超過；超越", "level": 4, "tag": "歷屆高頻必考", "note": "常考 exceed the speed limit / expectations", "example": "The final cost of the project exceeded our original budget.", "inEssence": true}, {"id": "builtin_39", "word": "facilitate", "pos": "v.", "zh": "促進；使便利", "level": 5, "tag": "歷屆高頻必考", "note": "名詞 facility（設施）", "example": "High-speed rail has greatly facilitated travel across Taiwan.", "inEssence": true}, {"id": "builtin_40", "word": "feasible", "pos": "adj.", "zh": "可行的；行得通的", "level": 5, "tag": "歷屆高頻必考", "note": "同義 practical / viable", "example": "The committee is studying whether the subway extension is feasible.", "inEssence": true}, {"id": "builtin_41", "word": "fluctuate", "pos": "v.", "zh": "波動；起伏不定", "level": 5, "tag": "歷屆高頻必考", "note": "常考價格、氣溫、匯率的波動", "example": "Vegetable prices tend to fluctuate sharply after a typhoon.", "inEssence": true}, {"id": "builtin_42", "word": "foster", "pos": "v.", "zh": "培養；促進；收養", "level": 5, "tag": "歷屆高頻必考", "note": "常考 foster creativity / cooperation", "example": "Group projects help foster teamwork among students.", "inEssence": true}, {"id": "builtin_43", "word": "implement", "pos": "v.", "zh": "實施；執行", "level": 5, "tag": "歷屆高頻必考", "note": "同義 carry out / execute；常搭配 policy, plan", "example": "The school will implement a new recycling program next month.", "inEssence": true}, {"id": "builtin_44", "word": "incentive", "pos": "n.", "zh": "誘因；動機；獎勵", "level": 5, "tag": "歷屆高頻必考", "note": "常考 financial incentive（金錢誘因）", "example": "Tax breaks give companies a strong incentive to go green.", "inEssence": true}, {"id": "builtin_45", "word": "inevitable", "pos": "adj.", "zh": "不可避免的；必然的", "level": 5, "tag": "歷屆高頻必考", "note": "同義 unavoidable；字根 evit = avoid", "example": "With rising costs, a slight price increase seemed inevitable.", "inEssence": true}, {"id": "builtin_46", "word": "inhibit", "pos": "v.", "zh": "抑制；妨礙", "level": 5, "tag": "歷屆高頻必考", "note": "常考 inhibit growth / development", "example": "Fear of failure can inhibit students from asking questions.", "inEssence": true}, {"id": "builtin_47", "word": "integrity", "pos": "n.", "zh": "正直；誠信；完整", "level": 5, "tag": "歷屆高頻必考", "note": "常考 academic integrity（學術誠信）", "example": "A journalist must uphold the highest standards of integrity.", "inEssence": true}, {"id": "builtin_48", "word": "legitimate", "pos": "adj.", "zh": "合法的；正當的；合情理的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 legitimate concern（合理的擔憂）", "example": "The residents raised legitimate concerns about the new factory.", "inEssence": true}, {"id": "builtin_49", "word": "manipulate", "pos": "v.", "zh": "操縱；巧妙處理", "level": 5, "tag": "歷屆高頻必考", "note": "常考 manipulate data / public opinion", "example": "Critics accused the company of trying to manipulate the media.", "inEssence": true}, {"id": "builtin_50", "word": "notorious", "pos": "adj.", "zh": "惡名昭彰的", "level": 5, "tag": "歷屆高頻必考", "note": "負面版 famous；常搭配 for", "example": "That intersection is notorious for its frequent traffic accidents.", "inEssence": true}, {"id": "builtin_51", "word": "obstacle", "pos": "n.", "zh": "障礙；阻礙", "level": 4, "tag": "歷屆高頻必考", "note": "常考 overcome an obstacle（克服障礙）", "example": "Lack of funding was the main obstacle to completing the bridge.", "inEssence": true}, {"id": "builtin_52", "word": "overwhelm", "pos": "v.", "zh": "壓倒；使不知所措；淹沒", "level": 5, "tag": "歷屆高頻必考", "note": "形容詞 overwhelming（壓倒性的）", "example": "She felt overwhelmed by the sheer volume of homework.", "inEssence": true}, {"id": "builtin_53", "word": "perceive", "pos": "v.", "zh": "察覺；看待；理解", "level": 5, "tag": "歷屆高頻必考", "note": "名詞 perception；常考 perceive A as B", "example": "How consumers perceive a brand directly affects its sales.", "inEssence": true}, {"id": "builtin_54", "word": "plausible", "pos": "adj.", "zh": "似乎有理的；可信的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 plausible explanation（合理解釋）", "example": "The detective found her alibi completely plausible.", "inEssence": true}, {"id": "builtin_55", "word": "precaution", "pos": "n.", "zh": "預防措施；防範", "level": 5, "tag": "歷屆高頻必考", "note": "固定搭配 take precautions（採取預防措施）", "example": "Residents took extra precautions before the typhoon arrived.", "inEssence": true}, {"id": "builtin_56", "word": "prejudice", "pos": "n.", "zh": "偏見；成見", "level": 4, "tag": "歷屆高頻必考", "note": "常搭配 against；同義 bias", "example": "Education plays a key role in reducing racial prejudice.", "inEssence": true}, {"id": "builtin_57", "word": "prevail", "pos": "v.", "zh": "盛行；占上風；獲勝", "level": 5, "tag": "歷屆高頻必考", "note": "形容詞 prevalent（普遍的）", "example": "In the end, common sense prevailed over panic.", "inEssence": true}, {"id": "builtin_58", "word": "prohibit", "pos": "v.", "zh": "禁止；阻止", "level": 4, "tag": "歷屆高頻必考", "note": "搭配 prohibit sb. from V-ing", "example": "Smoking is strictly prohibited inside the MRT station.", "inEssence": true}, {"id": "builtin_59", "word": "prominent", "pos": "adj.", "zh": "傑出的；顯著的；突出的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 prominent figure（傑出人物）", "example": "She played a prominent role in the environmental movement.", "inEssence": true}, {"id": "builtin_60", "word": "provoke", "pos": "v.", "zh": "激怒；引起；挑起", "level": 5, "tag": "歷屆高頻必考", "note": "常考 provoke anger / debate / criticism", "example": "His careless remarks provoked outrage among the audience.", "inEssence": true}, {"id": "builtin_61", "word": "reluctant", "pos": "adj.", "zh": "不情願的；勉強的", "level": 5, "tag": "歷屆高頻必考", "note": "搭配 be reluctant to V；同義 unwilling", "example": "Many elderly people are reluctant to use mobile payment apps.", "inEssence": true}, {"id": "builtin_62", "word": "resemble", "pos": "v.", "zh": "像；類似", "level": 4, "tag": "歷屆高頻必考", "note": "及物動詞，後面直接接受詞，不可加 with 或 to", "example": "The younger sister closely resembles her mother.", "inEssence": true}, {"id": "builtin_63", "word": "resent", "pos": "v.", "zh": "怨恨；憤慨", "level": 5, "tag": "歷屆高頻必考", "note": "後面接名詞或 V-ing；名詞 resentment", "example": "He bitterly resented being treated like a child.", "inEssence": true}, {"id": "builtin_64", "word": "restrain", "pos": "v.", "zh": "克制；抑制；約束", "level": 5, "tag": "歷屆高頻必考", "note": "搭配 restrain oneself from V-ing", "example": "She could barely restrain her laughter during the speech.", "inEssence": true}, {"id": "builtin_65", "word": "revenue", "pos": "n.", "zh": "稅收；總收入", "level": 5, "tag": "歷屆高頻必考", "note": "常指政府稅收或企業營收", "example": "Tourism accounts for a large share of the town's revenue.", "inEssence": true}, {"id": "builtin_66", "word": "scarce", "pos": "adj.", "zh": "稀少的；缺乏的", "level": 4, "tag": "歷屆高頻必考", "note": "副詞 scarcely（幾乎不）；名詞 scarcity", "example": "Fresh water becomes scarce during the dry summer months.", "inEssence": true}, {"id": "builtin_67", "word": "simultaneous", "pos": "adj.", "zh": "同時發生的", "level": 5, "tag": "歷屆高頻必考", "note": "副詞 simultaneously 學測常考", "example": "The two concerts were broadcast simultaneously online.", "inEssence": true}, {"id": "builtin_68", "word": "skeptical", "pos": "adj.", "zh": "懷疑的；存疑的", "level": 5, "tag": "歷屆高頻必考", "note": "常搭配 about / of；同義 doubtful", "example": "Scientists remain skeptical about the unproven weight-loss pill.", "inEssence": true}, {"id": "builtin_69", "word": "sophisticated", "pos": "adj.", "zh": "精密的；老練的；高雅的", "level": 5, "tag": "歷屆高頻必考", "note": "常修飾設備（精密）或品味（高雅）", "example": "Modern smartphones rely on highly sophisticated microchips.", "inEssence": true}, {"id": "builtin_70", "word": "spontaneous", "pos": "adj.", "zh": "自發的；即興的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 spontaneous applause（自發掌聲）", "example": "We took a spontaneous road trip to Hualien over the weekend.", "inEssence": true}, {"id": "builtin_71", "word": "substantial", "pos": "adj.", "zh": "大量的；可觀的；實質的", "level": 5, "tag": "歷屆高頻必考", "note": "同義 considerable / significant", "example": "The charity received a substantial donation from an alumnus.", "inEssence": true}, {"id": "builtin_72", "word": "subtle", "pos": "adj.", "zh": "微妙的；細微的；不易察覺的", "level": 5, "tag": "歷屆高頻必考", "note": "注意 b 不發音！常考 subtle difference", "example": "There is a subtle difference between the two shades of blue.", "inEssence": true}, {"id": "builtin_73", "word": "superficial", "pos": "adj.", "zh": "膚淺的；表面的", "level": 5, "tag": "歷屆高頻必考", "note": "反義 profound / thorough", "example": "His report offered only a superficial analysis of the issue.", "inEssence": true}, {"id": "builtin_74", "word": "sustain", "pos": "v.", "zh": "維持；支撐；遭受（傷害）", "level": 5, "tag": "歷屆高頻必考", "note": "形容詞 sustainable（永續的）超高頻", "example": "The region cannot sustain such rapid population growth.", "inEssence": true}, {"id": "builtin_75", "word": "tentative", "pos": "adj.", "zh": "暫定的；試探性的", "level": 5, "tag": "歷屆高頻必考", "note": "常考 tentative plan / schedule", "example": "We have made tentative plans to visit Japan in July.", "inEssence": true}, {"id": "builtin_76", "word": "tremendous", "pos": "adj.", "zh": "巨大的；極大的", "level": 4, "tag": "歷屆高頻必考", "note": "同義 enormous / immense", "example": "The team made tremendous progress in just three weeks.", "inEssence": true}, {"id": "builtin_77", "word": "trivial", "pos": "adj.", "zh": "瑣碎的；微不足道的", "level": 5, "tag": "歷屆高頻必考", "note": "反義 significant / crucial", "example": "Don't waste your energy arguing over trivial matters.", "inEssence": true}, {"id": "builtin_78", "word": "undermine", "pos": "v.", "zh": "暗中破壞；削弱", "level": 5, "tag": "歷屆高頻必考", "note": "常考 undermine confidence / trust", "example": "Constant criticism can seriously undermine a child's confidence.", "inEssence": true}, {"id": "builtin_79", "word": "versatile", "pos": "adj.", "zh": "多才多藝的；多用途的", "level": 5, "tag": "歷屆高頻必考", "note": "形容人（全能）或工具/食材（多用途）", "example": "Eggs are one of the most versatile ingredients in cooking.", "inEssence": true}, {"id": "builtin_80", "word": "vulnerable", "pos": "adj.", "zh": "脆弱的；易受傷害的", "level": 5, "tag": "歷屆高頻必考", "note": "固定搭配 be vulnerable to", "example": "Young children are especially vulnerable to seasonal flu.", "inEssence": true}, {"id": "builtin_81", "word": "address", "pos": "v.", "zh": "處理（問題）；向…演說", "level": 3, "tag": "熟詞僻義", "note": "熟義：地址；學測必考：address an issue（處理問題）", "example": "The government must take immediate action to address climate change.", "inEssence": true}, {"id": "builtin_82", "word": "appreciate", "pos": "v.", "zh": "體會；理解；增值", "level": 3, "tag": "熟詞僻義", "note": "熟義：感謝/欣賞；學測常考「體認到」或房價「增值」", "example": "You can't fully appreciate the difficulty until you try it yourself.", "inEssence": true}, {"id": "builtin_83", "word": "arrest", "pos": "v.", "zh": "吸引（注意）；阻止（蔓延）", "level": 4, "tag": "熟詞僻義", "note": "熟義：逮捕；僻義：arrest one's attention", "example": "The bright colors of the poster immediately arrested my attention.", "inEssence": true}, {"id": "builtin_84", "word": "charge", "pos": "v.", "zh": "控告；收費；衝鋒", "level": 3, "tag": "熟詞僻義", "note": "搭配 charge sb. with（控告某人犯…罪）", "example": "The suspect was formally charged with theft.", "inEssence": true}, {"id": "builtin_85", "word": "company", "pos": "n.", "zh": "陪伴；同伴", "level": 3, "tag": "熟詞僻義", "note": "熟義：公司；必背 keep sb. company（陪伴某人）", "example": "I always enjoy your company during long train rides.", "inEssence": true}, {"id": "builtin_86", "word": "contain", "pos": "v.", "zh": "克制；遏止（疫情/情緒）", "level": 3, "tag": "熟詞僻義", "note": "熟義：包含；學測常考 contain the spread of the virus", "example": "Firefighters worked all night to contain the forest fire.", "inEssence": true}, {"id": "builtin_87", "word": "contract", "pos": "v.", "zh": "感染（疾病）；收縮", "level": 4, "tag": "熟詞僻義", "note": "熟義：合約；動詞考 contract a disease（染病）", "example": "Several travelers contracted a rare virus while abroad.", "inEssence": true}, {"id": "builtin_88", "word": "cover", "pos": "v.", "zh": "報導；足以支付；涵蓋", "level": 3, "tag": "熟詞僻義", "note": "熟義：覆蓋；常考 cover the expenses（支付費用）", "example": "The scholarship is enough to cover all of her tuition fees.", "inEssence": true}, {"id": "builtin_89", "word": "credit", "pos": "n.", "zh": "功勞；學分；信用", "level": 3, "tag": "熟詞僻義", "note": "必背 take credit for（居功）、give credit to", "example": "She deserves full credit for organizing the charity concert.", "inEssence": true}, {"id": "builtin_90", "word": "critical", "pos": "adj.", "zh": "關鍵的；危急的；批評的", "level": 4, "tag": "熟詞僻義", "note": "三義皆常考！in critical condition（病危）", "example": "Water is critical to the survival of all living organisms.", "inEssence": true}, {"id": "builtin_91", "word": "deliver", "pos": "v.", "zh": "發表（演說）；兌現（承諾）；接生", "level": 3, "tag": "熟詞僻義", "note": "熟義：運送；常考 deliver a speech", "example": "The principal delivered an inspiring speech at graduation.", "inEssence": true}, {"id": "builtin_92", "word": "develop", "pos": "v.", "zh": "患（病）；養成（習慣）；沖洗底片", "level": 3, "tag": "熟詞僻義", "note": "熟義：發展；醫學文常考 develop cancer / symptoms", "example": "Long-term stress can cause people to develop heart problems.", "inEssence": true}, {"id": "builtin_93", "word": "dismiss", "pos": "v.", "zh": "不予理會；駁回；解僱", "level": 4, "tag": "熟詞僻義", "note": "熟義：解散；學測常考 dismiss an idea（不理會某想法）", "example": "He dismissed the rumor as pure nonsense.", "inEssence": true}, {"id": "builtin_94", "word": "employ", "pos": "v.", "zh": "運用；採用（方法/策略）", "level": 4, "tag": "熟詞僻義", "note": "熟義：僱用；常考 employ a strategy / technique", "example": "The teacher employed visual aids to make the lesson clearer.", "inEssence": true}, {"id": "builtin_95", "word": "engage", "pos": "v.", "zh": "吸引（興趣）；從事；訂婚", "level": 4, "tag": "熟詞僻義", "note": "搭配 engage in（從事）；engaging 迷人的", "example": "Good speakers know how to engage their audience from the start.", "inEssence": true}, {"id": "builtin_96", "word": "escape", "pos": "v.", "zh": "被遺忘；未被注意到", "level": 3, "tag": "熟詞僻義", "note": "熟義：逃跑；常考 Her name escapes me（我忘了她的名字）", "example": "The tiny detail did not escape the detective's sharp eyes.", "inEssence": true}, {"id": "builtin_97", "word": "exercise", "pos": "v.", "zh": "行使（權利）；運用（耐心/謹慎）", "level": 3, "tag": "熟詞僻義", "note": "熟義：運動；常考 exercise caution / one's right to vote", "example": "Drivers should exercise extreme caution on icy roads.", "inEssence": true}, {"id": "builtin_98", "word": "fuel", "pos": "v.", "zh": "助長；激起；加劇", "level": 3, "tag": "熟詞僻義", "note": "熟義：燃料；動詞考 fuel speculation / anger", "example": "His sudden resignation fueled rumors of a company crisis.", "inEssence": true}, {"id": "builtin_99", "word": "harbor", "pos": "v.", "zh": "心懷（怨恨/疑慮）；庇護", "level": 3, "tag": "熟詞僻義", "note": "熟義：港口；動詞常考 harbor a grudge / doubts", "example": "She still harbors doubts about the safety of the bridge.", "inEssence": true}, {"id": "builtin_100", "word": "maintain", "pos": "v.", "zh": "主張；堅稱；維持", "level": 4, "tag": "熟詞僻義", "note": "熟義：保養/維持；閱讀與詞彙常考「堅稱」", "example": "The defendant maintained that he was innocent throughout the trial.", "inEssence": true}, {"id": "builtin_101", "word": "measure", "pos": "n.", "zh": "措施；辦法", "level": 3, "tag": "熟詞僻義", "note": "熟義：測量；固定搭配 take measures（採取措施）", "example": "Strict measures were taken to prevent cheating during the test.", "inEssence": true}, {"id": "builtin_102", "word": "minute", "pos": "adj.", "zh": "微小的；詳盡的", "level": 4, "tag": "熟詞僻義", "note": "注意發音讀作 /maɪˈnjuːt/！與名詞「分鐘」不同音", "example": "Only minute traces of the chemical were found in the water.", "inEssence": true}, {"id": "builtin_103", "word": "novel", "pos": "adj.", "zh": "新奇的；新穎的", "level": 4, "tag": "熟詞僻義", "note": "熟義：小說；學測超愛考 novel idea / approach", "example": "The startup came up with a novel way to recycle plastic bottles.", "inEssence": true}, {"id": "builtin_104", "word": "observe", "pos": "v.", "zh": "遵守（法律/規定）；慶祝（節日）", "level": 3, "tag": "熟詞僻義", "note": "熟義：觀察；常考 observe traffic rules", "example": "All visitors are required to observe the museum's rules.", "inEssence": true}, {"id": "builtin_105", "word": "pose", "pos": "v.", "zh": "造成（威脅/危險）；提出（問題）", "level": 4, "tag": "熟詞僻義", "note": "熟義：擺姿勢；超高頻搭配 pose a threat to", "example": "Plastic waste poses a serious threat to marine life.", "inEssence": true}, {"id": "builtin_106", "word": "produce", "pos": "n.", "zh": "農產品（不可數）", "level": 3, "tag": "熟詞僻義", "note": "熟義：動詞「生產」；名詞重音在第一音節 /ˈprɒdjuːs/", "example": "The farmers' market sells fresh organic produce every Sunday.", "inEssence": true}, {"id": "builtin_107", "word": "prompt", "pos": "v.", "zh": "促使；激起", "level": 4, "tag": "熟詞僻義", "note": "熟義：形容詞「迅速的」；動詞考 prompt sb. to V", "example": "The recent earthquake prompted the city to inspect old buildings.", "inEssence": true}, {"id": "builtin_108", "word": "yield", "pos": "v.", "zh": "產生（成果/利潤）；屈服；禮讓", "level": 5, "tag": "熟詞僻義", "note": "常考 yield results（產生成果）與 yield to（屈服於）", "example": "Years of careful research finally yielded promising results.", "inEssence": true}, {"id": "builtin_109", "word": "adapt", "pos": "v.", "zh": "適應；改編", "level": 4, "tag": "形似誘答字", "note": "區分 adopt（收養/採用）、adept（熟練的）", "example": "It took her a few months to adapt to college life.", "inEssence": true}, {"id": "builtin_110", "word": "adopt", "pos": "v.", "zh": "採用；收養", "level": 4, "tag": "形似誘答字", "note": "區分 adapt（適應/改編）；口訣：o 像抱小孩收養", "example": "The school decided to adopt a new grading system.", "inEssence": true}, {"id": "builtin_111", "word": "complement", "pos": "v.", "zh": "補足；相輔相成", "level": 5, "tag": "形似誘答字", "note": "區分 compliment（稱讚）；字根 comple = complete 補足", "example": "The light sauce perfectly complements the grilled fish.", "inEssence": true}, {"id": "builtin_112", "word": "compliment", "pos": "n.", "zh": "稱讚；讚美", "level": 4, "tag": "形似誘答字", "note": "區分 complement（互補）；口訣：i 像我喜歡被稱讚", "example": "She received many compliments on her violin performance.", "inEssence": true}, {"id": "builtin_113", "word": "considerable", "pos": "adj.", "zh": "相當大的；可觀的", "level": 4, "tag": "形似誘答字", "note": "區分 considerate（體貼的）；學測經典誘答組！", "example": "Rebuilding the old theater required a considerable amount of money.", "inEssence": true}, {"id": "builtin_114", "word": "considerate", "pos": "adj.", "zh": "體貼的；設想周到的", "level": 4, "tag": "形似誘答字", "note": "區分 considerable（相當大的）；搭配 of sb. to V", "example": "It was very considerate of you to turn down the music.", "inEssence": true}, {"id": "builtin_115", "word": "conscientious", "pos": "adj.", "zh": "認真的；盡責的；憑良心的", "level": 5, "tag": "形似誘答字", "note": "區分 conscious（有意識的）；字根 science（良知）", "example": "A conscientious student always reviews mistakes after exams.", "inEssence": true}, {"id": "builtin_116", "word": "credible", "pos": "adj.", "zh": "可信的；可靠的", "level": 5, "tag": "形似誘答字", "note": "區分 creditable（值得稱讚的）、incredible（難以置信的）", "example": "Always verify news using credible sources.", "inEssence": true}, {"id": "builtin_117", "word": "discreet", "pos": "adj.", "zh": "謹慎的；言行低調的", "level": 5, "tag": "形似誘答字", "note": "區分 discrete（分離的；不連續的）", "example": "Please be discreet about this secret until the official announcement.", "inEssence": true}, {"id": "builtin_118", "word": "eligible", "pos": "adj.", "zh": "有資格的；符合條件的", "level": 5, "tag": "形似誘答字", "note": "區分 illegible（字跡模糊難辨的）；搭配 for", "example": "Students with a GPA above 3.5 are eligible for the scholarship.", "inEssence": true}, {"id": "builtin_119", "word": "eminent", "pos": "adj.", "zh": "傑出的；著名的", "level": 5, "tag": "形似誘答字", "note": "區分 imminent（迫在眉睫的）", "example": "An eminent physicist was invited to give the keynote lecture.", "inEssence": true}, {"id": "builtin_120", "word": "imminent", "pos": "adj.", "zh": "迫在眉睫的；即將來臨的", "level": 5, "tag": "形似誘答字", "note": "區分 eminent（傑出的）；常修飾 danger, storm", "example": "Dark clouds warned the hikers that a storm was imminent.", "inEssence": true}, {"id": "builtin_121", "word": "industrious", "pos": "adj.", "zh": "勤奮的；刻苦的", "level": 5, "tag": "形似誘答字", "note": "區分 industrial（工業的）；學測超高頻陷阱！", "example": "Ants are often praised as industrious creatures.", "inEssence": true}, {"id": "builtin_122", "word": "ingenious", "pos": "adj.", "zh": "有獨創性的；精巧的", "level": 5, "tag": "形似誘答字", "note": "區分 ingenuous（天真無邪的）、genius（天才）", "example": "She came up with an ingenious solution to the storage problem.", "inEssence": true}, {"id": "builtin_123", "word": "literate", "pos": "adj.", "zh": "識字的；有讀寫能力的", "level": 5, "tag": "形似誘答字", "note": "區分 literal（字面上的）、literary（文學的）", "example": "Over 98% of the adult population is literate.", "inEssence": true}, {"id": "builtin_124", "word": "prescribe", "pos": "v.", "zh": "開處方；規定", "level": 5, "tag": "形似誘答字", "note": "區分 subscribe（訂閱）、describe（描述）", "example": "The doctor prescribed antibiotics for his throat infection.", "inEssence": true}, {"id": "builtin_125", "word": "respectable", "pos": "adj.", "zh": "值得尊敬的；體面的", "level": 4, "tag": "形似誘答字", "note": "區分 respective（各自的）、respectful（有禮貌的）", "example": "He earned a respectable score on his first mock exam.", "inEssence": true}, {"id": "builtin_126", "word": "respective", "pos": "adj.", "zh": "各自的；分別的", "level": 5, "tag": "形似誘答字", "note": "區分 respectable（體面的）；副詞 respectively 超常考", "example": "After the meeting, everyone returned to their respective offices.", "inEssence": true}, {"id": "builtin_127", "word": "sensible", "pos": "adj.", "zh": "明智的；理智的", "level": 4, "tag": "形似誘答字", "note": "區分 sensitive（敏感的）；學測最愛考這對！", "example": "Bringing an umbrella today was a very sensible decision.", "inEssence": true}, {"id": "builtin_128", "word": "simulate", "pos": "v.", "zh": "模擬；假裝", "level": 5, "tag": "形似誘答字", "note": "區分 stimulate（刺激；激發）", "example": "Pilots train in machines that simulate emergency landings.", "inEssence": true}, {"id": "builtin_129", "word": "stimulate", "pos": "v.", "zh": "刺激；激發；促進", "level": 5, "tag": "形似誘答字", "note": "區分 simulate（模擬）；常考 stimulate the economy", "example": "Caffeine helps stimulate the nervous system.", "inEssence": true}, {"id": "builtin_130", "word": "stationary", "pos": "adj.", "zh": "靜止的；不動的", "level": 5, "tag": "形似誘答字", "note": "區分 stationery（文具）；口訣：e = envelope 信封是文具", "example": "The car remained stationary at the red light.", "inEssence": true}, {"id": "builtin_131", "word": "successive", "pos": "adj.", "zh": "連續的；接連的", "level": 5, "tag": "形似誘答字", "note": "區分 successful（成功的）；同義 consecutive", "example": "The team won three successive championships.", "inEssence": true}, {"id": "builtin_132", "word": "abundant", "pos": "adj.", "zh": "豐富的；充裕的", "level": 4, "tag": "中高階核心", "note": "同義 plentiful；名詞 abundance", "example": "Taiwan has abundant rainfall throughout the year.", "inEssence": false}, {"id": "builtin_133", "word": "accelerate", "pos": "v.", "zh": "加速；促進", "level": 5, "tag": "中高階核心", "note": "反義 decelerate（減速）", "example": "Warming oceans are accelerating the melting of glaciers.", "inEssence": false}, {"id": "builtin_134", "word": "accessible", "pos": "adj.", "zh": "可進入的；易取得的；平易近人的", "level": 5, "tag": "中高階核心", "note": "搭配 be accessible to", "example": "The library is fully accessible to wheelchair users.", "inEssence": false}, {"id": "builtin_135", "word": "acclaim", "pos": "n.", "zh": "讚揚；喝采", "level": 6, "tag": "中高階核心", "note": "常考 critical acclaim（影評界一致好評）", "example": "The indie film won international acclaim at the festival.", "inEssence": false}, {"id": "builtin_136", "word": "adverse", "pos": "adj.", "zh": "不利的；有害的", "level": 6, "tag": "中高階核心", "note": "常考 adverse effects（不良副作用）", "example": "The medication may cause adverse side effects in some patients.", "inEssence": false}, {"id": "builtin_137", "word": "aesthetic", "pos": "adj.", "zh": "美學的；審美的", "level": 6, "tag": "中高階核心", "note": "常考 aesthetic appeal / value", "example": "The building was designed for both function and aesthetic beauty.", "inEssence": false}, {"id": "builtin_138", "word": "affluent", "pos": "adj.", "zh": "富裕的；富足的", "level": 6, "tag": "中高階核心", "note": "同義 wealthy / prosperous", "example": "They live in an affluent neighborhood on the hillside.", "inEssence": false}, {"id": "builtin_139", "word": "aggravate", "pos": "v.", "zh": "使惡化；加劇；激怒", "level": 6, "tag": "中高階核心", "note": "同義 worsen；反義 alleviate", "example": "Scratching the rash will only aggravate the irritation.", "inEssence": false}, {"id": "builtin_140", "word": "alleviate", "pos": "v.", "zh": "減輕；緩和（痛苦/壓力）", "level": 6, "tag": "中高階核心", "note": "同義 ease / relieve；反義 aggravate", "example": "A warm bath can help alleviate muscle tension.", "inEssence": false}, {"id": "builtin_141", "word": "amateur", "pos": "n.", "zh": "業餘愛好者；外行", "level": 4, "tag": "中高階核心", "note": "反義 professional", "example": "Although he is an amateur photographer, his photos look stunning.", "inEssence": false}, {"id": "builtin_142", "word": "anonymous", "pos": "adj.", "zh": "匿名的；無名的", "level": 5, "tag": "中高階核心", "note": "常考 anonymous donor（匿名捐款人）", "example": "The survey is completely anonymous to protect privacy.", "inEssence": false}, {"id": "builtin_143", "word": "apparatus", "pos": "n.", "zh": "儀器；裝置；設備", "level": 6, "tag": "中高階核心", "note": "常用於科學實驗室器材", "example": "Students must wear goggles when using laboratory apparatus.", "inEssence": false}, {"id": "builtin_144", "word": "articulate", "pos": "v.", "zh": "清楚表達；清晰發音", "level": 6, "tag": "中高階核心", "note": "形容詞指「口齒伶俐的」", "example": "She struggled to articulate her feelings in English.", "inEssence": false}, {"id": "builtin_145", "word": "aspiration", "pos": "n.", "zh": "抱負；渴望；志向", "level": 6, "tag": "中高階核心", "note": "動詞 aspire（渴望）", "example": "He has aspirations to become a biomedical engineer.", "inEssence": false}, {"id": "builtin_146", "word": "assert", "pos": "v.", "zh": "斷言；主張；維護（權利）", "level": 5, "tag": "中高階核心", "note": "形容詞 assertive（堅定自信的）", "example": "The report asserts that early intervention saves lives.", "inEssence": false}, {"id": "builtin_147", "word": "benign", "pos": "adj.", "zh": "良性的；溫和的；和善的", "level": 6, "tag": "中高階核心", "note": "醫學上反義 malignant（惡性的）", "example": "To everyone's relief, the tumor turned out to be benign.", "inEssence": false}, {"id": "builtin_148", "word": "bizarre", "pos": "adj.", "zh": "奇異的；古怪的", "level": 5, "tag": "中高階核心", "note": "同義 weird / eccentric", "example": "The museum displays some truly bizarre deep-sea creatures.", "inEssence": false}, {"id": "builtin_149", "word": "candid", "pos": "adj.", "zh": "坦率的；直言不諱的", "level": 6, "tag": "中高階核心", "note": "同義 frank / outspoken", "example": "I appreciate your candid feedback on my essay.", "inEssence": false}, {"id": "builtin_150", "word": "chronic", "pos": "adj.", "zh": "慢性的；長期的", "level": 5, "tag": "中高階核心", "note": "反義 acute（急性的）；常考 chronic disease", "example": "Lack of exercise can contribute to chronic back pain.", "inEssence": false}, {"id": "builtin_151", "word": "coherent", "pos": "adj.", "zh": "連貫的；條理分明的", "level": 6, "tag": "中高階核心", "note": "反義 incoherent；寫作評分關鍵字", "example": "Make sure your essay presents a coherent argument.", "inEssence": false}, {"id": "builtin_152", "word": "coincide", "pos": "v.", "zh": "同時發生；巧合；一致", "level": 5, "tag": "中高階核心", "note": "搭配 coincide with；名詞 coincidence", "example": "My birthday happens to coincide with the winter solstice.", "inEssence": false}, {"id": "builtin_153", "word": "compelling", "pos": "adj.", "zh": "引人注目的；令人信服的", "level": 6, "tag": "中高階核心", "note": "動詞 compel（迫使）", "example": "The documentary presented compelling evidence of climate change.", "inEssence": false}, {"id": "builtin_154", "word": "complacent", "pos": "adj.", "zh": "自滿的；沾沾自喜的", "level": 6, "tag": "中高階核心", "note": "常帶貶義，指因自滿而鬆懈", "example": "We cannot afford to become complacent after one good mock test.", "inEssence": false}, {"id": "builtin_155", "word": "concede", "pos": "v.", "zh": "承認（失敗/事實）；讓步", "level": 6, "tag": "中高階核心", "note": "名詞 concession（讓步）", "example": "The candidate finally conceded defeat late last night.", "inEssence": false}, {"id": "builtin_156", "word": "concise", "pos": "adj.", "zh": "簡潔的；精練的", "level": 5, "tag": "中高階核心", "note": "同義 brief；反義 wordy", "example": "Please keep your summary concise and to the point.", "inEssence": false}, {"id": "builtin_157", "word": "condemn", "pos": "v.", "zh": "譴責；判刑", "level": 5, "tag": "中高階核心", "note": "注意字尾 n 不發音", "example": "World leaders strongly condemned the attack.", "inEssence": false}, {"id": "builtin_158", "word": "confine", "pos": "v.", "zh": "限制；侷限；監禁", "level": 5, "tag": "中高階核心", "note": "常考 be confined to", "example": "The illness confined him to bed for nearly two weeks.", "inEssence": false}, {"id": "builtin_159", "word": "consensus", "pos": "n.", "zh": "共識；一致意見", "level": 5, "tag": "中高階核心", "note": "常考 reach a consensus（達成共識）", "example": "There is a growing consensus on the need for renewable energy.", "inEssence": false}, {"id": "builtin_160", "word": "contagious", "pos": "adj.", "zh": "有傳染性的；具感染力的", "level": 5, "tag": "中高階核心", "note": "既指疾病傳染，也指笑聲/熱情具感染力", "example": "Her enthusiasm for science was truly contagious.", "inEssence": false}, {"id": "builtin_161", "word": "cynical", "pos": "adj.", "zh": "憤世嫉俗的；冷嘲熱諷的", "level": 6, "tag": "中高階核心", "note": "指不相信人性良善的態度", "example": "Voters have grown increasingly cynical about empty campaign promises.", "inEssence": false}, {"id": "builtin_162", "word": "deduce", "pos": "v.", "zh": "推論；演繹", "level": 6, "tag": "中高階核心", "note": "同義 infer；名詞 deduction", "example": "From the footprints, the detective deduced that two people entered.", "inEssence": false}, {"id": "builtin_163", "word": "deficient", "pos": "adj.", "zh": "缺乏的；不足的", "level": 6, "tag": "中高階核心", "note": "搭配 in；名詞 deficiency（缺乏症）", "example": "A diet deficient in iron can lead to fatigue.", "inEssence": false}, {"id": "builtin_164", "word": "deliberate", "pos": "adj.", "zh": "故意的；深思熟慮的", "level": 5, "tag": "中高階核心", "note": "同義 intentional；副詞 deliberately", "example": "The referee ruled that the foul was deliberate.", "inEssence": false}, {"id": "builtin_165", "word": "deplete", "pos": "v.", "zh": "耗盡；使枯竭", "level": 6, "tag": "中高階核心", "note": "常考 deplete natural resources / ozone layer", "example": "Overfishing has severely depleted tuna populations.", "inEssence": false}, {"id": "builtin_166", "word": "detrimental", "pos": "adj.", "zh": "有害的；不利的", "level": 6, "tag": "中高階核心", "note": "固定搭配 be detrimental to", "example": "Excessive screen time is detrimental to teenagers' sleep quality.", "inEssence": false}, {"id": "builtin_167", "word": "deviate", "pos": "v.", "zh": "偏離；背離", "level": 6, "tag": "中高階核心", "note": "搭配 deviate from（偏離常軌/計畫）", "example": "Never deviate from the safety procedures during a lab experiment.", "inEssence": false}, {"id": "builtin_168", "word": "dilemma", "pos": "n.", "zh": "進退兩難；困境", "level": 5, "tag": "中高階核心", "note": "常考 face a dilemma（面臨兩難）", "example": "She faced a dilemma between studying abroad and staying home.", "inEssence": false}, {"id": "builtin_169", "word": "disrupt", "pos": "v.", "zh": "中斷；擾亂", "level": 5, "tag": "中高階核心", "note": "形容詞 disruptive（顛覆性的/擾亂的）", "example": "Heavy snow disrupted train services across the region.", "inEssence": false}, {"id": "builtin_170", "word": "drastic", "pos": "adj.", "zh": "劇烈的；極端的；徹底的", "level": 5, "tag": "中高階核心", "note": "常考 drastic measures / changes", "example": "The company took drastic measures to avoid bankruptcy.", "inEssence": false}, {"id": "builtin_171", "word": "durable", "pos": "adj.", "zh": "耐用的；持久的", "level": 5, "tag": "中高階核心", "note": "反義 fragile（易碎的）", "example": "Hiking boots should be waterproof and durable.", "inEssence": false}, {"id": "builtin_172", "word": "eccentric", "pos": "adj.", "zh": "古怪的；異乎尋常的", "level": 6, "tag": "中高階核心", "note": "常修飾藝術家或科學家的怪癖", "example": "The eccentric inventor built a solar-powered bicycle.", "inEssence": false}, {"id": "builtin_173", "word": "eloquent", "pos": "adj.", "zh": "雄辯的；有說服力的", "level": 6, "tag": "中高階核心", "note": "名詞 eloquence（口才）", "example": "She gave an eloquent defense of animal rights.", "inEssence": false}, {"id": "builtin_174", "word": "empathy", "pos": "n.", "zh": "同理心；感同身受", "level": 5, "tag": "中高階核心", "note": "區分 sympathy（同情）", "example": "Reading literature helps young people develop empathy.", "inEssence": false}, {"id": "builtin_175", "word": "endorse", "pos": "v.", "zh": "贊同；背書；代言", "level": 5, "tag": "中高階核心", "note": "名詞 endorsement（代言/支持）", "example": "Several famous athletes endorse this brand of running shoes.", "inEssence": false}, {"id": "builtin_176", "word": "eradicate", "pos": "v.", "zh": "根除；消滅", "level": 6, "tag": "中高階核心", "note": "字根 radic = root（連根拔起）", "example": "Global vaccination campaigns successfully eradicated smallpox.", "inEssence": false}, {"id": "builtin_177", "word": "erratic", "pos": "adj.", "zh": "不穩定的；反覆無常的", "level": 6, "tag": "中高階核心", "note": "同義 unpredictable / irregular", "example": "Climate change has led to increasingly erratic weather patterns.", "inEssence": false}, {"id": "builtin_178", "word": "escalate", "pos": "v.", "zh": "逐步升級；加劇", "level": 6, "tag": "中高階核心", "note": "常考 escalate into a conflict", "example": "A minor disagreement quickly escalated into a heated argument.", "inEssence": false}, {"id": "builtin_179", "word": "evade", "pos": "v.", "zh": "逃避；規避", "level": 6, "tag": "中高階核心", "note": "常考 evade taxes（逃漏稅）", "example": "The politician tried to evade the reporter's tough question.", "inEssence": false}, {"id": "builtin_180", "word": "exacerbate", "pos": "v.", "zh": "使惡化；使加劇", "level": 6, "tag": "中高階核心", "note": "同義 aggravate / worsen", "example": "The drought was exacerbated by record-high temperatures.", "inEssence": false}, {"id": "builtin_181", "word": "exemplify", "pos": "v.", "zh": "例證；作為…的典範", "level": 6, "tag": "中高階核心", "note": "字根 example", "example": "Her dedication exemplifies the true spirit of volunteerism.", "inEssence": false}, {"id": "builtin_182", "word": "exempt", "pos": "adj.", "zh": "被豁免的；免除的", "level": 6, "tag": "中高階核心", "note": "搭配 be exempt from（免於…）", "example": "Children under six are exempt from paying the entrance fee.", "inEssence": false}, {"id": "builtin_183", "word": "explicit", "pos": "adj.", "zh": "明確的；直白的", "level": 5, "tag": "中高階核心", "note": "反義 implicit（含蓄的/隱含的）", "example": "The teacher gave explicit instructions on how to format the report.", "inEssence": false}, {"id": "builtin_184", "word": "extravagant", "pos": "adj.", "zh": "奢侈的；鋪張的；過度的", "level": 6, "tag": "中高階核心", "note": "反義 frugal / thrifty（節儉的）", "example": "They threw an extravagant wedding banquet for 500 guests.", "inEssence": false}, {"id": "builtin_185", "word": "fabricate", "pos": "v.", "zh": "捏造；偽造；製造", "level": 6, "tag": "中高階核心", "note": "常考 fabricate evidence / a story", "example": "The journalist was fired for fabricating quotes in his article.", "inEssence": false}, {"id": "builtin_186", "word": "formidable", "pos": "adj.", "zh": "令人敬畏的；艱鉅的；強大的", "level": 6, "tag": "中高階核心", "note": "常考 formidable opponent / challenge", "example": "Memorizing 7,000 words seems like a formidable task at first.", "inEssence": false}, {"id": "builtin_187", "word": "fragile", "pos": "adj.", "zh": "易碎的；脆弱的", "level": 4, "tag": "中高階核心", "note": "常修飾生態系（fragile ecosystem）或包裹", "example": "Coral reefs are among the most fragile ecosystems on Earth.", "inEssence": false}, {"id": "builtin_188", "word": "frugal", "pos": "adj.", "zh": "節儉的；樸素的", "level": 6, "tag": "中高階核心", "note": "同義 thrifty；反義 extravagant", "example": "Living a frugal lifestyle helped him save enough for graduate school.", "inEssence": false}, {"id": "builtin_189", "word": "futile", "pos": "adj.", "zh": "徒勞的；無益的", "level": 6, "tag": "中高階核心", "note": "同義 vain / pointless", "example": "All attempts to restart the flooded engine proved futile.", "inEssence": false}, {"id": "builtin_190", "word": "hamper", "pos": "v.", "zh": "妨礙；阻礙", "level": 6, "tag": "中高階核心", "note": "同義 hinder / impede", "example": "Heavy fog hampered rescue efforts in the mountains.", "inEssence": false}, {"id": "builtin_191", "word": "hazardous", "pos": "adj.", "zh": "危險的；有害的", "level": 5, "tag": "中高階核心", "note": "名詞 hazard；常考 hazardous waste", "example": "Workers must wear protective gear when handling hazardous chemicals.", "inEssence": false}, {"id": "builtin_192", "word": "hypocrisy", "pos": "n.", "zh": "偽善；虛偽", "level": 6, "tag": "中高階核心", "note": "形容詞 hypocritical（虛偽的）", "example": "Critics pointed out the hypocrisy of his environmental speech.", "inEssence": false}, {"id": "builtin_193", "word": "illuminate", "pos": "v.", "zh": "照明；闡明；啟發", "level": 5, "tag": "中高階核心", "note": "字根 lumin = light", "example": "Lanterns illuminated the narrow streets of Jiufen at night.", "inEssence": false}, {"id": "builtin_194", "word": "impartial", "pos": "adj.", "zh": "公正的；不偏不倚的", "level": 6, "tag": "中高階核心", "note": "反義 biased / partial", "example": "A referee must remain completely impartial during the game.", "inEssence": false}, {"id": "builtin_195", "word": "impede", "pos": "v.", "zh": "阻礙；妨礙", "level": 6, "tag": "中高階核心", "note": "同義 hinder / hamper", "example": "Construction work on the highway impeded morning traffic.", "inEssence": false}, {"id": "builtin_196", "word": "imperative", "pos": "adj.", "zh": "極其重要的；勢在必行的", "level": 6, "tag": "中高階核心", "note": "常考 It is imperative that... (should) V", "example": "It is imperative that we reduce carbon emissions immediately.", "inEssence": false}, {"id": "builtin_197", "word": "implicit", "pos": "adj.", "zh": "含蓄的；隱含的；不言而喻的", "level": 6, "tag": "中高階核心", "note": "反義 explicit（明確的）", "example": "There was an implicit agreement between the two roommates.", "inEssence": false}, {"id": "builtin_198", "word": "indifferent", "pos": "adj.", "zh": "冷漠的；漠不關心的", "level": 5, "tag": "中高階核心", "note": "搭配 be indifferent to；不是「沒差別」！", "example": "How can anyone remain indifferent to the suffering of stray animals?", "inEssence": false}, {"id": "builtin_199", "word": "indispensable", "pos": "adj.", "zh": "不可或缺的；必備的", "level": 5, "tag": "中高階核心", "note": "同義 essential / vital", "example": "A good dictionary is an indispensable tool for language learners.", "inEssence": false}, {"id": "builtin_200", "word": "inherent", "pos": "adj.", "zh": "固有的；內在的；與生俱來的", "level": 6, "tag": "中高階核心", "note": "搭配 be inherent in", "example": "Every investment carries some degree of inherent risk.", "inEssence": false}, {"id": "builtin_201", "word": "intact", "pos": "adj.", "zh": "完好無缺的；未受損的", "level": 5, "tag": "中高階核心", "note": "常考 remain intact（保持完整）", "example": "Surprisingly, the ancient vase survived the earthquake intact.", "inEssence": false}, {"id": "builtin_202", "word": "intricate", "pos": "adj.", "zh": "錯綜複雜的；精細的", "level": 6, "tag": "中高階核心", "note": "常修飾圖案、結構或情節", "example": "The temple roof is decorated with intricate wooden carvings.", "inEssence": false}, {"id": "builtin_203", "word": "jeopardize", "pos": "v.", "zh": "危及；損害", "level": 6, "tag": "中高階核心", "note": "同義 endanger；常考 jeopardize one's career", "example": "Leaking confidential data could jeopardize the entire project.", "inEssence": false}, {"id": "builtin_204", "word": "lucrative", "pos": "adj.", "zh": "利潤豐厚的；賺錢的", "level": 6, "tag": "中高階核心", "note": "同義 profitable", "example": "Semiconductor manufacturing is a highly lucrative industry.", "inEssence": false}, {"id": "builtin_205", "word": "mandatory", "pos": "adj.", "zh": "強制的；規定的", "level": 5, "tag": "中高階核心", "note": "同義 compulsory；反義 optional", "example": "Wearing a helmet is mandatory for all scooter riders in Taiwan.", "inEssence": false}, {"id": "builtin_206", "word": "meticulous", "pos": "adj.", "zh": "一絲不苟的；極仔細的", "level": 6, "tag": "中高階核心", "note": "同義 thorough / painstaking", "example": "She kept meticulous notes throughout the chemistry lab.", "inEssence": false}, {"id": "builtin_207", "word": "mitigate", "pos": "v.", "zh": "減輕；緩和（傷害/風險）", "level": 6, "tag": "中高階核心", "note": "常考 mitigate the impact / risk", "example": "Planting urban trees helps mitigate the heat island effect.", "inEssence": false}, {"id": "builtin_208", "word": "mundane", "pos": "adj.", "zh": "平凡的；單調的；世俗的", "level": 6, "tag": "中高階核心", "note": "同義 ordinary / routine", "example": "Listening to podcasts makes mundane chores more enjoyable.", "inEssence": false}, {"id": "builtin_209", "word": "negligible", "pos": "adj.", "zh": "微不足道的；可忽略不計的", "level": 6, "tag": "中高階核心", "note": "字根 neglect（忽略）", "example": "The price difference between the two models is negligible.", "inEssence": false}, {"id": "builtin_210", "word": "obsolete", "pos": "adj.", "zh": "過時的；淘汰的", "level": 6, "tag": "中高階核心", "note": "同義 outdated；常修飾科技產品", "example": "Rapid advances in AI have rendered some old software obsolete.", "inEssence": false}, {"id": "builtin_211", "word": "paradox", "pos": "n.", "zh": "悖論；自相矛盾的事", "level": 5, "tag": "中高階核心", "note": "形容詞 paradoxical", "example": "It is a paradox that having too many choices can make us less happy.", "inEssence": false}, {"id": "builtin_212", "word": "perpetual", "pos": "adj.", "zh": "永恆的；持續不斷的", "level": 6, "tag": "中高階核心", "note": "同義 eternal / continuous", "example": "The region suffers from a perpetual shortage of clean water.", "inEssence": false}, {"id": "builtin_213", "word": "pragmatic", "pos": "adj.", "zh": "務實的；實事求是的", "level": 6, "tag": "中高階核心", "note": "同義 practical；反義 idealistic", "example": "We need a pragmatic approach to solve the housing crisis.", "inEssence": false}, {"id": "builtin_214", "word": "profound", "pos": "adj.", "zh": "深遠的；深刻的", "level": 5, "tag": "中高階核心", "note": "反義 superficial；常考 profound impact", "example": "The invention of the internet had a profound impact on society.", "inEssence": false}, {"id": "builtin_215", "word": "redundant", "pos": "adj.", "zh": "多餘的；冗贅的", "level": 6, "tag": "中高階核心", "note": "寫作常提醒刪除 redundant words", "example": "Try to cut redundant phrases to make your essay sharper.", "inEssence": false}, {"id": "builtin_216", "word": "resilient", "pos": "adj.", "zh": "有韌性的；能迅速恢復的", "level": 6, "tag": "中高階核心", "note": "名詞 resilience（韌性）近年學測大熱門", "example": "Small businesses proved remarkably resilient after the downturn.", "inEssence": false}, {"id": "builtin_217", "word": "scrutinize", "pos": "v.", "zh": "仔細檢查；詳查", "level": 6, "tag": "中高階核心", "note": "名詞 scrutiny（嚴密審查）", "example": "Auditors carefully scrutinized the company's financial records.", "inEssence": false}, {"id": "builtin_218", "word": "stagnant", "pos": "adj.", "zh": "停滯的；不流動的", "level": 6, "tag": "中高階核心", "note": "常考 stagnant economy / water", "example": "Wages have remained stagnant despite rising living costs.", "inEssence": false}, {"id": "builtin_219", "word": "stringent", "pos": "adj.", "zh": "嚴格的；嚴苛的", "level": 6, "tag": "中高階核心", "note": "同義 strict / rigorous", "example": "Food factories must pass stringent hygiene inspections.", "inEssence": false}, {"id": "builtin_220", "word": "tangible", "pos": "adj.", "zh": "有形的；實質的；可觸摸的", "level": 6, "tag": "中高階核心", "note": "反義 intangible（無形的）", "example": "After a month of review, she saw tangible progress in her scores.", "inEssence": false}, {"id": "builtin_221", "word": "ubiquitous", "pos": "adj.", "zh": "無所不在的；隨處可見的", "level": 6, "tag": "中高階核心", "note": "常修飾智慧型手機或便利商店", "example": "Convenience stores are ubiquitous across urban Taiwan.", "inEssence": false}, {"id": "builtin_222", "word": "unanimous", "pos": "adj.", "zh": "全體一致的；無異議的", "level": 6, "tag": "中高階核心", "note": "字根 uni(一) + anim(心)", "example": "The jury reached a unanimous verdict after two hours.", "inEssence": false}, {"id": "builtin_223", "word": "viable", "pos": "adj.", "zh": "可行的；能存活的", "level": 6, "tag": "中高階核心", "note": "同義 feasible；常考 viable option", "example": "Electric buses are now a viable alternative for city transit.", "inEssence": false}, {"id": "builtin_224", "word": "vivid", "pos": "adj.", "zh": "生動的；鮮明的", "level": 4, "tag": "中高階核心", "note": "常考 vivid memory / description", "example": "I still have vivid memories of our graduation trip.", "inEssence": false}];
+
+  /* =========================================================
+     2. IndexedDB + LocalStorage Hybrid Persistence
+        (Handles 18,000+ words effortlessly offline)
+     ========================================================= */
+  const DB_NAME = 'GSAT_Vocab_SRS_DB';
+  const DB_VERSION = 1;
+  const STORE_WORDS = 'words';
+  const META_KEY = 'gsat_vocab_meta_v1';
+
+  let dbInstance = null;
+  let useLocalFallback = false;
+
+  function openDB() {
+    return new Promise((resolve) => {
+      if (!('indexedDB' in window)) {
+        useLocalFallback = true;
+        return resolve(null);
+      }
+      try {
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains(STORE_WORDS)) {
+            db.createObjectStore(STORE_WORDS, { keyPath: 'id' });
+          }
+        };
+        req.onsuccess = (e) => {
+          dbInstance = e.target.result;
+          resolve(dbInstance);
+        };
+        req.onerror = () => {
+          useLocalFallback = true;
+          resolve(null);
+        };
+      } catch {
+        useLocalFallback = true;
+        resolve(null);
+      }
+    });
+  }
+
+  function loadAllWordsFromDB() {
+    return new Promise((resolve) => {
+      if (useLocalFallback || !dbInstance) {
+        try {
+          const raw = localStorage.getItem('gsat_vocab_words_fallback');
+          return resolve(raw ? JSON.parse(raw) : []);
+        } catch {
+          return resolve([]);
+        }
+      }
+      const tx = dbInstance.transaction(STORE_WORDS, 'readonly');
+      const store = tx.objectStore(STORE_WORDS);
+      const req = store.getAll();
+      req.onsuccess = () => resolve(req.result || []);
+      req.onerror = () => resolve([]);
+    });
+  }
+
+  function saveWordToDB(wordObj) {
+    if (useLocalFallback || !dbInstance) {
+      try {
+        localStorage.setItem('gsat_vocab_words_fallback', JSON.stringify(state.words));
+      } catch {}
+      return Promise.resolve();
+    }
+    return new Promise((resolve) => {
+      const tx = dbInstance.transaction(STORE_WORDS, 'readwrite');
+      tx.objectStore(STORE_WORDS).put(wordObj);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    });
+  }
+
+  function bulkSaveWordsToDB(wordList, clearFirst = false) {
+    if (useLocalFallback || !dbInstance) {
+      try {
+        localStorage.setItem('gsat_vocab_words_fallback', JSON.stringify(state.words));
+      } catch {}
+      return Promise.resolve();
+    }
+    return new Promise((resolve) => {
+      const tx = dbInstance.transaction(STORE_WORDS, 'readwrite');
+      const store = tx.objectStore(STORE_WORDS);
+      if (clearFirst) store.clear();
+      for (const w of wordList) store.put(w);
+      tx.oncomplete = () => resolve();
+      tx.onerror = () => resolve();
+    });
+  }
+
+  function loadMeta() {
+    try {
+      const raw = localStorage.getItem(META_KEY);
+      if (raw) return JSON.parse(raw);
+    } catch {}
+    return {};
+  }
+
+  function saveMeta() {
+    try {
+      localStorage.setItem(META_KEY, JSON.stringify({
+        theme: state.theme,
+        mode: state.mode,
+        abRatio: state.abRatio,
+        direction: state.direction,
+        pace: state.pace,
+        autoSpeak: state.autoSpeak,
+        onlyMistake: state.onlyMistake,
+        todayDate: state.todayDate,
+        todayDone: state.todayDone,
+        todayCorrect: state.todayCorrect
+      }));
+    } catch {}
+  }
+
+  /* =========================================================
+     3. Application State
+     ========================================================= */
+  function getTodayStr() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  }
+
+  const state = {
+    words: [],
+    wordMap: new Map(), // lowercase word -> object
+    theme: 'light',
+    mode: 'A', // 'A' = Essence SRS, 'B' = Blind Random, 'AB' = Golden Ratio Mix
+    abRatio: 0.7,
+    view: 'quiz',
+    direction: 'mixed',
+    pace: 1.0,
+    autoSpeak: true,
+    onlyMistake: false,
+    todayDate: getTodayStr(),
+    todayDone: 0,
+    todayCorrect: 0,
+
+    // Active quiz state
+    current: null, // { target, options, dir, answered, selectedIdx, isCorrect, isIdk, rating, srsSnapshot }
+    recentIds: [],
+
+    // Bank pagination
+    bankPage: 1,
+    bankPageSize: 50
+  };
+
+  function createWordRecord(raw) {
+    return {
+      id: raw.id || ('u_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7)),
+      word: String(raw.word || '').trim(),
+      pos: normalizePos(raw.pos || ''),
+      zh: String(raw.zh || '').trim(),
+      level: Number(raw.level) || 4,
+      tag: raw.tag || '自訂匯入',
+      note: raw.note || '',
+      example: raw.example || '',
+      inEssence: Boolean(raw.inEssence),
+      starred: Boolean(raw.starred),
+      mastered: Boolean(raw.mastered),
+      isMistake: Boolean(raw.isMistake),
+      // SM-2 30-day sprint fields
+      reps: Number(raw.reps) || 0,
+      interval: Number(raw.interval) || 0, // in days
+      ease: Number(raw.ease) || 2.3,
+      due: Number(raw.due) || 0, // timestamp ms, 0 = unseen new word
+      seenCount: Number(raw.seenCount) || 0,
+      wrongCount: Number(raw.wrongCount) || 0
+    };
+  }
+
+  function normalizePos(p) {
+    const s = String(p).trim().toLowerCase();
+    if (!s) return 'n.';
+    if (s.startsWith('v')) return 'v.';
+    if (s.startsWith('adj') || s === 'a.') return 'adj.';
+    if (s.startsWith('adv')) return 'adv.';
+    if (s.startsWith('n')) return 'n.';
+    if (s.startsWith('prep')) return 'prep.';
+    if (s.startsWith('conj')) return 'conj.';
+    return s.endsWith('.') ? s : s + '.';
+  }
+
+  /* =========================================================
+     4. 30-Day GSAT Sprint SM-2 Algorithm
+     ========================================================= */
+  const DAY_MS = 86400000;
+  // Compressed 30-day sprint ladder for "Good" (順利): 0 -> 1 -> 2 -> 4 -> 7 -> 14 -> 21 -> 30
+  const GOOD_LADDER = [1, 2, 4, 7, 14, 21, 30];
+
+  function computeNextSRS(word, quality, pace = state.pace) {
+    // quality: 0 = Again (答錯重置), 1 = Hard (吃力), 2 = Good (順利), 3 = Easy (秒殺)
+    const now = Date.now();
+    let reps = word.reps || 0;
+    let interval = word.interval || 0;
+    let ease = word.ease || 2.3;
+
+    if (quality === 0) {
+      // Reset to same-day review (10 minutes later)
+      reps = 0;
+      interval = 0;
+      ease = Math.max(1.3, +(ease - 0.2).toFixed(2));
+      return {
+        reps,
+        interval,
+        ease,
+        due: now + 10 * 60 * 1000,
+        label: '當日重測'
+      };
+    }
+
+    let baseDays = 1;
+    if (quality === 1) {
+      // Hard: gentle pace
+      ease = Math.max(1.3, +(ease - 0.15).toFixed(2));
+      if (reps === 0) baseDays = 0.5;
+      else if (reps === 1) baseDays = 1;
+      else baseDays = Math.max(1, Math.round(interval * 1.2));
+      reps += 1;
+    } else if (quality === 2) {
+      // Good: 30-day sprint ladder
+      baseDays = GOOD_LADDER[Math.min(reps, GOOD_LADDER.length - 1)];
+      reps += 1;
+    } else if (quality === 3) {
+      // Easy: accelerated ladder
+      ease = Math.min(2.8, +(ease + 0.15).toFixed(2));
+      const idx = Math.min(reps + 1, GOOD_LADDER.length - 1);
+      baseDays = GOOD_LADDER[idx];
+      if (reps === 0) baseDays = 2;
+      reps += 1;
+    }
+
+    // Apply personal pace multiplier (0.7x ~ 1.3x), cap at 30 days for exam sprint
+    let scaledDays = baseDays * pace;
+    if (scaledDays < 0.5) scaledDays = 0.5;
+    if (scaledDays > 30) scaledDays = 30;
+
+    // Clean rounding
+    const finalDays = scaledDays < 1 ? 0.5 : Math.max(1, Math.round(scaledDays));
+    const due = now + finalDays * DAY_MS;
+
+    return {
+      reps,
+      interval: finalDays,
+      ease,
+      due,
+      label: finalDays < 1 ? '12 小時後' : `${finalDays} 天後`
+    };
+  }
+
+  /* =========================================================
+     5. Web Speech API Pronunciation
+     ========================================================= */
+  let preferredVoice = null;
+  function initVoices() {
+    if (!('speechSynthesis' in window)) return;
+    const voices = window.speechSynthesis.getVoices();
+    if (!voices.length) return;
+    preferredVoice =
+      voices.find(v => v.lang === 'en-US' && /Google|Samantha|Natural|Aria/i.test(v.name)) ||
+      voices.find(v => v.lang === 'en-US') ||
+      voices.find(v => v.lang.startsWith('en'));
+  }
+  if ('speechSynthesis' in window) {
+    initVoices();
+    window.speechSynthesis.onvoiceschanged = initVoices;
+  }
+
+  function speakWord(text) {
+    if (!('speechSynthesis' in window) || !text) return;
+    try {
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-US';
+      utter.rate = 0.94;
+      if (preferredVoice) utter.voice = preferredVoice;
+      window.speechSynthesis.speak(utter);
+    } catch {}
+  }
+
+  /* =========================================================
+     6. Quiz Engine & Smart Distractor Selection
+     ========================================================= */
+  function getActivePool() {
+    return state.words.filter(w => {
+      if (w.mastered) return false;
+      if (state.onlyMistake) {
+        if (!w.isMistake && !w.starred) return false;
+      }
+      if (state.mode === 'A') return w.inEssence;
+      return true; // Mode B covers all Level 3-6 words
+    });
+  }
+
+  function pickFromEssenceSRS(pool, now) {
+    if (!pool.length) return null;
+    const avoid = new Set(pool.length > 5 ? state.recentIds.slice(-3) : state.recentIds.slice(-1));
+    const candidates = pool.filter(w => !avoid.has(w.id));
+    const usable = candidates.length ? candidates : pool;
+
+    // 1) Due review words (seen before and due <= now), oldest due first
+    const dueList = usable.filter(w => w.seenCount > 0 && w.due <= now).sort((a, b) => a.due - b.due);
+    if (dueList.length) {
+      return dueList[Math.floor(Math.random() * Math.min(3, dueList.length))];
+    }
+    // 2) Unseen new words
+    const unseenList = usable.filter(w => w.seenCount === 0);
+    if (unseenList.length) {
+      return unseenList[Math.floor(Math.random() * unseenList.length)];
+    }
+    // 3) Earliest upcoming review
+    const upcoming = [...usable].sort((a, b) => a.due - b.due);
+    return upcoming[0];
+  }
+
+  function pickFromBlindRandom(pool) {
+    if (!pool.length) return null;
+    const avoid = new Set(pool.length > 5 ? state.recentIds.slice(-3) : state.recentIds.slice(-1));
+    const candidates = pool.filter(w => !avoid.has(w.id));
+    const usable = candidates.length ? candidates : pool;
+
+    const unseenList = usable.filter(w => w.seenCount === 0);
+    if (unseenList.length && Math.random() < 0.75) {
+      return unseenList[Math.floor(Math.random() * unseenList.length)];
+    }
+    return usable[Math.floor(Math.random() * usable.length)];
+  }
+
+  function pickNextWord() {
+    const pool = getActivePool();
+    if (!pool.length) return null;
+
+    const now = Date.now();
+    if (state.mode === 'A') {
+      const w = pickFromEssenceSRS(pool, now);
+      return w ? { word: w, source: 'A' } : null;
+    }
+    if (state.mode === 'B') {
+      const w = pickFromBlindRandom(pool);
+      return w ? { word: w, source: 'B' } : null;
+    }
+
+    // Mode AB: Golden Ratio Mix (e.g., 70% Mode A SRS + 30% Mode B Blind Random)
+    const poolA = pool.filter(w => w.inEssence);
+    const poolBOnly = pool.filter(w => !w.inEssence);
+    const poolB = poolBOnly.length ? poolBOnly : pool;
+
+    const wantA = Math.random() < state.abRatio;
+    if (wantA && poolA.length) {
+      return { word: pickFromEssenceSRS(poolA, now), source: 'A' };
+    }
+    if (!wantA && poolB.length) {
+      return { word: pickFromBlindRandom(poolB), source: 'B' };
+    }
+    // Fallback if one side is empty
+    if (poolA.length) return { word: pickFromEssenceSRS(poolA, now), source: 'A' };
+    return { word: pickFromBlindRandom(poolB), source: 'B' };
+  }
+
+  function pickDistractors(target, count = 3) {
+    // Prioritize same part of speech across entire word bank
+    const samePos = state.words.filter(w => w.id !== target.id && w.pos === target.pos && w.zh !== target.zh);
+    const chosen = [];
+    const usedIds = new Set([target.id]);
+
+    function sampleFrom(arr) {
+      const copy = [...arr];
+      while (chosen.length < count && copy.length) {
+        const idx = Math.floor(Math.random() * copy.length);
+        const item = copy.splice(idx, 1)[0];
+        if (!usedIds.has(item.id)) {
+          usedIds.add(item.id);
+          chosen.push(item);
+        }
+      }
+    }
+
+    sampleFrom(samePos);
+    if (chosen.length < count) {
+      const fallback = state.words.filter(w => !usedIds.has(w.id) && w.zh !== target.zh);
+      sampleFrom(fallback);
+    }
+    return chosen;
+  }
+
+  function shuffle(arr) {
+    const a = [...arr];
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+
+  function loadNextQuestion() {
+    const picked = pickNextWord();
+    const target = picked ? picked.word : null;
+    const drawSource = picked ? picked.source : state.mode;
+    const quizCard = document.getElementById('quizCard');
+    const emptyState = document.getElementById('emptyQuizState');
+
+    if (!target) {
+      state.current = null;
+      quizCard.classList.add('hidden');
+      emptyState.classList.remove('hidden');
+      document.getElementById('emptyQuizMsg').textContent = state.onlyMistake
+        ? '目前沒有錯題或星號單字，可以關閉「★ 只考錯題/星號」繼續刷題。'
+        : '此題庫內所有單字皆已標記精熟，可至題庫總覽還原或匯入新字庫。';
+      updateStatsUI();
+      return;
+    }
+
+    quizCard.classList.remove('hidden');
+    emptyState.classList.add('hidden');
+
+    state.recentIds.push(target.id);
+    if (state.recentIds.length > 20) state.recentIds.shift();
+
+    let dir = state.direction;
+    if (dir === 'mixed') dir = Math.random() < 0.55 ? 'en2zh' : 'zh2en';
+
+    const distractors = pickDistractors(target, 3);
+    const options = shuffle([target, ...distractors]);
+
+    state.current = {
+      target,
+      drawSource,
+      options,
+      dir,
+      answered: false,
+      selectedIdx: -1,
+      isCorrect: false,
+      isIdk: false,
+      rating: null,
+      // Snapshot original SRS values so user can toggle Q/W/E/R freely before pressing Enter
+      srsSnapshot: {
+        reps: target.reps,
+        interval: target.interval,
+        ease: target.ease,
+        due: target.due
+      }
+    };
+
+    renderQuestion();
+    updateStatsUI();
+
+    if (state.autoSpeak && dir === 'en2zh') {
+      speakWord(target.word);
+    }
+  }
+
+  /* =========================================================
+     7. Render Quiz UI
+     ========================================================= */
+  function tagBadgeClass(tag) {
+    if (tag === '歷屆高頻必考') return 'badge-hot';
+    if (tag === '熟詞僻義') return 'badge-poly';
+    if (tag === '形似誘答字') return 'badge-trap';
+    return 'badge-core';
+  }
+
+  function renderQuestion() {
+    const q = state.current;
+    if (!q) return;
+    const w = q.target;
+    const now = Date.now();
+
+    // Badges
+    const badgesEl = document.getElementById('questionBadges');
+    let statusBadge = '';
+    if (w.seenCount === 0) statusBadge = '<span class="badge badge-new">未測新字</span>';
+    else if (w.due <= now) statusBadge = '<span class="badge badge-due">待複習</span>';
+    else statusBadge = '<span class="badge badge-status">提前練習</span>';
+
+    let mixBadge = '';
+    if (state.mode === 'AB') {
+      mixBadge = q.drawSource === 'A'
+        ? '<span class="badge badge-src-a">混抽：模式 A 遺忘曲線</span>'
+        : '<span class="badge badge-src-b">混抽：模式 B 隨機盲測</span>';
+    }
+
+    badgesEl.innerHTML = `
+      ${mixBadge}
+      <span class="badge badge-level">Lv.${w.level}</span>
+      <span class="badge ${tagBadgeClass(w.tag)}">${escapeHtml(w.tag)}</span>
+      ${statusBadge}
+      ${w.isMistake ? '<span class="badge badge-hot">錯題本</span>' : ''}
+    `;
+
+    // Star button
+    const starBtn = document.getElementById('starBtn');
+    starBtn.classList.toggle('starred', w.starred);
+    starBtn.textContent = w.starred ? '★ 已星號' : '☆ 星號';
+
+    // Prompt
+    const isEn2Zh = q.dir === 'en2zh';
+    document.getElementById('promptDir').textContent = isEn2Zh ? '看英文選中文' : '看中文選英文';
+    document.getElementById('promptText').textContent = isEn2Zh ? w.word : w.zh;
+    document.getElementById('promptPos').textContent = w.pos;
+    document.getElementById('speakBtn').classList.toggle('hidden', !isEn2Zh);
+
+    // Options
+    const grid = document.getElementById('optionsGrid');
+    const letters = ['A', 'B', 'C', 'D'];
+    grid.innerHTML = q.options.map((opt, idx) => `
+      <button class="opt-btn" data-idx="${idx}">
+        <span class="opt-key">${idx + 1}</span>
+        <span class="opt-text">${escapeHtml(isEn2Zh ? opt.zh : opt.word)}</span>
+      </button>
+    `).join('');
+
+    grid.querySelectorAll('.opt-btn').forEach(btn => {
+      btn.addEventListener('click', () => handleAnswer(Number(btn.dataset.idx)));
+    });
+
+    document.getElementById('preAnswerBar').classList.remove('hidden');
+    document.getElementById('revealPanel').classList.add('hidden');
+  }
+
+  function handleAnswer(idx, isIdk = false) {
+    const q = state.current;
+    if (!q || q.answered) return;
+
+    q.answered = true;
+    q.selectedIdx = idx;
+    q.isIdk = isIdk;
+    q.isCorrect = !isIdk && q.options[idx].id === q.target.id;
+
+    const w = q.target;
+    w.seenCount = (w.seenCount || 0) + 1;
+
+    // Daily stats check
+    const today = getTodayStr();
+    if (state.todayDate !== today) {
+      state.todayDate = today;
+      state.todayDone = 0;
+      state.todayCorrect = 0;
+    }
+    state.todayDone += 1;
+    if (q.isCorrect) state.todayCorrect += 1;
+
+    // Mistake & Cross-bank Sync
+    let syncedToEssence = false;
+    if (!q.isCorrect) {
+      w.wrongCount = (w.wrongCount || 0) + 1;
+      w.isMistake = true;
+      if (!w.inEssence) {
+        w.inEssence = true;
+        syncedToEssence = true;
+      }
+    }
+
+    // Default SRS rating: Good (2) if correct, Again (0) if wrong/IDK
+    const defaultQ = q.isCorrect ? 2 : 0;
+    applyRating(defaultQ, false);
+
+    // Highlight options
+    const btns = document.querySelectorAll('#optionsGrid .opt-btn');
+    btns.forEach((btn, i) => {
+      btn.disabled = true;
+      const isTarget = q.options[i].id === w.id;
+      if (isTarget) btn.classList.add('correct');
+      else if (i === idx && !q.isCorrect) btn.classList.add('wrong');
+      else btn.classList.add('dimmed');
+    });
+
+    document.getElementById('preAnswerBar').classList.add('hidden');
+    renderRevealPanel();
+
+    // Auto-speak on reveal (always speak on IDK, or when autoSpeak is on)
+    if (isIdk || state.autoSpeak) {
+      speakWord(w.word);
+    }
+
+    if (syncedToEssence) {
+      showToast(`已自動收錄「${w.word}」至精華必考庫與遺忘曲線！`);
+    } else if (isIdk) {
+      showToast(`已收錄至錯題本，遺忘曲線重置為當日重測`);
+    }
+
+    saveMeta();
+    updateStatsUI();
+  }
+
+  function applyRating(quality, showFeedback = true) {
+    const q = state.current;
+    if (!q || !q.answered) return;
+    q.rating = quality;
+
+    const w = q.target;
+    const baseWord = { ...w, ...q.srsSnapshot };
+    const next = computeNextSRS(baseWord, quality, state.pace);
+    w.reps = next.reps;
+    w.interval = next.interval;
+    w.ease = next.ease;
+    w.due = next.due;
+
+    if (quality === 0) {
+      w.isMistake = true;
+      if (!w.inEssence) w.inEssence = true;
+    }
+
+    saveWordToDB(w);
+    updateSrsButtonPreview();
+
+    if (showFeedback) {
+      const names = ['答錯重置', '吃力', '順利', '秒殺'];
+      showToast(`熟練度設為「${names[quality]}」→ ${next.label}`);
+    }
+  }
+
+  function updateSrsButtonPreview() {
+    const q = state.current;
+    if (!q) return;
+    const baseWord = { ...q.target, ...q.srsSnapshot };
+    for (let i = 0; i < 4; i++) {
+      const res = computeNextSRS(baseWord, i, state.pace);
+      const el = document.getElementById(`nextInt${i}`);
+      if (el) el.textContent = res.label;
+    }
+    document.querySelectorAll('#srsButtons .srs-btn').forEach(btn => {
+      btn.classList.toggle('selected', Number(btn.dataset.q) === q.rating);
+    });
+  }
+
+  function renderRevealPanel() {
+    const q = state.current;
+    const w = q.target;
+    const panel = document.getElementById('revealPanel');
+    const banner = document.getElementById('answerBanner');
+
+    banner.classList.toggle('ok', q.isCorrect);
+    banner.classList.toggle('bad', !q.isCorrect);
+
+    const statusText = q.isIdk
+      ? `直接看答案｜${w.word} (${w.pos}) ${w.zh}`
+      : q.isCorrect
+        ? `答對了！${w.word} (${w.pos}) ${w.zh}`
+        : `答錯了！正解：${w.word} (${w.pos}) ${w.zh}`;
+
+    document.getElementById('answerTitle').textContent = statusText;
+    document.getElementById('answerExample').textContent = w.example ? `例句：${w.example}` : '';
+    document.getElementById('answerNote').textContent = w.note ? `考點提示：${w.note}` : '';
+
+    // 4-option breakdown
+    const bdGrid = document.getElementById('breakdownGrid');
+    const letters = ['1', '2', '3', '4'];
+    bdGrid.innerHTML = q.options.map((opt, idx) => `
+      <div class="bd-item ${opt.id === w.id ? 'is-target' : ''}">
+        <div class="bd-head">
+          <span class="bd-word">${letters[idx]}. ${escapeHtml(opt.word)}</span>
+          <span class="bd-pos">${escapeHtml(opt.pos)} · Lv.${opt.level}</span>
+        </div>
+        <div class="bd-zh">${escapeHtml(opt.zh)}</div>
+        ${opt.note ? `<div class="bd-tip">${escapeHtml(opt.note)}</div>` : ''}
+      </div>
+    `).join('');
+
+    updateSrsButtonPreview();
+    panel.classList.remove('hidden');
+  }
+
+  function toggleStarCurrent() {
+    const q = state.current;
+    if (!q) return;
+    const w = q.target;
+    w.starred = !w.starred;
+    let synced = false;
+    if (w.starred && !w.inEssence) {
+      w.inEssence = true;
+      synced = true;
+    }
+    saveWordToDB(w);
+    const starBtn = document.getElementById('starBtn');
+    starBtn.classList.toggle('starred', w.starred);
+    starBtn.textContent = w.starred ? '★ 已星號' : '☆ 星號';
+    updateStatsUI();
+    showToast(synced
+      ? `已星號並自動收錄「${w.word}」至精華必考庫`
+      : w.starred ? `已加入星號收藏` : `已取消星號`);
+  }
+
+  function masterCurrent() {
+    const q = state.current;
+    if (!q) return;
+    const w = q.target;
+    w.mastered = true;
+    saveWordToDB(w);
+    showToast(`已將「${w.word}」標記精熟，未來不再出題`);
+    loadNextQuestion();
+  }
+
+  /* =========================================================
+     8. Stats & Mode Counts UI
+     ========================================================= */
+  function updateStatsUI() {
+    const now = Date.now();
+    const modeAWords = state.words.filter(w => w.inEssence && !w.mastered);
+    const modeBWords = state.words.filter(w => !w.mastered);
+
+    document.getElementById('modeACount').textContent = `${modeAWords.length} 詞`;
+    document.getElementById('modeBCount').textContent = `${modeBWords.length} 詞`;
+    const pctA = Math.round(state.abRatio * 100);
+    const pctB = 100 - pctA;
+    document.getElementById('modeABCount').textContent = `${pctA}/${pctB}`;
+    document.getElementById('modeABSub').textContent = `${pctA}% 精華遺忘曲線 + ${pctB}% 大範圍盲測`;
+
+    const pool = getActivePool();
+    const dueCount = pool.filter(w => w.seenCount > 0 && w.due <= now).length;
+    const newCount = pool.filter(w => w.seenCount === 0).length;
+
+    document.getElementById('statDue').textContent = dueCount;
+    document.getElementById('statNew').textContent = newCount;
+    document.getElementById('statDone').textContent = state.todayDone;
+    document.getElementById('statAcc').textContent =
+      state.todayDone > 0 ? `${Math.round((state.todayCorrect / state.todayDone) * 100)}%` : '--';
+  }
+
+  /* =========================================================
+     9. Bank Management & Search (Paginated for 18,000+ words)
+     ========================================================= */
+  function getFilteredBank() {
+    const q = document.getElementById('bankSearch').value.trim().toLowerCase();
+    const scope = document.getElementById('bankScopeFilter').value;
+    const pos = document.getElementById('bankPosFilter').value;
+    const tag = document.getElementById('bankTagFilter').value;
+    const now = Date.now();
+
+    return state.words.filter(w => {
+      if (scope === 'essence' && (!w.inEssence || w.mastered)) return false;
+      if (scope === 'mistake' && !w.isMistake) return false;
+      if (scope === 'starred' && !w.starred) return false;
+      if (scope === 'due' && !(w.seenCount > 0 && w.due <= now && !w.mastered)) return false;
+      if (scope === 'mastered' && !w.mastered) return false;
+
+      if (pos !== 'all' && w.pos !== pos) return false;
+      if (tag !== 'all' && w.tag !== tag) return false;
+
+      if (q) {
+        return (
+          w.word.toLowerCase().includes(q) ||
+          w.zh.toLowerCase().includes(q) ||
+          (w.note && w.note.toLowerCase().includes(q))
+        );
+      }
+      return true;
+    });
+  }
+
+  function renderBankTable() {
+    const list = getFilteredBank();
+    const total = list.length;
+    const totalPages = Math.max(1, Math.ceil(total / state.bankPageSize));
+    if (state.bankPage > totalPages) state.bankPage = totalPages;
+
+    const start = (state.bankPage - 1) * state.bankPageSize;
+    const slice = list.slice(start, start + state.bankPageSize);
+    const now = Date.now();
+
+    const tbody = document.getElementById('bankTableBody');
+    if (!slice.length) {
+      tbody.innerHTML = '<tr><td colspan="6" style="text-align:center;padding:28px;color:var(--text-muted);">找不到符合條件的單字</td></tr>';
+    } else {
+      tbody.innerHTML = slice.map(w => {
+        let statusHtml = '<span class="badge badge-new">未測</span>';
+        if (w.mastered) {
+          statusHtml = '<span class="badge badge-status">已精熟剔除</span>';
+        } else if (w.seenCount > 0) {
+          const diffDays = Math.ceil((w.due - now) / DAY_MS);
+          statusHtml = diffDays <= 0
+            ? '<span class="badge badge-due">今日待複習</span>'
+            : `<span class="badge badge-status">${diffDays} 天後</span>`;
+        }
+
+        return `
+          <tr class="${w.mastered ? 'mastered-row' : ''}">
+            <td>
+              <strong>${escapeHtml(w.word)}</strong>
+              <button class="btn btn-sm" style="padding:2px 6px;margin-left:4px;" data-speak="${escapeHtml(w.word)}" title="朗讀">🔊</button>
+            </td>
+            <td style="font-family:var(--mono);color:var(--text-muted);">${escapeHtml(w.pos)}</td>
+            <td>
+              <div>${escapeHtml(w.zh)}</div>
+              ${w.note ? `<div style="font-size:11.5px;color:var(--text-muted);">${escapeHtml(w.note)}</div>` : ''}
+            </td>
+            <td>
+              <span class="badge ${tagBadgeClass(w.tag)}">${escapeHtml(w.tag)}</span>
+              <span class="badge badge-level">Lv.${w.level}</span>
+            </td>
+            <td>${statusHtml}</td>
+            <td style="white-space:nowrap;">
+              <button class="btn btn-sm ${w.starred ? 'starred' : ''}" data-act="star" data-id="${w.id}" title="星號">${w.starred ? '★' : '☆'}</button>
+              <button class="btn btn-sm" data-act="master" data-id="${w.id}">${w.mastered ? '還原出題' : '剔除已會'}</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    document.getElementById('bankCountInfo').textContent = `共 ${total.toLocaleString()} 筆單字`;
+    document.getElementById('pageInfo').textContent = `${state.bankPage} / ${totalPages}`;
+    document.getElementById('prevPageBtn').disabled = state.bankPage <= 1;
+    document.getElementById('nextPageBtn').disabled = state.bankPage >= totalPages;
+  }
+
+  /* =========================================================
+     10. Mass Import Parser (18,000+ words CSV / TXT)
+     ========================================================= */
+  function parseCsvLine(line) {
+    // Handle quoted CSV fields, tab-separated, or space-separated
+    if (line.includes('\t')) return line.split('\t').map(s => s.trim());
+    if (line.includes(',')) {
+      const res = [];
+      let cur = '', inQ = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') { inQ = !inQ; continue; }
+        if (ch === ',' && !inQ) { res.push(cur.trim()); cur = ''; }
+        else cur += ch;
+      }
+      res.push(cur.trim());
+      return res;
+    }
+    if (line.includes('|')) return line.split('|').map(s => s.trim());
+    // Space-separated: word [pos] zh...
+    const m = line.match(/^([A-Za-z][A-Za-z\s'-]{0,30}?)\s+(v\.|n\.|adj\.|adv\.|prep\.|conj\.|a\.|vi\.|vt\.)\s+(.+)$/i);
+    if (m) return [m[1].trim(), m[2].trim(), m[3].trim()];
+    const m2 = line.match(/^([A-Za-z][A-Za-z'-]+)\s+(.+)$/);
+    if (m2) return [m2[1].trim(), 'n.', m2[2].trim()];
+    return [];
+  }
+
+  async function importTextBulk(text, targetPool) {
+    const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+    if (!lines.length) {
+      showToast('請先輸入或選擇包含單字的內容');
+      return;
+    }
+
+    const toAdd = [];
+    let skipped = 0;
+    const inEssence = targetPool === 'A';
+
+    for (let i = 0; i < lines.length; i++) {
+      const cols = parseCsvLine(lines[i]);
+      if (cols.length < 2) { skipped++; continue; }
+
+      const word = cols[0];
+      // Skip header row
+      if (i === 0 && /^word$|^英文$|^單字$/i.test(word)) continue;
+      if (!/[A-Za-z]/.test(word)) { skipped++; continue; }
+
+      let pos = 'n.', zh = '', level = 4, tag = '自訂匯入', note = '';
+      if (cols.length === 2) {
+        zh = cols[1];
+      } else {
+        // Check if col[1] looks like a POS
+        if (/^(v|n|adj|adv|prep|conj|a|vi|vt)\.?$/i.test(cols[1])) {
+          pos = cols[1];
+          zh = cols[2] || '';
+          level = Number(cols[3]) || 4;
+          tag = cols[4] || '自訂匯入';
+          note = cols[5] || '';
+        } else {
+          zh = cols[1];
+          level = Number(cols[2]) || 4;
+          tag = cols[3] || '自訂匯入';
+          note = cols[4] || '';
+        }
+      }
+
+      if (!zh) { skipped++; continue; }
+
+      const key = word.toLowerCase();
+      if (state.wordMap.has(key)) {
+        // If importing to Mode A and already exists, promote to Mode A
+        const existing = state.wordMap.get(key);
+        if (inEssence && !existing.inEssence) {
+          existing.inEssence = true;
+          toAdd.push(existing);
+        }
+        skipped++;
+        continue;
+      }
+
+      const rec = createWordRecord({
+        id: `imp_${Date.now()}_${i}`,
+        word, pos, zh, level, tag, note, inEssence
+      });
+      state.words.push(rec);
+      state.wordMap.set(key, rec);
+      toAdd.push(rec);
+    }
+
+    if (toAdd.length) {
+      await bulkSaveWordsToDB(toAdd, false);
+    }
+
+    updateStatsUI();
+    showToast(`匯入完成！新增 ${toAdd.length.toLocaleString()} 筆，略過重複/無效 ${skipped.toLocaleString()} 筆`);
+  }
+
+  /* =========================================================
+     11. Backup Export / Restore
+     ========================================================= */
+  function buildBackupPayload() {
+    return {
+      version: 1,
+      exportedAt: new Date().toISOString(),
+      meta: {
+        pace: state.pace,
+        abRatio: state.abRatio,
+        direction: state.direction,
+        todayDate: state.todayDate,
+        todayDone: state.todayDone,
+        todayCorrect: state.todayCorrect
+      },
+      words: state.words
+    };
+  }
+
+  async function restoreFromPayload(data) {
+    if (!data || !Array.isArray(data.words) || !data.words.length) {
+      showToast('備份資料格式錯誤，無法還原');
+      return;
+    }
+    state.words = data.words.map(createWordRecord);
+    rebuildWordMap();
+    if (data.meta) {
+      if (data.meta.pace) state.pace = Number(data.meta.pace);
+      if (data.meta.abRatio) state.abRatio = Number(data.meta.abRatio);
+      if (data.meta.direction) state.direction = data.meta.direction;
+    }
+    await bulkSaveWordsToDB(state.words, true);
+    saveMeta();
+    syncControlsUI();
+    updateStatsUI();
+    loadNextQuestion();
+    showToast(`成功還原 ${state.words.length.toLocaleString()} 筆單字與遺忘曲線進度！`);
+  }
+
+  /* =========================================================
+     12. Helpers & Event Wiring
+     ========================================================= */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+  }
+
+  function showToast(msg) {
+    const wrap = document.getElementById('toastWrap');
+    const el = document.createElement('div');
+    el.className = 'toast';
+    el.textContent = msg;
+    wrap.appendChild(el);
+    setTimeout(() => el.remove(), 2600);
+  }
+
+  function rebuildWordMap() {
+    state.wordMap.clear();
+    for (const w of state.words) {
+      state.wordMap.set(w.word.toLowerCase(), w);
+    }
+  }
+
+  function applyTheme(theme) {
+    state.theme = theme;
+    document.documentElement.setAttribute('data-theme', theme);
+    document.getElementById('themeToggle').textContent = theme === 'dark' ? '🌙 暗色' : '☀️ 亮色';
+    saveMeta();
+  }
+
+  function switchMode(mode) {
+    state.mode = mode;
+    document.getElementById('modeABtn').classList.toggle('active', mode === 'A');
+    document.getElementById('modeBBtn').classList.toggle('active', mode === 'B');
+    document.getElementById('modeABBtn').classList.toggle('active', mode === 'AB');
+    document.getElementById('abRatioSelect').classList.toggle('hidden', mode !== 'AB');
+    saveMeta();
+    loadNextQuestion();
+  }
+
+  function switchView(view) {
+    state.view = view;
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.toggle('active', t.dataset.view === view));
+    document.getElementById('view-quiz').classList.toggle('hidden', view !== 'quiz');
+    document.getElementById('view-bank').classList.toggle('hidden', view !== 'bank');
+    document.getElementById('view-import').classList.toggle('hidden', view !== 'import');
+    if (view === 'bank') renderBankTable();
+  }
+
+  function syncControlsUI() {
+    document.getElementById('directionSelect').value = state.direction;
+    document.getElementById('abRatioSelect').value = String(state.abRatio);
+    document.getElementById('abRatioSelect').classList.toggle('hidden', state.mode !== 'AB');
+    document.getElementById('paceSlider').value = state.pace;
+    document.getElementById('paceVal').textContent = `${state.pace.toFixed(2)}x`;
+    document.getElementById('autoSpeakToggle').classList.toggle('active', state.autoSpeak);
+    document.getElementById('onlyMistakeToggle').classList.toggle('active', state.onlyMistake);
+    document.getElementById('modeABtn').classList.toggle('active', state.mode === 'A');
+    document.getElementById('modeBBtn').classList.toggle('active', state.mode === 'B');
+    document.getElementById('modeABBtn').classList.toggle('active', state.mode === 'AB');
+  }
+
+  function bindEvents() {
+    // Nav tabs
+    document.querySelectorAll('.nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => switchView(btn.dataset.view));
+    });
+
+    // Mode switcher
+    document.getElementById('modeABtn').addEventListener('click', () => switchMode('A'));
+    document.getElementById('modeBBtn').addEventListener('click', () => switchMode('B'));
+    document.getElementById('modeABBtn').addEventListener('click', () => switchMode('AB'));
+    document.getElementById('abRatioSelect').addEventListener('change', (e) => {
+      state.abRatio = parseFloat(e.target.value);
+      saveMeta();
+      updateStatsUI();
+      showToast(`已切換混抽比例為 ${Math.round(state.abRatio * 100)}% A / ${Math.round((1 - state.abRatio) * 100)}% B`);
+    });
+
+    // Theme toggle
+    document.getElementById('themeToggle').addEventListener('click', () => {
+      applyTheme(state.theme === 'dark' ? 'light' : 'dark');
+    });
+
+    // Quiz controls
+    document.getElementById('directionSelect').addEventListener('change', (e) => {
+      state.direction = e.target.value;
+      saveMeta();
+      loadNextQuestion();
+    });
+
+    document.getElementById('paceSlider').addEventListener('input', (e) => {
+      state.pace = parseFloat(e.target.value);
+      document.getElementById('paceVal').textContent = `${state.pace.toFixed(2)}x`;
+      saveMeta();
+      if (state.current && state.current.answered) {
+        // Live-recalculate current rating preview and due date
+        applyRating(state.current.rating, false);
+      }
+    });
+
+    document.getElementById('autoSpeakToggle').addEventListener('click', () => {
+      state.autoSpeak = !state.autoSpeak;
+      document.getElementById('autoSpeakToggle').classList.toggle('active', state.autoSpeak);
+      saveMeta();
+    });
+
+    document.getElementById('onlyMistakeToggle').addEventListener('click', () => {
+      state.onlyMistake = !state.onlyMistake;
+      document.getElementById('onlyMistakeToggle').classList.toggle('active', state.onlyMistake);
+      saveMeta();
+      loadNextQuestion();
+    });
+
+    document.getElementById('clearMistakeFilterBtn').addEventListener('click', () => {
+      state.onlyMistake = false;
+      syncControlsUI();
+      saveMeta();
+      loadNextQuestion();
+    });
+    document.getElementById('goToBankBtn').addEventListener('click', () => switchView('bank'));
+
+    // Quiz actions
+    document.getElementById('idkBtn').addEventListener('click', () => handleAnswer(-1, true));
+    document.getElementById('nextBtn').addEventListener('click', () => loadNextQuestion());
+    document.getElementById('starBtn').addEventListener('click', toggleStarCurrent);
+    document.getElementById('masterBtn').addEventListener('click', masterCurrent);
+    document.getElementById('speakBtn').addEventListener('click', () => {
+      if (state.current) speakWord(state.current.target.word);
+    });
+    document.getElementById('speakRevealBtn').addEventListener('click', () => {
+      if (state.current) speakWord(state.current.target.word);
+    });
+
+    document.querySelectorAll('#srsButtons .srs-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyRating(Number(btn.dataset.q), true));
+    });
+
+    // Bank search & filters (debounced search for 18k smoothness)
+    let searchTimer = null;
+    document.getElementById('bankSearch').addEventListener('input', () => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => { state.bankPage = 1; renderBankTable(); }, 150);
+    });
+    ['bankScopeFilter', 'bankPosFilter', 'bankTagFilter'].forEach(id => {
+      document.getElementById(id).addEventListener('change', () => {
+        state.bankPage = 1;
+        renderBankTable();
+      });
+    });
+
+    document.getElementById('prevPageBtn').addEventListener('click', () => {
+      if (state.bankPage > 1) { state.bankPage--; renderBankTable(); }
+    });
+    document.getElementById('nextPageBtn').addEventListener('click', () => {
+      state.bankPage++;
+      renderBankTable();
+    });
+
+    // Delegated bank table actions
+    document.getElementById('bankTableBody').addEventListener('click', (e) => {
+      const speakBtn = e.target.closest('[data-speak]');
+      if (speakBtn) {
+        speakWord(speakBtn.dataset.speak);
+        return;
+      }
+      const actBtn = e.target.closest('[data-act]');
+      if (!actBtn) return;
+      const w = state.words.find(x => x.id === actBtn.dataset.id);
+      if (!w) return;
+      if (actBtn.dataset.act === 'star') {
+        w.starred = !w.starred;
+        if (w.starred && !w.inEssence) w.inEssence = true;
+      } else if (actBtn.dataset.act === 'master') {
+        w.mastered = !w.mastered;
+      }
+      saveWordToDB(w);
+      renderBankTable();
+      updateStatsUI();
+    });
+
+    // File import dropzone
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('fileInput');
+    dropzone.addEventListener('click', () => fileInput.click());
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      const file = e.dataTransfer.files[0];
+      if (file) readAndImportFile(file);
+    });
+    fileInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (file) readAndImportFile(file);
+      fileInput.value = '';
+    });
+
+    function readAndImportFile(file) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const pool = document.getElementById('importTargetPool').value;
+        importTextBulk(ev.target.result, pool);
+      };
+      reader.readAsText(file, 'utf-8');
+    }
+
+    document.getElementById('runPasteImportBtn').addEventListener('click', () => {
+      const text = document.getElementById('pasteImportArea').value;
+      const pool = document.getElementById('importTargetPool').value;
+      importTextBulk(text, pool);
+    });
+
+    document.getElementById('downloadSampleCsv').addEventListener('click', () => {
+      const sample = [
+        'word,pos,zh,level,tag,note',
+        'abandon,v.,放棄；遺棄,4,自訂匯入,常搭配 hope 或 plan',
+        'resilient,adj.,有韌性的；能迅速復原的,6,自訂匯入,名詞 resilience',
+        'meticulous,adj.,一絲不苟的；細心的,6,自訂匯入,同義 thorough'
+      ].join('\n');
+      downloadBlob('\uFEFF' + sample, 'gsat_vocab_sample.csv', 'text/csv;charset=utf-8');
+    });
+
+    // Backup & Restore
+    document.getElementById('exportJsonBtn').addEventListener('click', () => {
+      const json = JSON.stringify(buildBackupPayload());
+      downloadBlob(json, `gsat_vocab_backup_${getTodayStr()}.json`, 'application/json');
+      showToast('已下載完整離線備份檔');
+    });
+
+    document.getElementById('generateCodeBtn').addEventListener('click', () => {
+      const json = JSON.stringify(buildBackupPayload());
+      const encoded = btoa(unescape(encodeURIComponent(json)));
+      document.getElementById('backupCodeArea').value = encoded;
+      showToast('已產生進度代碼，可直接複製保存');
+    });
+
+    document.getElementById('copyCodeBtn').addEventListener('click', async () => {
+      const val = document.getElementById('backupCodeArea').value.trim();
+      if (!val) { showToast('請先點「產生進度代碼」'); return; }
+      try {
+        await navigator.clipboard.writeText(val);
+        showToast('已複製到剪貼簿');
+      } catch {
+        document.getElementById('backupCodeArea').select();
+        document.execCommand('copy');
+        showToast('已複製到剪貼簿');
+      }
+    });
+
+    document.getElementById('restoreCodeBtn').addEventListener('click', () => {
+      const raw = document.getElementById('backupCodeArea').value.trim();
+      if (!raw) { showToast('請先貼上進度代碼或 JSON'); return; }
+      try {
+        const jsonStr = raw.startsWith('{') ? raw : decodeURIComponent(escape(atob(raw)));
+        restoreFromPayload(JSON.parse(jsonStr));
+      } catch {
+        showToast('代碼解析失敗，請確認內容是否完整');
+      }
+    });
+
+    document.getElementById('restoreFileInput').addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try { restoreFromPayload(JSON.parse(ev.target.result)); }
+        catch { showToast('JSON 檔案格式錯誤'); }
+      };
+      reader.readAsText(file, 'utf-8');
+      e.target.value = '';
+    });
+
+    document.getElementById('resetAllBtn').addEventListener('click', async () => {
+      if (!confirm('確定要重置所有學習進度、錯題本與匯入的單字，恢復為初始內建題庫嗎？')) return;
+      state.words = BUILTIN_VOCAB.map(createWordRecord);
+      rebuildWordMap();
+      state.todayDone = 0;
+      state.todayCorrect = 0;
+      await bulkSaveWordsToDB(state.words, true);
+      saveMeta();
+      updateStatsUI();
+      loadNextQuestion();
+      showToast('已重置為初始內建題庫');
+    });
+
+    // Global Keyboard Shortcuts (Quiz view only, ignored when typing in inputs)
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target.isContentEditable) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (state.view !== 'quiz' || !state.current) return;
+
+      const key = e.key.toLowerCase();
+
+      // Space: pronounce target word
+      if (e.code === 'Space') {
+        e.preventDefault();
+        speakWord(state.current.target.word);
+        return;
+      }
+
+      // S: toggle star
+      if (key === 's') {
+        e.preventDefault();
+        toggleStarCurrent();
+        return;
+      }
+
+      if (!state.current.answered) {
+        // 1-4: select option A-D
+        if (key === '1' || key === '2' || key === '3' || key === '4') {
+          e.preventDefault();
+          handleAnswer(Number(key) - 1, false);
+        } else if (key === '0' || key === 'x') {
+          e.preventDefault();
+          handleAnswer(-1, true);
+        }
+      } else {
+        // Enter: next question
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          loadNextQuestion();
+        } else if (key === 'q') {
+          e.preventDefault();
+          applyRating(0, true);
+        } else if (key === 'w') {
+          e.preventDefault();
+          applyRating(1, true);
+        } else if (key === 'e') {
+          e.preventDefault();
+          applyRating(2, true);
+        } else if (key === 'r') {
+          e.preventDefault();
+          applyRating(3, true);
+        }
+      }
+    });
+  }
+
+  function downloadBlob(content, filename, mime) {
+    const blob = new Blob([content], { type: mime });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  /* =========================================================
+     13. Bootstrap
+     ========================================================= */
+  async function init() {
+    await openDB();
+    const meta = loadMeta();
+    state.theme = meta.theme || 'light';
+    state.mode = meta.mode || 'A';
+    state.abRatio = meta.abRatio ? Number(meta.abRatio) : 0.7;
+    state.direction = meta.direction || 'mixed';
+    state.pace = meta.pace ? Number(meta.pace) : 1.0;
+    state.autoSpeak = meta.autoSpeak !== undefined ? Boolean(meta.autoSpeak) : true;
+    state.onlyMistake = Boolean(meta.onlyMistake);
+
+    const today = getTodayStr();
+    if (meta.todayDate === today) {
+      state.todayDone = Number(meta.todayDone) || 0;
+      state.todayCorrect = Number(meta.todayCorrect) || 0;
+    }
+
+    const savedWords = await loadAllWordsFromDB();
+    if (savedWords && savedWords.length) {
+      state.words = savedWords.map(createWordRecord);
+    } else {
+      state.words = BUILTIN_VOCAB.map(createWordRecord);
+      await bulkSaveWordsToDB(state.words, true);
+    }
+    rebuildWordMap();
+
+    applyTheme(state.theme);
+    syncControlsUI();
+    bindEvents();
+    updateStatsUI();
+    loadNextQuestion();
+  }
+
+  init();
+})();
+</script>
+</body>
+</html>
